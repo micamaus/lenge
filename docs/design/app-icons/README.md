@@ -4,9 +4,37 @@ Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschi
 **Noch kein finales Icon ausgewählt oder in die App integriert.** Alle bisherigen
 Exporte bleiben als Referenz unverändert erhalten.
 
+## Runde 4 – chinesisches Wortlogo: 俱乐部
+
+**Aktuelles Briefing:** das chinesische Wort „Club“ als Logo, **vier Designs**.
+Verwendet wird **俱乐部**, vereinfachtes Chinesisch für Club im Sinne einer Gruppe
+oder Organisation ([Wörterbucheintrag](https://en.wiktionary.org/wiki/%E4%BF%B1%E4%B9%90%E9%83%A8)).
+Es sind drei vollständige Schriftzeichen: **俱 · 乐 · 部** (U+4FF1, U+4E50, U+90E8),
+keine erfundenen Zeichen und keine japanische Schreibweise.
+
+![Vier chinesische Club-Wortlogos, groß und bei 60 Pixeln](round-4/overview.png)
+
+| Variante | Aufbau / Colorway | Leserichtung | Dateien |
+| --- | --- | --- | --- |
+| **A · Wortmarke** | Kräftige Sans-Serif, Tiefschwarz auf Hot Pink; kleines ursprüngliches Club-Signet darüber. | 俱乐部 von links nach rechts. | [PNG](round-4/png/21-chinese-club-wordmark-pink.png) · [SVG](round-4/svg/21-chinese-club-wordmark-pink.svg) |
+| **B · Vertikal** | Off-White auf Electric Blue, kleiner Lime-Akzent. | 俱, 乐, 部 von oben nach unten. | [PNG](round-4/png/22-chinese-club-vertical-blue.png) · [SVG](round-4/svg/22-chinese-club-vertical-blue.svg) |
+| **C · Rahmen** | Kräftige Serifenschrift, Tiefschwarz auf Sunset Orange. Typografischer Rahmen, keine historische Siegelschrift. | Oben 俱乐 von links nach rechts, darunter 部. | [PNG](round-4/png/23-chinese-club-frame-orange.png) · [SVG](round-4/svg/23-chinese-club-frame-orange.svg) |
+| **D · Club-Kacheln** | Drei Schriftzeichen in der bekannten Viererform; Lime und Tiefschwarz auf Violett. | Oben 俱乐, unten links 部; die Raute unten rechts ist nur ein grafisches Element. | [PNG](round-4/png/24-chinese-club-tiles-violet.png) · [SVG](round-4/svg/24-chinese-club-tiles-violet.svg) |
+
+[Übersicht als PNG](round-4/overview.png) · [editierbare SVG-Übersicht](round-4/overview.svg).
+**Genau vier neue Logo-Dateipaare, keine zusätzliche Farbmatrix.**
+
+Schriftbasis: **Noto Sans CJK SC Black** (A/B/D) und **Noto Serif CJK SC Black** (C),
+jeweils **SIL Open Font License 1.1**. Die echten SC-Glyphen sind unverformt als
+Vektorpfade enthalten; weder PNG noch SVG braucht eine installierte Schrift oder
+einen Font-Download. Die volle Schreibweise steht zusätzlich im SVG-Titel und in
+der Beschreibung. [Schriftquellen, Copyright, Versionen und SHA-256](round-4/font-sources.json) ·
+[OFL-Lizenztext](round-4/OFL.txt). Keine Schriftdateien oder neuen App-Abhängigkeiten
+im Repository; noch keine Auswahl oder App-Integration.
+
 ## Runde 3 – zurück zum ursprünglichen Club
 
-**Aktuelles Feedback:** Runde 2 gefällt nicht. Gewünscht sind genau **sechs nahe
+**Briefing dieser Runde:** Runde 2 gefällt nicht. Gewünscht sind genau **sechs nahe
 Varianten von Club 05 aus Runde 1**, mit unterschiedlichen Colorways und nur
 leichten Formänderungen. Keine neuen Motive, Ketten, Schnitte oder Metalleffekte.
 
@@ -88,11 +116,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **48 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2 und
-  genau sechs aus Runde 3. Runde 2 ist nur noch Archiv.
+- **52 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
+  sechs aus Runde 3 und vier aus Runde 4. Runde 2 ist nur noch Archiv.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Alle Zeichen sind selbst aus Vektorformen
-  konstruiert, ohne externe Bilder, gerenderte Schrift oder Skripte.
+  SVG mit Titel und Beschreibung. Runden 1–3 sind selbst konstruierte Vektorformen,
+  Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
+  selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
   Die Rundungen in den Übersichten zeigen nur eine angenäherte Systemmaske.
 - Flache Farben entsprechen der Palette; die Metall-/Plastikentwürfe ergänzen
@@ -108,12 +137,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 PNG-Exporte mit librsvg, vom Repository-Stamm aus:
 
 ```sh
-for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-2/svg/*.svg docs/design/app-icons/round-3/svg/*.svg; do
+for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-2/svg/*.svg docs/design/app-icons/round-3/svg/*.svg docs/design/app-icons/round-4/svg/*.svg; do
   folder=$(dirname "$(dirname "$source")")
   name=$(basename "$source" .svg)
   rsvg-convert "$source" -o "$folder/png/$name.png"
 done
-for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-2/overview.svg docs/design/app-icons/round-2/colorways.svg docs/design/app-icons/round-3/overview.svg; do
+for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-2/overview.svg docs/design/app-icons/round-2/colorways.svg docs/design/app-icons/round-3/overview.svg docs/design/app-icons/round-4/overview.svg; do
   rsvg-convert "$sheet" -o "${sheet%.svg}.png"
 done
 ```

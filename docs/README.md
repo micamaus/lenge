@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell sechs nahe Varianten des
-  ursprünglichen Club-Logos 05, mit verschiedenen Colorways und kleinen Formänderungen.
-  Die zweite Runde wurde abgelehnt und bleibt als Archiv erhalten. PNG und SVG;
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell vier Logo-Entwürfe mit
+  **俱乐部**, chinesisch für Club; zuvor sechs nahe Varianten des ursprünglichen
+  Club-Logos 05. Runde 2 wurde abgelehnt und bleibt Archiv. PNG und SVG;
   noch keine finale Auswahl oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
