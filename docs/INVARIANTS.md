@@ -28,6 +28,9 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
 7. **Verständliches Design:** Farbe vermittelt Energie, ist aber nicht der
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
+8. **Nur heute ändern (bestätigt):** Haken lassen sich nur für heute setzen
+   und zurücknehmen. Vergangene und zukünftige Tage sind nicht änderbar.
+   Rückwirkendes Abhaken kommt später; die genaue Tagesgrenze bleibt offen.
 
 ## Never miss twice – entschieden
 
@@ -40,7 +43,7 @@ Nach dem zweiten aufeinanderfolgenden Fehltag steht die Serie auf 0. Der
 nächste Erfolg startet bei 1. Bisherige Erfolge und echte Lücken bleiben
 im Kalender bzw. in der Heatmap erhalten; ein Fehltag wird nie aufgefüllt.
 Die Beispiele unten gelten für eine tägliche Gewohnheit und abgeschlossene
-Tage; Tagesgrenze und Korrekturen sind weiterhin offen.
+Tage; die genaue Tagesgrenze ist weiterhin offen.
 
 ## Bestätigte Sprachleitplanke
 
@@ -57,7 +60,6 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 
 - **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
   24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
-- **Korrekturen:** Nur heute abhaken/zurücknehmen oder auch rückwirkend?
 - **Heatmap:** Pro Gewohnheit oder eine Gesamtübersicht? Vorschlag: zunächst
   pro Gewohnheit; zukünftige Tage und Tage vor dem Anlegen sind keine Fehltage.
   Zeitraum und Legende vor der Umsetzung kurz festlegen.
@@ -71,8 +73,8 @@ Bestätigung:
 
 - Mehrere Gewohnheiten desselben Tages lassen sich unabhängig abhaken;
   der Haken einer Gewohnheit verändert die anderen nicht.
-- Mehrfaches Abhaken derselben Gewohnheit am selben Tag erzeugt keinen
-  zusätzlichen Erfolg.
+- Einen heutigen Haken setzen, zurücknehmen und erneut setzen zählt
+  höchstens als ein Erfolg dieser Gewohnheit für heute.
 - „2 Liter Wasser“ hat nur den Status erledigt/nicht erledigt, keinen Mengenwert
   oder Teilfortschritt.
 - Montag ✓, Dienstag –: Serie bleibt 1; mit Mittwoch ✓ wird sie 2, nicht 3.
@@ -83,7 +85,10 @@ Bestätigung:
   Zwei getrennte einzelne Fehltage beenden sie nicht.
 - Nach einem Fehltag erscheint eine ermutigende Nachricht ohne Vorwurf;
   sie behauptet weder eine Erledigung noch einen höheren Serienstand.
-- Eine erlaubte Korrektur aktualisiert Tagesansicht, Serie und Heatmap gemeinsam.
+- Ein heutiger Haken lässt sich zurücknehmen: Heute ist wieder nicht erledigt;
+  Tagesansicht, Serie und Heatmap spiegeln diesen Status gemeinsam wider.
+- Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen;
+  auch für zukünftige Tage lässt sich kein Haken setzen.
 - Tageswechsel und Neustart verlieren keine gespeicherten Erfolge.
 
 Es sind noch keine dieser App-Regeln implementiert oder automatisch getestet.

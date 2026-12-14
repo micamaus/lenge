@@ -26,7 +26,7 @@ Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
 TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
 
 **Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
-Korrekturen, Konto/Sync und Datenschutz.
+Konto/Sync und Datenschutz.
 
 ## Technik – einfach erklärt
 
@@ -59,7 +59,10 @@ Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
   erledigt oder nicht erledigt. Kein einzelner Haken für den gesamten Tag.
 - **Mengen zunächst nur als Ja/Nein-Ziel:** „2 Liter Wasser“ ist eine
   Gewohnheit zum Abhaken, kein Literzähler und kein Teilfortschritt.
-- **Später:** bestimmte Wochentage und echtes Mengen-Tracking.
+- **Nur heute ändern:** Heutige Haken lassen sich setzen und zurücknehmen.
+  Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen.
+- **Später:** rückwirkendes Abhaken, bestimmte Wochentage und echtes
+  Mengen-Tracking. Die genaue Tagesgrenze bleibt noch festzulegen.
 
 Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
 Gewohnheiten abbilden. Das bedeutet noch keine eigene Challenge-Funktion oder
@@ -105,8 +108,8 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 5. **Never miss twice – beantwortet:** Variante B. Ein Fehltag ist erlaubt,
    zwei in Folge beenden die Serie. Nur echte Erfolge zählen, die Lücke
    bleibt sichtbar. Nach einem Fehltag ermutigen statt Vorwürfe machen.
-6. **Korrekturen:** Darf man nur heute abhaken und einen heutigen Haken
-   zurücknehmen, oder auch vergangene Tage nachtragen? Vorschlag: nur heute.
+6. **Korrekturen – beantwortet:** Nur heute abhaken und heutige Haken
+   zurücknehmen. Rückwirkendes Abhaken kommt später.
 7. **Daten:** Ist ein Start ohne Konto, nur auf diesem iPhone, für dich okay,
    oder brauchst du sofort Sicherung/Wiederherstellung oder mehrere Geräte?
 8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und

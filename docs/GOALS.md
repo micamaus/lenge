@@ -18,6 +18,8 @@ Mehrere tägliche Gewohnheiten anlegen, unabhängig voneinander mit je einem
 Ja/Nein-Haken abhaken und den eigenen Verlauf über Streaks und eine Heatmap
 verstehen. Auch Mengen-Ziele wie „2 Liter Wasser“ werden zunächst nur abgehakt;
 bestimmte Wochentage und echtes Mengen-Tracking kommen später.
+Abhaken und Zurücknehmen sind zunächst nur für heute möglich;
+rückwirkendes Abhaken kommt später.
 „Never miss twice“ folgt der bestätigten Variante B: Ein einzelner Fehltag
 lässt die Serie bestehen, zwei Fehltage in Folge beenden sie. Nur echte
 Erfolge zählen; Lücken bleiben sichtbar. Lenge ermutigt nach einem Fehltag
@@ -29,7 +31,8 @@ Statistiken sind vorgemerkt, aber nicht Teil dieser ersten Umsetzung.
 ## Vorschläge für überprüfbare Ziele – noch abzustimmen
 
 - Eine Testperson kann ohne Erklärung mehrere tägliche Gewohnheiten anlegen
-  und unabhängig voneinander abhaken, auch ein Mengen-Ziel als Ja/Nein-Aufgabe.
+  und unabhängig voneinander für heute abhaken und zurücknehmen, auch ein
+  Mengen-Ziel als Ja/Nein-Aufgabe.
 - Nach einem Neustart ist der gespeicherte Fortschritt noch vorhanden.
 - Eine Testperson versteht, was ihre Serie und die Heatmap bedeuten, auch nach
   einem ausgelassenen Tag.
