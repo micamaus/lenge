@@ -1,11 +1,39 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Variante C weiterentwickelt** – pinke Details am weißen
-Pferd, blaue Details am pinken Pferd. Die Mitte bleibt Tiefschwarz mit Lime.
-Alle Formen und die geöffnete Hinterbein-Stellung bleiben erhalten. C ist als
-Arbeitsbasis gewählt, noch keine finale Icon-Freigabe oder App-Integration.
-Runden 1–6 und der Weiß-Versuch bleiben verworfene Historie.
+**Aktueller Fokus:** **zwei neue Detailfarbvarianten auf Basis von C**.
+Die Körper bleiben Weiß, Tiefschwarz und Pink; alle Formen und die geöffnete
+Hinterbein-Stellung bleiben erhalten. Noch keine Auswahl zwischen den beiden
+Varianten, finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
+Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 20 – zwei neue Detailfarbvarianten für C
+
+**Auftrag:** eine Variante mit schwarzen Details am pinken Pferd und blauen am
+schwarzen; eine zweite mit blauen Details am weißen, pinken am schwarzen und
+weißen am pinken Pferd. Jeweils **Stern, Mähne, Augenkontur, Pupille und Wimpern**.
+
+![Zwei Detailfarbvarianten nebeneinander, mit bisheriger Fassung als Referenz](round-20/overview.png)
+
+| Variante | Details weißes Pferd | Details schwarzes Pferd | Details pinkes Pferd | Dateien |
+| --- | --- | --- | --- | --- |
+| **1** | Hot Pink `#FF3D8B` wie bisher | Electric Blue `#2F5BFF` | Tiefschwarz `#0E0E10` | [PNG](round-20/png/70-wild-blue-pop-ink-blue-black-details.png) · [SVG](round-20/svg/70-wild-blue-pop-ink-blue-black-details.svg) |
+| **2** | Electric Blue `#2F5BFF` | Hot Pink `#FF3D8B` | Off-White `#FAFAF7` | [PNG](round-20/png/71-wild-blue-pop-blue-pink-white-details.png) · [SVG](round-20/svg/71-wild-blue-pop-blue-pink-white-details.svg) |
+
+In **Variante 2** ist die Augeninnenfläche des pinken Pferdes **Pink**, damit die
+weiße Pupille sichtbar bleibt. **Keine zusätzliche dunkle Kontur**, keine Formänderung.
+Alle übrigen Augeninnenflächen bleiben Off-White.
+
+Beide Varianten nutzen nur vier vorhandene Palettenfarben, ohne Lime. Körper,
+Schweife, Beine, Größen, Positionen und Strichgewichte unverändert; in Variante 1
+bleibt das weiße Pferd vollständig wie in Runde 19. Zwei neue **1024 × 1024 PNG-/SVG-Paare**.
+
+[Vergleich als PNG](round-20/overview.png) · [SVG](round-20/overview.svg), mit gleichen
+Ansichtsgrößen, 60-/120-Pixel-Vorschauen und der [bisherigen Fassung](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png)
+als Referenz. Alte Exporte unverändert archiviert; noch keine Variantenauswahl oder App-Integration.
+
+<details>
+<summary>Runde 19 – unveränderte Basis der zwei neuen Detailvarianten</summary>
 
 ## Runde 19 – Variante C: Pink am weißen Pferd, Blau vorne
 
@@ -27,6 +55,8 @@ und die des pinken Pferdes blau machen.
 [Vorher/Nachher als PNG](round-19/overview.png) · [SVG](round-19/overview.svg), mit
 60-/120-Pixel-Vorschauen. [Ursprüngliche Variante C](round-18/png/68-wild-blue-pop-middle-ink.png)
 und alle vorherigen Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 18 – C zur Weiterarbeit gewählt, A/B als Alternativen archiviert</summary>
@@ -568,12 +598,13 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **97 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 19, drei aus
-  Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus
-  Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu 18 Vergleichsblätter.
+- **99 vollständige SVG/PNG-Paare**: zwei aus Runde 20, ein Feinschliff aus
+  Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus
+  Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
+  Dazu 19 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–19 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–20 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
