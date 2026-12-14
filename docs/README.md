@@ -1,27 +1,76 @@
-# Product planning
+# Lenge – Produktplanung
 
-A living scratchpad for deciding what lenge should be before writing code.
-Keep notes short and in plain language. Update this page rather than creating
-separate files for every idea. Brainstorming is not a commitment to build.
+Arbeitsentwurf für unser Interview, keine Freigabe zur App-Entwicklung.
+Dein ausführlicher Funktionsprompt steht noch aus. Neue Antworten werden hier
+und in den Grundlagen ergänzt; Vorschläge sind noch keine Entscheidungen.
 
-## Brainstorm
+## Grundlagen
 
-- Cloudflare Workers is a candidate for hosting the backend, not a final choice.
+- [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
+- [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
+- [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.
 
-## Open questions
+## Aus deinem Briefing
 
-- Who is this for, and what problem should it solve?
-- What should the core experience look and feel like?
-- What belongs in the smallest useful first version, and what can wait?
+Lenge (lenge.club) hilft beim gemeinsamen Aufbau von Gewohnheiten durch
+Accountability und positive Konkurrenz. Die Basis ist ein ästhetischer
+Habit-Tracker; das spätere Herzstück sind Challenges mit Freunden und Rankings.
+Das Design soll minimalistisch sein, mit vibranten, energischen Farben.
 
-## Decisions
+**Für die erste Version gewünscht:** Gewohnheiten anlegen und abhaken,
+Streaks nach „Never miss twice“ und eine Heatmap.
 
-- Use TypeScript with Effect (Effect-TS) from the start for the backend; hosting is still open.
-- Build a native iOS app in Swift with SwiftUI.
-- Plan to build and run the iOS app on the configured Mac VM.
+**Für später vorgemerkt, nicht Teil dieses ersten Bauplans:** Challenges,
+Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
+TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
 
-## First implementation
+**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesrhythmus,
+Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
 
-- Requested: a minimal iOS start screen showing exactly “Halomika”.
-- Native SwiftUI, centered text, system colors and Dynamic Type; no backend yet.
-- Verify by building and launching in the configured iPhone Simulator, then capture a screenshot.
+## Technik – einfach erklärt
+
+| Bereich | Stand und Bedeutung |
+| --- | --- |
+| iPhone-App | Bereits entschieden: Swift mit SwiftUI, also Apples native Oberfläche. Das bestehende Projekt setzt iOS 17+ voraus. Android/Web gehören derzeit nicht zum vereinbarten Bauplan. |
+| Speicherung | Vorschlag: zunächst offline auf dem iPhone, ohne Konto und Sync. SwiftData wäre dafür Apples eingebauter Speicher. Erst nach Zustimmung festlegen; Wiederherstellung bei Geräteverlust ist damit noch nicht zugesagt. |
+| Späterer Server | Bereits entschieden: TypeScript mit Effect. Für die neue Tracker-Version ist noch kein Backend eingerichtet. Hosting ist offen; Cloudflare Workers ist nur ein Kandidat. |
+| Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Diese Planungsrunde läuft auf Linux und ändert nur Dokumentation. |
+
+## Schritte nach dem Interview
+
+1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
+   den kleinen ersten Umfang gemeinsam freigeben.
+2. Die Ansichten für „Heute“, Anlegen und Verlauf/Heatmap kurz skizzieren.
+3. Gewohnheiten anlegen, speichern und abhaken umsetzen.
+4. Die vereinbarten Tages-/Streak-Regeln und die Heatmap umsetzen und testen.
+5. Auf einem iPhone-Simulator prüfen und mit ersten Testpersonen ausprobieren.
+
+Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
+„Halomika“. Das Interview ist keine Freigabe, darüber hinaus Code zu schreiben.
+
+## Interview – acht Antworten in Alltagssprache genügen
+
+1. **Erste Nutzer:** Wer wären deine ersten 10–20 Nutzer? Beschreibe eine
+   typische Person, ihre bisherige Lösung und eine konkrete Gewohnheit.
+2. **Erfolg und Start:** Was soll nach zwei Wochen mit Lenge besser sein?
+   Starten wir mit einer kostenlosen kleinen Testrunde oder planst du direkt
+   einen öffentlichen bzw. kostenpflichtigen Start? Vorschlag: kleine Testrunde.
+3. **Sprache und Markt:** Zuerst Deutsch/DACH oder Englisch/international?
+4. **Gewohnheiten:** Reicht zunächst „jeden Tag erledigt oder nicht“, oder sind
+   bestimmte Wochentage bzw. Mengen wie „2 Liter Wasser“ bereits unverzichtbar?
+   Vorschlag: zunächst täglich und ein Haken.
+5. **Never miss twice:** A: Die klassische Serie endet beim ersten Fehltag;
+   Lenge motiviert zusätzlich, keinen zweiten zu verpassen. Oder B: Ein
+   einzelner Fehltag ist erlaubt, erst zwei hintereinander beenden die Serie?
+   Vorschlag: B, aber nur tatsächliche Erfolge zählen. Beispiel: Montag erledigt,
+   Dienstag ausgelassen, Mittwoch erledigt → A: 1, B: 2, nicht 3.
+6. **Korrekturen:** Darf man nur heute abhaken und einen heutigen Haken
+   zurücknehmen, oder auch vergangene Tage nachtragen? Vorschlag: nur heute.
+7. **Daten:** Ist ein Start ohne Konto, nur auf diesem iPhone, für dich okay,
+   oder brauchst du sofort Sicherung/Wiederherstellung oder mehrere Geräte?
+8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und
+   einen No-Go für Ton oder Design. Wie darf Lenge dich nach einem Fehltag ansprechen?
+
+Weitere Entscheidungen – etwa Bezahlmodell, Erinnerungen und soziale
+Sichtbarkeit – sammeln wir nach deinen Antworten und vor der jeweils
+betroffenen Umsetzung. Wir planen dafür jetzt noch keine Systeme.
