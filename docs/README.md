@@ -1,7 +1,27 @@
 # Lenge – Produktplanung
 
-Produktgrundlagen und bestätigte Interview-Antworten, keine Freigabe zur
-App-Entwicklung. Vorschläge sind noch keine Entscheidungen.
+Produktgrundlagen und bestätigte Interview-Antworten. **Freigegeben und jetzt
+umgesetzt ist Schritt 1: der persönliche Offline-Tracker.** Weitere Vorschläge
+sind noch keine Entscheidungen; die vollständige V1 ist noch nicht fertig.
+
+## Aktueller Umsetzungsschritt
+
+- Today, tägliche Gewohnheiten anlegen, heute abhaken/zurücknehmen, lokale
+  Speicherung, Never-miss-twice-Serie und schreibgeschützte Heatmap je Gewohnheit.
+- Englisch, feste Tagesgrenze **Europe/Berlin**, Systemschrift und Systemmodus
+  (hell/dunkel). Heute zählt unerledigt noch nicht als Fehltag. Die Heatmap zeigt
+  zwölf Montag–Sonntag-Wochen einschließlich der laufenden Woche; Zukunft und
+  Tage vor Anlage sind nicht fällig.
+- Speicherung als kleine versionierte JSON-Datei mit atomarem Schreiben statt
+  SwiftData: keine Abfragen/Beziehungen oder externen Abhängigkeiten nötig.
+  Speicherfehler werden angezeigt; unlesbare Daten werden nicht leer überschrieben.
+- Noch kein Konto/Sync/Challenge, kein Umbenennen/Archivieren/Löschen. Apple-Konto,
+  Sync und private Challenge bleiben Teil der geplanten V1, nicht dieses Schritts.
+- Automatische Kernprüfungen sind auf Linux möglich. Native Build-Prüfung in
+  macOS-CI; sichtbare Abnahme auf Mac/iPhone noch nötig. Anleitung im [Projekt-README](../README.md).
+
+Die folgenden Interview-Abschnitte dokumentieren auch den früheren Planungsstand;
+bei Tagesgrenze, Schrift/Systemmodus und lokalem Start gilt der obige Schritt.
 
 **Aktueller [kompakter V1-Bauplan](V1.md):** konkrete vorgeschlagene
 Challenge-Aufgaben und Regeln, textuelle Screen-Entwürfe, Empfehlungen zu
@@ -32,7 +52,7 @@ mit Leaderboard und ein offline nutzbarer persönlicher Tracker mit Sync.
 weiterführende Statistiken und Share-Karten für TikTok/Instagram.
 Ihre genaue Reihenfolge ist offen.
 
-**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
+**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen,
 konkrete Challenge-Aufgaben und Zeitraum, Beitrittsablauf, Sync-Regeln
 und Datenschutzumsetzung.
 
@@ -41,9 +61,9 @@ und Datenschutzumsetzung.
 | Bereich | Stand und Bedeutung |
 | --- | --- |
 | iPhone-App | Bereits entschieden: Swift mit SwiftUI, also Apples native Oberfläche. Das bestehende Projekt setzt iOS 17+ voraus. Android/Web gehören derzeit nicht zum vereinbarten Bauplan. |
-| Speicherung | Entschieden: persönlicher Tracker funktioniert offline und synchronisiert bei wieder verfügbarer Verbindung. SwiftData bleibt ein Vorschlag für den lokalen Speicher. Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen. |
+| Speicherung | Entschieden: persönlicher Tracker funktioniert offline und synchronisiert bei wieder verfügbarer Verbindung. Der lokale Schritt speichert eine versionierte JSON-Datei; SwiftData wird derzeit nicht benötigt. Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen. |
 | Konto und Server | Anmeldung mit Apple und gemeinsamer Datenbestand ab Version 1. TypeScript mit Effect bleibt entschieden; noch kein Backend eingerichtet. Hosting ist offen und muss die EU-Datenanforderung nachweisbar erfüllen; Cloudflare Workers ist nur ein Kandidat, keine EU-Zusage. |
-| Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Diese Planungsrunde läuft auf Linux und ändert nur Dokumentation. |
+| Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Die aktuelle Umsetzung läuft auf Linux; Core-Tests ersetzen keine native Abnahme. |
 
 ## Sprache und Markt – entschieden
 
@@ -58,8 +78,7 @@ und Datenschutzumsetzung.
   die Lokalisierung, nicht als zusammengesetzte Satzfragmente in die Ansichten.
   Datums- und Zahlenformate verwenden Apples Formatierung statt fester Muster.
 
-Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
-über den bestehenden Startbildschirm hinaus.
+Der lokale Tracker verwendet jetzt einen englischen String Catalog; Deutsch folgt später.
 
 ## Gewohnheiten zum Start – entschieden
 
@@ -70,7 +89,7 @@ Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
 - **Nur heute ändern:** Heutige Haken lassen sich setzen und zurücknehmen.
   Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen.
 - **Später:** rückwirkendes Abhaken, bestimmte Wochentage und echtes
-  Mengen-Tracking. Die genaue Tagesgrenze bleibt noch festzulegen.
+  Mengen-Tracking. Für den lokalen Tracker gilt jetzt Europe/Berlin.
 
 Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
 Gewohnheiten abbilden. Eine private Challenge mit Leaderboard gehört nun zum
@@ -127,11 +146,11 @@ ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
 
 - **Minimalistisch und clean, vibrant und energisch.** Farbe liefert die
   Energie, nicht eine überladene Oberfläche.
-- **Typografie:** Fette Sans-Serif für große Zahlen; eine konkrete
-  Schriftfamilie ist noch nicht ausgewählt.
+- **Typografie:** Fette Sans-Serif für große Zahlen; für den lokalen Schritt ist die native
+  Systemschrift gewählt.
 - **Abhaken:** Knackige, kurze und belohnende Animationen.
 - **Dark Mode:** Die Farben sollen leuchten, ohne die Oberfläche zu überladen.
-  Das legt noch keinen ausschließlich dunklen Modus fest.
+  Der lokale Schritt folgt dem hellen/dunklen Systemmodus.
 - **No-Gos:** verspielt-kindlich, überladen, Schuld-Texte. Nach einem Fehltag
   locker und motivierend, wie „Okay, passiert. Heute geht's weiter.“
   Die App startet weiterhin Englisch; der Text beschreibt den Ton.
@@ -162,8 +181,8 @@ fertiges oder auf Lesbarkeit geprüftes Oberflächendesign.
    Synchronisieren und Zugriffsgrenzen zwischen Teilnehmenden.
 6. Auf iPhone-Simulatoren und mit ersten Testpersonen prüfen.
 
-Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
-„Halomika“. Das Interview ist keine Freigabe, darüber hinaus Code zu schreiben.
+Der freigegebene lokale Tracker ersetzt den Startbildschirm „Halomika“;
+die weiteren V1-Schritte benötigen ihre jeweiligen Betriebs-/Datenentscheidungen.
 
 ## Interview – acht Antworten in Alltagssprache genügen
 
@@ -193,4 +212,4 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 
 Weitere Entscheidungen – etwa Erinnerungen und konkrete Challenge-Details –
 klären wir vor der betroffenen Umsetzung. Bezahlversion und öffentlicher Start
-bleiben außen vor; diese Planungsentscheidungen sind noch keine Codefreigabe.
+bleiben außen vor; die Freigabe des lokalen Trackers gilt nicht automatisch für weitere Schritte.

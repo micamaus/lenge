@@ -33,7 +33,7 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
    lesbar, auch bei größerer Schrift.
 8. **Nur heute ändern (bestätigt):** Haken lassen sich nur für heute setzen
    und zurücknehmen. Vergangene und zukünftige Tage sind nicht änderbar.
-   Rückwirkendes Abhaken kommt später; die genaue Tagesgrenze bleibt offen.
+   Rückwirkendes Abhaken kommt später; der lokale Tracker nutzt Europe/Berlin.
 9. **Konto und Datenhaltung (bestätigte Anforderungen):** Apple-Anmeldung
    und private Challenge mit Leaderboard ab Version 1. Challenge-Daten sind nur
    für deren Mitglieder zugänglich; eigene Serverdaten samt Backups/Logs bleiben
@@ -61,7 +61,7 @@ Nach dem zweiten aufeinanderfolgenden Fehltag steht die Serie auf 0. Der
 nächste Erfolg startet bei 1. Bisherige Erfolge und echte Lücken bleiben
 im Kalender bzw. in der Heatmap erhalten; ein Fehltag wird nie aufgefüllt.
 Die Beispiele unten gelten für eine tägliche Gewohnheit und abgeschlossene
-Tage; die genaue Tagesgrenze ist weiterhin offen.
+Tage. Im lokalen Tracker gilt Europe/Berlin; heute bleibt bis Mitternacht offen.
 
 ## Bestätigte Sprachleitplanke
 
@@ -89,11 +89,12 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
   Drittlandtransfers (auch Apple), Auftragsverarbeitung, Rechtsgrundlagen,
   Hinweise sowie Löschung, Auskunft/Export und Aufbewahrung klären.
 
-- **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
-  24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
-- **Heatmap:** Pro Gewohnheit oder eine Gesamtübersicht? Vorschlag: zunächst
-  pro Gewohnheit; zukünftige Tage und Tage vor dem Anlegen sind keine Fehltage.
-  Zeitraum und Legende vor der Umsetzung kurz festlegen.
+- **Tagesgrenze (lokaler Schritt entschieden):** Kalendertag in Europe/Berlin,
+  auch bei Reisen und Geräte-Zeitzonenwechsel; Sommerzeit folgt der Zeitzone.
+- **Heatmap (lokaler Schritt):** Je Gewohnheit zwölf Montag–Sonntag-Wochen
+  einschließlich der laufenden Woche. Done, Missed, In progress und Not due
+  haben verschiedene Symbole/Umrisse und zugängliche Labels. Zukunft und Tage
+  vor dem Anlegen sind keine Fehltage.
 - **Lebenszyklus:** Dürfen Gewohnheiten umbenannt, archiviert oder gelöscht
   werden, und was geschieht dann mit dem Verlauf?
 
@@ -140,4 +141,6 @@ Bestätigung:
   Konten nicht les- oder änderbar; innerhalb der eigenen Challenge gilt die
   vereinbarte Sichtbarkeit.
 
-Es sind noch keine dieser App-Regeln implementiert oder automatisch getestet.
+Die lokalen Tages-, Serien-, Haken- und Speicherregeln sind implementiert und
+mit Swift-Tests abgedeckt. Sync-, Konto- und Challenge-Regeln sind noch nicht
+implementiert; native Bedienbarkeit/Barrierefreiheit bleibt auf Mac/iPhone zu prüfen.
