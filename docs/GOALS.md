@@ -42,15 +42,19 @@ weiterführende Statistiken bleiben für später.
 - Nach einem Neustart ist der gespeicherte Fortschritt noch vorhanden, auch offline.
 - Offline gesetzte und zurückgenommene Haken werden später korrekt synchronisiert.
 - Teilnehmende können sich mit Apple anmelden und innerhalb ihrer privaten
-  Challenge den gemeinsamen Stand sehen; Wertung und Sichtbarkeit sind noch offen.
+  Challenge Anzeigenamen und Challenge-Fortschritt sehen, keine zusätzlichen
+  persönlichen Gewohnheiten. Ein vollständiger Challenge-Tag zählt einen Punkt;
+  gleiche Punktzahl bedeutet gleichen Rang.
 - Eine Testperson versteht, was ihre Serie und die Heatmap bedeuten, auch nach
   einem ausgelassenen Tag.
 - Eine kleine Testrunde beobachtet zwei Wochen lang, ob Lenge beim Dranbleiben
   und besonders beim Wiedereinstieg nach einem Fehltag hilft.
 
-Die erste Version prüft nun den persönlichen Tracker und die private Challenge
-mit Leaderboard gemeinsam. Die bisherige reine Tracker-Abgrenzung ist ersetzt;
-Wertung, Beitritt und der genaue Challenge-Umfang sind vor Umsetzung festzulegen.
+Die erste Version prüft den persönlichen Tracker und die private Challenge
+mit Leaderboard gemeinsam. Die [Challenge-Regeln](README.md#private-challenge--regeln-bestätigt)
+sind bestätigt: privater Einladungslink, gleiche Aufgaben, ein Punkt je
+vollständigem Tag, gleiche Ränge bei Gleichstand, kein Rauswurf/Punkteverlust
+durch Fehltage. Aufgabenliste, Zeitraum und Beitrittsdetails bleiben offen.
 
 ## Erste Testrunde – entschieden
 

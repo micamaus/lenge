@@ -28,7 +28,8 @@ weiterführende Statistiken und Share-Karten für TikTok/Instagram.
 Ihre genaue Reihenfolge ist offen.
 
 **Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
-Challenge-Beitritt, Wertung/Sichtbarkeit, Sync-Regeln und Datenschutzumsetzung.
+konkrete Challenge-Aufgaben und Zeitraum, Beitrittsablauf, Sync-Regeln
+und Datenschutzumsetzung.
 
 ## Technik – einfach erklärt
 
@@ -70,6 +71,22 @@ Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
 Gewohnheiten abbilden. Eine private Challenge mit Leaderboard gehört nun zum
 Erstumfang; eine automatische Prüfung der 75-Hard-Regeln ist nicht beschlossen.
 
+## Private Challenge – Regeln bestätigt
+
+| Punkt | Regel für die Testrunde |
+| --- | --- |
+| Teilnahme | Du erstellst die Pilot-Challenge und lädst deine Leute über einen privaten Link ein. |
+| Aufgaben | Alle haben dieselben täglichen Challenge-Aufgaben. Zusätzliche persönliche Gewohnheiten zählen nicht ins Ranking. |
+| Leaderboard | Ein vollständig erledigter Challenge-Tag gibt einen Punkt, höchstens einen pro Tag. Gleichstand bedeutet denselben Rang. |
+| Fehltage | Kein Rauswurf, kein Löschen bisheriger Punkte. „Never miss twice“ bleibt die motivierende Serienregel, getrennt von der Punktesumme. |
+| Sichtbarkeit | Anzeigename und Challenge-Fortschritt für Mitglieder; keine persönlichen Gewohnheiten außerhalb der Challenge. |
+
+Beim Zurücknehmen eines heutigen Challenge-Hakens entfällt der heutige Tagespunkt,
+falls dadurch nicht mehr alle Challenge-Aufgaben erledigt sind. Punkte
+früherer Tage bleiben erhalten; ein Serienreset setzt die Punktesumme nicht zurück.
+Aufgabenliste, Start/Dauer, Tagesgrenze und genauer Beitrittsablauf sind noch
+festzulegen. Die bestätigten Regeln sind noch keine Codefreigabe.
+
 ## Never miss twice – entschieden
 
 **Variante B:** Ein einzelner Fehltag beendet die Serie nicht; erst zwei
@@ -95,7 +112,7 @@ ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
   Serverdaten einschließlich Backups und Logs muss die EU-Datenhaltung
   geprüft werden. Apple-Anmeldung und weitere Dienstleister sind gesondert
   auf Datenflüsse und mögliche Drittlandtransfers zu prüfen.
-- **Vor Umsetzung klären:** Challenge-Regeln, Berechtigungen, Sync-Verhalten
+- **Vor Umsetzung klären:** Challenge-Details, Berechtigungen, Sync-Verhalten
   sowie Hosting und Datenschutzprozesse; siehe [offene Entscheidungen](INVARIANTS.md#vor-der-umsetzung-entscheiden).
   EU-Hosting allein belegt keine DSGVO-Konformität; bislang ist nichts davon
   implementiert oder geprüft.
@@ -129,8 +146,9 @@ fertiges oder auf Lesbarkeit geprüftes Oberflächendesign.
 
 ## Schritte nach dem Interview
 
-1. Antworten und ausführlichen Prompt abgleichen; offene Regeln einschließlich
-   Challenge, Sync und Datenschutz entscheiden und den Erstumfang freigeben.
+1. Antworten und ausführlichen Prompt abgleichen; offene Details einschließlich
+   Challenge-Zeitraum, Tagesgrenze, Sync und Datenschutz entscheiden und den
+   Erstumfang freigeben.
 2. Ansichten für Tracker, Apple-Anmeldung und private Challenge/Leaderboard skizzieren.
 3. Persönlichen Tracker mit lokalem Speichern, Abhaken und Zurücknehmen umsetzen.
 4. Apple-Anmeldung, Backend, Sync und private Challenge/Leaderboard umsetzen.
@@ -167,6 +185,6 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
    Abhak-Animationen und leuchtender Dark Mode. Nicht verspielt-kindlich,
    überladen oder vorwurfsvoll; nach Fehltagen locker und motivierend.
 
-Weitere Entscheidungen – etwa Erinnerungen und genaue Challenge-Sichtbarkeit –
+Weitere Entscheidungen – etwa Erinnerungen und konkrete Challenge-Details –
 klären wir vor der betroffenen Umsetzung. Bezahlversion und öffentlicher Start
 bleiben außen vor; diese Planungsentscheidungen sind noch keine Codefreigabe.

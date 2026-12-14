@@ -24,9 +24,10 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
 5. **Motivation statt Beschämung (bestätigt):** Ein Fehltag führt zu einem
    ermutigenden Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
 6. **Privat als Ausgangspunkt:** Persönliche Gewohnheiten werden nicht ohne
-   bewusste Freigabe öffentlich oder geteilt. Die private Challenge benötigt
-   gemeinsame Daten; deren Umfang und Sichtbarkeit sind vorab festzulegen.
-   Keine zusätzlichen Analyse-Dienste ohne Entscheidung.
+   bewusste Freigabe öffentlich oder geteilt. Bestätigte Challenge-Sichtbarkeit:
+   Anzeigename und Challenge-Fortschritt für Mitglieder, keine persönlichen
+   Gewohnheiten außerhalb der Challenge. Keine zusätzlichen Analyse-Dienste
+   ohne Entscheidung.
 7. **Verständliches Design:** Farbe vermittelt Energie, ist aber nicht der
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
@@ -43,6 +44,11 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
     fette Sans-Serif-Zahlen, kurze belohnende Abhak-Animationen und Dark Mode
     mit leuchtenden Farben. Nicht verspielt-kindlich oder überladen; keine
     Schuld-Texte, auch nach einem Fehltag.
+11. **Challenge-Wertung (bestätigt):** Gleiche tägliche Aufgaben für alle;
+    ein vollständig erledigter Tag zählt genau einen Punkt. Zusätzliche
+    persönliche Gewohnheiten geben keine Punkte, gleiche Punktzahl ergibt
+    gleichen Rang. Fehltage führen weder zu Rauswurf noch zum Verlust früherer
+    Punkte; ein Serienreset ist kein Punktereset. Siehe [Challenge-Regeln](README.md#private-challenge--regeln-bestätigt).
 
 ## Never miss twice – entschieden
 
@@ -75,9 +81,10 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
   lesbare große Schrift und eine reduzierte Animation bei „Bewegung reduzieren“.
 - **Konto/Sync:** Nutzung vor Erstanmeldung, Sitzungsverhalten, Konflikte,
   Tageszuordnung bei spätem Sync, Wiederherstellung und mehrere Geräte.
-- **Private Challenge:** Einladung/Beitritt, sichtbare Daten, Wertung und
-  Berechtigungen. Ein veralteter oder noch nicht synchronisierter Stand
-  darf nicht als aktuelles gemeinsames Ergebnis erscheinen.
+- **Challenge-Details:** konkrete gemeinsame Aufgaben, Start/Dauer, genauer
+  Beitrittsablauf per privatem Link und Einladungsrechte. Ein veralteter oder
+  noch nicht synchronisierter Stand darf nicht als aktuelles gemeinsames
+  Ergebnis erscheinen.
 - **Datenschutz:** EU-Hosting samt Backups/Logs, Dienstleister und mögliche
   Drittlandtransfers (auch Apple), Auftragsverarbeitung, Rechtsgrundlagen,
   Hinweise sowie Löschung, Auskunft/Export und Aufbewahrung klären.
@@ -118,6 +125,16 @@ Bestätigung:
   spätes Übertragen ist kein nachträgliches Abhaken. Das gilt ebenso für ein
   am Montag offline erfolgtes Zurücknehmen; es darf keinen doppelten oder
   wiederhergestellten Haken erzeugen. Genaue Sync-Regeln vorab festlegen.
+- Bei drei Challenge-Aufgaben ergeben zwei Haken noch 0 Tagespunkte; alle
+  drei ergeben 1. Eine zusätzliche persönliche Gewohnheit erhöht die Punkte nicht.
+- Zurücknehmen eines heutigen Challenge-Hakens nimmt den heutigen Tagespunkt
+  zurück, falls der Tag dadurch unvollständig wird. Erneutes Abhaken kann
+  wieder 1, aber nie einen zweiten Punkt für diesen Tag ergeben.
+- Zwei vollständige Challenge-Tage, dann zwei Fehltage: weiterhin 2 Punkte
+  und kein Rauswurf, auch wenn die Serie endet. Gleiche Punktzahlen ergeben
+  denselben Rang.
+- Challenge-Mitglieder sehen Anzeigenamen und Challenge-Fortschritt;
+  zusätzliche persönliche Gewohnheiten bleiben unsichtbar.
 - Apple-Anmeldung ordnet Änderungen dem richtigen Konto zu. Nicht geteilte
   persönliche Daten sowie private Challenges ohne Mitgliedschaft sind für andere
   Konten nicht les- oder änderbar; innerhalb der eigenen Challenge gilt die
