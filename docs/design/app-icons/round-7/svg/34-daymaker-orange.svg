@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="34-daymaker-orange-title 34-daymaker-orange-desc" data-motif="whimsical-star">
+<title id="34-daymaker-orange-title">Lenge — B: Daymaker</title>
+<desc id="34-daymaker-orange-desc">A tilted, inflated blue star with playful eyes and a smile, on Sunset Orange with an Off-White sticker backing. A slightly wonky star with main-character energy. Clean-slate icon concept, round 7. No final selection or app integration.</desc>
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<g data-role="star-character" transform="rotate(-12 512 512)">
+<path data-part="sticker-backing" d="M487.53 222.37Q512.00 179.00 536.47 222.37L593.92 324.20Q618.39 367.57 667.20 377.44L781.79 400.61Q830.60 410.48 796.92 447.15L717.83 533.26Q684.14 569.93 689.84 619.40L703.21 735.55Q708.91 785.02 663.62 764.32L557.29 715.70Q512.00 695.00 466.71 715.70L360.38 764.32Q315.09 785.02 320.79 735.55L334.16 619.40Q339.86 569.93 306.17 533.26L227.08 447.15Q193.40 410.48 242.21 400.61L356.80 377.44Q405.61 367.57 430.08 324.20Z" transform="translate(3 22) scale(1.025) translate(-13 -13)" fill="#FAFAF7"/>
+<path data-part="star" d="M487.53 222.37Q512.00 179.00 536.47 222.37L593.92 324.20Q618.39 367.57 667.20 377.44L781.79 400.61Q830.60 410.48 796.92 447.15L717.83 533.26Q684.14 569.93 689.84 619.40L703.21 735.55Q708.91 785.02 663.62 764.32L557.29 715.70Q512.00 695.00 466.71 715.70L360.38 764.32Q315.09 785.02 320.79 735.55L334.16 619.40Q339.86 569.93 306.17 533.26L227.08 447.15Q193.40 410.48 242.21 400.61L356.80 377.44Q405.61 367.57 430.08 324.20Z" fill="#2F5BFF"/>
+</g>
+<g transform="rotate(-8 512 520)">
+<ellipse data-part="eye" cx="451" cy="484" rx="45" ry="56" fill="#FAFAF7"/>
+<ellipse data-part="eye" cx="564" cy="474" rx="45" ry="56" fill="#FAFAF7"/>
+<ellipse data-part="pupil" cx="464" cy="474" rx="17" ry="23" fill="#0E0E10"/>
+<ellipse data-part="pupil" cx="577" cy="464" rx="17" ry="23" fill="#0E0E10"/>
+<path data-part="smile" d="M468 581Q515 622 563 578" fill="none" stroke="#FAFAF7" stroke-width="24" stroke-linecap="round"/>
+</g>
+</svg>

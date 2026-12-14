@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="33-gather-blue-title 33-gather-blue-desc" data-motif="community">
+<title id="33-gather-blue-title">Lenge — A: Gather</title>
+<desc id="33-gather-blue-desc">Three abstract people join their rounded arms around a single shared Lime goal. Minimal Off-White on Electric Blue. Three people. One shared goal. Clean-slate icon concept, round 7. No final selection or app integration.</desc>
+<rect width="1024" height="1024" fill="#2F5BFF"/>
+<g data-part="person" transform="rotate(0 512 512)">
+<circle data-part="head" cx="512" cy="270" r="46" fill="#FAFAF7"/>
+<path data-part="joined-arms" d="M376 458C412 355 612 355 648 458" fill="none" stroke="#FAFAF7" stroke-width="84" stroke-linecap="round"/>
+</g>
+<g data-part="person" transform="rotate(120 512 512)">
+<circle data-part="head" cx="512" cy="270" r="46" fill="#FAFAF7"/>
+<path data-part="joined-arms" d="M376 458C412 355 612 355 648 458" fill="none" stroke="#FAFAF7" stroke-width="84" stroke-linecap="round"/>
+</g>
+<g data-part="person" transform="rotate(240 512 512)">
+<circle data-part="head" cx="512" cy="270" r="46" fill="#FAFAF7"/>
+<path data-part="joined-arms" d="M376 458C412 355 612 355 648 458" fill="none" stroke="#FAFAF7" stroke-width="84" stroke-linecap="round"/>
+</g>
+<circle data-part="shared-goal" cx="512" cy="512" r="40" fill="#B6F23A"/>
+</svg>

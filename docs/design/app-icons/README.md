@@ -1,12 +1,50 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Noch kein finales Icon ausgewählt oder in die App integriert.** Alle bisherigen
-Exporte bleiben als Referenz unverändert erhalten.
+**Neustart: Alle bisherigen Richtungen sind verworfen.** Nur die Palette bleibt;
+Runden 1–6 sind eingeklappte Historie, keine Favoriten oder aktuellen Vorschläge.
+Noch kein finales Icon ausgewählt oder in die App integriert.
+
+## Runde 7 – fünf neue Richtungen
+
+**Neues Briefing:** zuerst ein minimales, abstraktes Zeichen für Menschen, die sich
+zu einem gemeinsamen Vorhaben zusammenschließen. Dazu zwei eigenständige,
+verspielte Richtungen, ein extrem poppiges Icon mit TikTok-artiger Energie und ein
+Pferde-/Herdenmotiv nach dem bereitgestellten Foto. Keine Weiterentwicklung der
+alten Club-, Schrift- oder Ameisen-Entwürfe.
+
+![Fünf neue Richtungen: Gather, Daymaker, Boing, Amplify und Wild Company](round-7/overview.png)
+
+| Variante | Richtung / Idee | Colorway | Dateien |
+| --- | --- | --- | --- |
+| **A · Gather** | Drei abstrakte Menschen schließen ihre Arme um ein gemeinsames Ziel. Minimal, ohne Gesichter oder Maskottchen. | Off-White und Lime auf Electric Blue. | [PNG](round-7/png/33-gather-blue.png) · [SVG](round-7/svg/33-gather-blue.svg) |
+| **B · Daymaker** | Ein schiefer, aufgeblasener Stern mit frechen Augen und einer versetzten Sticker-Kante. Verspielte Charakter-Richtung. | Electric Blue und Off-White auf Sunset Orange. | [PNG](round-7/png/34-daymaker-orange.png) · [SVG](round-7/svg/34-daymaker-orange.svg) |
+| **C · Boing** | Eine offene, gummiartige Feder als plastisches Spaß-Objekt: zurückfedern und weitermachen. Kein Gesicht. | Blue–Violett-Verlauf und Pink auf Lime. | [PNG](round-7/png/35-boing-lime.png) · [SVG](round-7/svg/35-boing-lime.svg) |
+| **D · Amplify** | Ein kantiger, asymmetrischer Funke mit versetzten Neon-Farbschatten. TikTok ist nur Energie-/Kontrastreferenz, nicht das Noten-Zeichen. | Off-White, Electric Blue und Hot Pink auf Tiefschwarz. | [PNG](round-7/png/36-amplify-night.png) · [SVG](round-7/svg/36-amplify-night.svg) |
+| **E · Wild Company** | Drei Pferde in derselben Laufrichtung: gemeinsame Bewegung und Stärke in der Gruppe. | Violett, Electric Blue und Hot Pink auf Off-White. | [PNG](round-7/png/37-wild-company-cream.png) · [SVG](round-7/svg/37-wild-company-cream.svg) |
+
+**Fünf neue SVG/PNG-Paare**, PNG jeweils 1024 × 1024. [Vergleich als PNG](round-7/overview.png) ·
+[editierbare SVG-Übersicht](round-7/overview.svg), einschließlich 60-Pixel-Vorschauen.
+Alle Zeichen sind neu konstruiert; keine früheren Motiv-Dateien wurden übernommen.
+
+**Pferde-Referenz:** Das gelieferte Foto zeigt textile Folk-Art-Pferde. Aufrechte
+Ohren, kantige Schnauzen, gestreifte Mähnen, Wimpern und ein vereinfachtes
+Blumenmotiv am Bauch greifen diese Formensprache auf. Versetzte Größen und gebeugte
+Beine übersetzen sie in eine laufende Herde. Eigenständige Vektorkonstruktion,
+keine Fotodurchpausung; das Originalfoto bleibt außerhalb des Repositorys.
+
+Nur Logo-Studien, keine Freigabe für einen verspielteren UI-Stil. Noch keine Auswahl,
+App-Integration oder nativen iOS-Tests.
+
+<details>
+<summary>Verworfen: Runden 1–6 – ausschließlich Archiv, keine aktuellen Richtungen</summary>
+
+**Alle folgenden Vorschläge wurden mit dem Neustart verworfen.** Die Dateien
+bleiben unverändert, damit frühere Gesprächsstände nachvollziehbar bleiben.
 
 ## Runde 6 – mehr Buddy, weniger Insekt
 
-**Aktuelles Feedback:** Die Ameisen sehen zu gruselig und zu nah an echten Insekten
+**Damals gegebenes Feedback:** Die Ameisen sehen zu gruselig und zu nah an echten Insekten
 aus. Gewünscht sind **abstraktere und vielleicht auch süßere** Varianten. Die Idee
 von Disziplin, Beständigkeit und Zusammenarbeit bleibt, die Anatomie fällt weg.
 
@@ -173,13 +211,14 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 | 07 | **Momentum** | Kantiger schwarzer Blitz auf Sunset Orange. Sportlich, direkt und besonders kontrastreich. | [PNG](png/07-momentum.png) · [SVG](svg/07-momentum.svg) |
 
 
+</details>
+
 ## Dateien und Prüfung
 
-- **60 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
-  sechs aus Runde 3, vier aus Runde 4, vier aus Runde 5 und vier aus Runde 6.
-  Runden 2 und 5 sind nur noch Archiv.
+- **65 vollständige SVG/PNG-Paare**: fünf aktuelle aus Runde 7 und 60 verworfene
+  aus Runden 1–6. Dazu acht Vergleichsblätter. Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3, 5 und 6 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–7 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
