@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="25-ant-steady-pink-title 25-ant-steady-pink-desc" data-motif="ant">
+<title id="25-ant-steady-pink-title">Lenge — Ameise A: Steady</title>
+<desc id="25-ant-steady-pink-desc">Ein einzelnes, geometrisches Ameisen-Signet in Tiefschwarz auf Hot Pink. Ruhige, symmetrische Draufsicht. Disziplin. Jeden Tag weiter. Bewusst stilisiert, mit drei Hauptkörperteilen, sechs Beinen und zwei geknickten Fühlern. Logo-Entwurf, Runde 5.</desc>
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g data-anatomy="ant" data-view="top" transform="translate(512 475)">
+<g fill="none" stroke="#0E0E10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+<path data-part="leg" data-side="left" data-pair="fore" d="M-32 -68L-158 -142L-224 -90"/>
+<path data-part="leg" data-side="right" data-pair="fore" d="M32 -68L158 -142L224 -90"/>
+<path data-part="leg" data-side="left" data-pair="middle" d="M-42 -8L-192 -20L-246 62"/>
+<path data-part="leg" data-side="right" data-pair="middle" d="M42 -8L192 -20L246 62"/>
+<path data-part="leg" data-side="left" data-pair="hind" d="M-30 46L-150 128L-160 222"/>
+<path data-part="leg" data-side="right" data-pair="hind" d="M30 46L150 128L160 222"/>
+</g>
+<g fill="none" stroke="#0E0E10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+<path data-part="antenna" data-side="left" d="M-49 -232L-72 -282L-130 -310"/>
+<path data-part="antenna" data-side="right" d="M49 -232L72 -282L130 -310"/>
+</g>
+<path data-part="neck" d="M0 -112V-82" stroke="#0E0E10" stroke-width="30"/>
+<path data-part="petiole-stem" d="M0 42V156" stroke="#0E0E10" stroke-width="28"/>
+<circle data-part="petiole-node" cx="0" cy="99" r="25" fill="#0E0E10"/>
+<ellipse data-part="head" cx="0" cy="-174" rx="82" ry="78" fill="#0E0E10"/>
+<ellipse data-part="thorax" cx="0" cy="-20" rx="47" ry="78" fill="#0E0E10"/>
+<ellipse data-part="abdomen" cx="0" cy="260" rx="112" ry="124" fill="#0E0E10"/>
+</g>
+</svg>

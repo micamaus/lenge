@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell vier Logo-Entwürfe mit
-  **俱乐部**, chinesisch für Club; zuvor sechs nahe Varianten des ursprünglichen
-  Club-Logos 05. Runde 2 wurde abgelehnt und bleibt Archiv. PNG und SVG;
-  noch keine finale Auswahl oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell vier Ameisen-Logos als
+  Sinnbild für Disziplin, Beständigkeit, Zusammenarbeit und kleine Schritte zu
+  großen Zielen. Vorherige Club- und Schrift-Entwürfe bleiben erhalten, Runde 2
+  bleibt abgelehntes Archiv. PNG und SVG; noch keine finale Auswahl oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

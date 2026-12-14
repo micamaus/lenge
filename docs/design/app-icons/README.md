@@ -4,9 +4,33 @@ Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschi
 **Noch kein finales Icon ausgewählt oder in die App integriert.** Alle bisherigen
 Exporte bleiben als Referenz unverändert erhalten.
 
+## Runde 5 – Ameise: kleine Schritte, große Ziele
+
+**Aktuelle Richtung:** eine Ameise als Sinnbild für **Disziplin, Beständigkeit,
+Zusammenarbeit und kleine Schritte zu großen Zielen**. Vier reduzierte Logo-Richtungen
+in der bestehenden Palette, keine niedlichen Comic-Maskottchen.
+
+![Vier Ameisen-Logos, groß und als kleine Vorschau](round-5/overview.png)
+
+| Variante | Gedanke / Aufbau | Colorway | Dateien |
+| --- | --- | --- | --- |
+| **A · Steady** | Ruhige, symmetrische Einzelameise als prägnantes Signet für tägliches Dranbleiben. | Tiefschwarz auf Hot Pink. | [PNG](round-5/png/25-ant-steady-pink.png) · [SVG](round-5/svg/25-ant-steady-pink.svg) |
+| **B · Small Steps** | Vorwärts gerichtete Ameise mit drei größer werdenden Punkten als Schrittspur. | Off-White und Lime auf Electric Blue. | [PNG](round-5/png/26-ant-small-steps-blue.png) · [SVG](round-5/svg/26-ant-small-steps-blue.svg) |
+| **C · Colony** | Ameise im ursprünglichen Club-Abzeichen: Verbindung von Gemeinschaft und Dranbleiben. | Tiefschwarz und Lime auf Violett. | [PNG](round-5/png/27-ant-colony-violet.png) · [SVG](round-5/svg/27-ant-colony-violet.svg) |
+| **D · Carry** | Eine Ameise trägt einen großen Kreis; große Ziele durch beständiges Weiterarbeiten. | Tiefschwarz und Off-White auf Sunset Orange. | [PNG](round-5/png/28-ant-carry-orange.png) · [SVG](round-5/svg/28-ant-carry-orange.svg) |
+
+**Vier neue Logo-Dateipaare**, jeweils PNG in 1024 × 1024 und eigenständig editierbare
+SVG-Vektorformen. [Vergleich als PNG](round-5/overview.png) ·
+[editierbare SVG-Übersicht](round-5/overview.svg), einschließlich 60-Pixel-Vorschauen.
+
+Die Ameisen sind stilisiert, aber bewusst mit **drei Hauptkörperteilen, schmaler
+Taille, sechs Beinen und zwei geknickten Fühlern** konstruiert. Keine Flügel, Augen
+oder Comic-Gesichter. Keine externen Bilder, Schriftdateien oder neuen Abhängigkeiten;
+noch keine Auswahl oder App-Integration. Vorherige Entwürfe bleiben unverändert.
+
 ## Runde 4 – chinesisches Wortlogo: 俱乐部
 
-**Aktuelles Briefing:** das chinesische Wort „Club“ als Logo, **vier Designs**.
+**Briefing dieser Runde:** das chinesische Wort „Club“ als Logo, **vier Designs**.
 Verwendet wird **俱乐部**, vereinfachtes Chinesisch für Club im Sinne einer Gruppe
 oder Organisation ([Wörterbucheintrag](https://en.wiktionary.org/wiki/%E4%BF%B1%E4%B9%90%E9%83%A8)).
 Es sind drei vollständige Schriftzeichen: **俱 · 乐 · 部** (U+4FF1, U+4E50, U+90E8),
@@ -116,10 +140,10 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **52 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
-  sechs aus Runde 3 und vier aus Runde 4. Runde 2 ist nur noch Archiv.
+- **56 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
+  sechs aus Runde 3, vier aus Runde 4 und vier aus Runde 5. Runde 2 ist nur noch Archiv.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
@@ -137,12 +161,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 PNG-Exporte mit librsvg, vom Repository-Stamm aus:
 
 ```sh
-for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-2/svg/*.svg docs/design/app-icons/round-3/svg/*.svg docs/design/app-icons/round-4/svg/*.svg; do
+for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-*/svg/*.svg; do
   folder=$(dirname "$(dirname "$source")")
   name=$(basename "$source" .svg)
   rsvg-convert "$source" -o "$folder/png/$name.png"
 done
-for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-2/overview.svg docs/design/app-icons/round-2/colorways.svg docs/design/app-icons/round-3/overview.svg docs/design/app-icons/round-4/overview.svg; do
+for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-*/*.svg; do
   rsvg-convert "$sheet" -o "${sheet%.svg}.png"
 done
 ```

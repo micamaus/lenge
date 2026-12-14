@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="27-ant-colony-violet-title 27-ant-colony-violet-desc" data-motif="ant">
+<title id="27-ant-colony-violet-title">Lenge — Ameise C: Colony</title>
+<desc id="27-ant-colony-violet-desc">Eine Ameise im ursprünglichen vierteiligen Club-Abzeichen: Tiefschwarz und Lime auf Violett als Verbindung zu Gemeinschaft und Zusammenarbeit. Gemeinsam stärker. Bewusst stilisiert, mit drei Hauptkörperteilen, sechs Beinen und zwei geknickten Fühlern. Logo-Entwurf, Runde 5.</desc>
+<rect width="1024" height="1024" fill="#8B5CFF"/>
+<g data-role="original-club-badge" fill="#B6F23A"><circle cx="382" cy="382" r="180"/><circle cx="642" cy="382" r="180"/><circle cx="382" cy="642" r="180"/><circle cx="642" cy="642" r="180"/></g>
+<g data-anatomy="ant" data-view="top" transform="translate(512 493) scale(0.66)">
+<g fill="none" stroke="#0E0E10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+<path data-part="leg" data-side="left" data-pair="fore" d="M-32 -68L-158 -142L-224 -90"/>
+<path data-part="leg" data-side="right" data-pair="fore" d="M32 -68L158 -142L224 -90"/>
+<path data-part="leg" data-side="left" data-pair="middle" d="M-42 -8L-192 -20L-246 62"/>
+<path data-part="leg" data-side="right" data-pair="middle" d="M42 -8L192 -20L246 62"/>
+<path data-part="leg" data-side="left" data-pair="hind" d="M-30 46L-150 128L-160 222"/>
+<path data-part="leg" data-side="right" data-pair="hind" d="M30 46L150 128L160 222"/>
+</g>
+<g fill="none" stroke="#0E0E10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+<path data-part="antenna" data-side="left" d="M-49 -232L-72 -282L-130 -310"/>
+<path data-part="antenna" data-side="right" d="M49 -232L72 -282L130 -310"/>
+</g>
+<path data-part="neck" d="M0 -112V-82" stroke="#0E0E10" stroke-width="30"/>
+<path data-part="petiole-stem" d="M0 42V156" stroke="#0E0E10" stroke-width="28"/>
+<circle data-part="petiole-node" cx="0" cy="99" r="25" fill="#0E0E10"/>
+<ellipse data-part="head" cx="0" cy="-174" rx="82" ry="78" fill="#0E0E10"/>
+<ellipse data-part="thorax" cx="0" cy="-20" rx="47" ry="78" fill="#0E0E10"/>
+<ellipse data-part="abdomen" cx="0" cy="260" rx="112" ry="124" fill="#0E0E10"/>
+</g>
+</svg>
