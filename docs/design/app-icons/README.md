@@ -1,10 +1,33 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit Lime-Details am pinken Pferd vorne**.
-Stern, Mähne und Augendetails im Grün des mittleren Pferdes; der Weiß-Versuch
-ist verworfen. Die übrige Illustration bleibt erhalten. Noch nicht final
-freigegeben oder in die App integriert. Runden 1–6 bleiben verworfene Historie.
+**Aktueller Fokus:** **Blue Pop mit mehr Abstand zwischen den Hinterbeinen**.
+Alle drei Pferde einheitlich angepasst; Farben und Details einschließlich der
+Lime-Akzente vorne bleiben erhalten. Noch nicht final freigegeben oder in die App
+integriert. Runden 1–6 und der Weiß-Versuch bleiben verworfene Historie.
+
+## Runde 17 – mehr Luft zwischen den Hinterbeinen
+
+**Auftrag:** die Hinterbeine etwas weiter auseinanderstellen, damit dazwischen
+mehr freier Raum entsteht, ähnlich wie bei den Vorderbeinen.
+
+- **Beide Hinterbeine leicht um die Hüfte aufgefächert**, bei allen drei Pferden gleich.
+  Beine nicht verlängert oder verzerrt; weiche Rundungen und gerade Hufenden bleiben erhalten.
+- **Vorderbeine, Körper, Schweife, Größen und Positionen unverändert.** Auch Farben,
+  Augen, Mähnen und Sterne bleiben wie in Runde 16: Lime vorne, Pink am weißen Pferd.
+
+![Blue Pop vorher und nachher: mehr Abstand zwischen den Hinterbeinen](round-17/overview.png)
+
+**[PNG 1024 × 1024](round-17/png/65-wild-blue-pop-open-hindlegs.png) ·
+[Editierbares SVG](round-17/svg/65-wild-blue-pop-open-hindlegs.svg)**
+
+[Vorher/Nachher als PNG](round-17/overview.png) · [Vergleich als SVG](round-17/overview.svg),
+mit gleich großen Hinterbein-Details und 60-/120-Pixel-Vorschauen.
+[Vorherige Fassung](round-16/png/64-wild-blue-pop-lime-details.png) unverändert archiviert.
+Keine App-Integration oder finale Freigabe.
+
+<details>
+<summary>Runde 16 – grüne Details vorne, unveränderte Basis der Bein-Korrektur</summary>
 
 ## Runde 16 – grüne Details vorne statt Weiß
 
@@ -24,6 +47,8 @@ Grünton des zweiten, mittleren Pferdes gestalten.
 
 [Weiß-Versuch aus Runde 15](round-15/png/63-wild-blue-pop-white-eye.png) verworfen,
 aber unverändert archiviert. Keine App-Integration oder finale Freigabe.
+
+</details>
 
 <details>
 <summary>Runde 15 – weißes Auge verworfen, unverändertes Archiv</summary>
@@ -485,12 +510,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **92 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–16,
+- **93 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–17,
   zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
-  Runden 1–6. Dazu 15 Vergleichsblätter.
+  Runden 1–6. Dazu 16 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–16 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–17 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
