@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **Basis aus Runde 19 bleibt gewählt** –
-  weißes Pferd mit Pink, schwarzes mit Lime, pinkes mit Blau. Bilddateien unverändert;
-  die beiden Runde-20-Varianten bleiben im Archiv. PNG/SVG, noch keine finale
-  Icon-Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Basis aus Runde 19 mit feiner
+  schwarzer Kontur um die grüne Augenmitte des schwarzen Pferdes** (Runde 21).
+  Alle übrigen Details und Formen unverändert; Runde 20 bleibt im Archiv.
+  PNG/SVG und Augenvergleich, noch keine finale Icon-Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

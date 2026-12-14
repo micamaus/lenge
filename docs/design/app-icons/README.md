@@ -1,16 +1,42 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Gewählte Arbeitsbasis: Runde 19 unverändert beibehalten.** Weißes Pferd mit
-pinken Details, schwarzes mit Lime-Details, pinkes mit blauen Details.
+**Aktuell: Runde 19 mit feiner schwarzer Kontur um die grüne Augenmitte des
+schwarzen Pferdes (Runde 21).** Sonst bleibt die gewählte Farb-/Formbasis gleich.
 Die beiden Varianten aus Runde 20 bleiben ungewählte Alternativen im Archiv.
-Keine neuen Bilddateien, finale Icon-Freigabe oder App-Integration. Runden 1–6
-und der frühere Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+Keine finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
+Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 21 – hauchdünne Kontur an der grünen Augenmitte
+
+**Auftrag:** den Augenkern des schwarzen Pferdes mit einer ganz feinen schwarzen
+Linie umranden, damit er deutlicher hervortritt. Basis bleibt Runde 19.
+
+- **Nur die grüne Augenmitte/Pupille des mittleren schwarzen Pferdes** erhält
+  eine Kontur in Tiefschwarz `#0E0E10`, **1,25 lokale SVG-Einheiten** breit
+  (etwa **1 Pixel im 1024er Export**).
+- Grüne Füllung, helle Augenfläche, äußere grüne Augenlinie und Wimpern unverändert.
+  Ebenso sämtliche übrigen Details, Farben, Formen, Größen, Positionen und Hinterbeine.
+  Genau zwei Grafikattribute ergänzt: `stroke` und `stroke-width` an dieser einen Pupille.
+
+![Vorher und nachher mit vergrößertem Augendetail: feine schwarze Kontur um die grüne Augenmitte](round-21/overview.png)
+
+**[PNG 1024 × 1024](round-21/png/72-wild-blue-pop-ink-eye-outline.png) ·
+[Editierbares SVG](round-21/svg/72-wild-blue-pop-ink-eye-outline.svg)**
+
+[Vergleich als PNG](round-21/overview.png) · [SVG](round-21/overview.svg), mit identisch
+vergrößerten Augenausschnitten und 60-/120-Pixel-Vorschauen.
+[Gewählte Basis aus Runde 19](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png)
+und alle früheren Exporte bleiben unverändert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 19 – gewählte Farb-/Formbasis, unveränderte Originalexporte</summary>
 
 ## Runde 19 – Variante C: Pink am weißen Pferd, Blau vorne
 
-**Auswahl:** Bei dieser unveränderten Basis bleiben. Die beiden Varianten aus
-Runde 20 werden nicht gewählt; Formen, Farben und Exporte bleiben wie in Runde 19.
+**Auswahl:** Diese Farb-/Formbasis bleibt gewählt. Runde 21 ergänzt nur die feine
+Kontur an der grünen Augenmitte des schwarzen Pferdes. Die beiden Runde-20-Varianten
+bleiben ungewählte Alternativen; die ursprünglichen Runde-19-Exporte bleiben unverändert.
 
 **Auftrag:** mit Variante C weiterarbeiten, die Details des weißen Pferdes pink
 und die des pinken Pferdes blau machen.
@@ -30,6 +56,8 @@ und die des pinken Pferdes blau machen.
 [Vorher/Nachher als PNG](round-19/overview.png) · [SVG](round-19/overview.svg), mit
 60-/120-Pixel-Vorschauen. [Ursprüngliche Variante C](round-18/png/68-wild-blue-pop-middle-ink.png)
 und alle vorherigen Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 20 – nicht gewählt, beide Varianten unverändert archiviert</summary>
@@ -602,13 +630,13 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **99 vollständige SVG/PNG-Paare**: zwei aus Runde 20, ein Feinschliff aus
-  Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus
-  Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 19 Vergleichsblätter.
+- **100 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 21, zwei aus
+  Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein Feinschliff
+  aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und
+  60 verworfene aus Runden 1–6. Dazu 20 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–20 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–21 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
