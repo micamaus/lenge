@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **Basis aus Runde 19 mit feiner
-  schwarzer Kontur um die grüne Augenmitte des schwarzen Pferdes** (Runde 21).
-  Alle übrigen Details und Formen unverändert; Runde 20 bleibt im Archiv.
-  PNG/SVG und Augenvergleich, noch keine finale Icon-Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **grüner Stern am schwarzen Pferd
+  15 % größer** (Runde 22), ohne Verschiebung. Feine Augenkontur und alle übrigen
+  Details bleiben erhalten; Basis aus Runde 19, Runde 20 im Archiv. PNG/SVG und
+  Sternvergleich, noch keine finale Icon-Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

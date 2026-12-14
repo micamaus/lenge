@@ -1,11 +1,35 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Runde 19 mit feiner schwarzer Kontur um die grüne Augenmitte des
-schwarzen Pferdes (Runde 21).** Sonst bleibt die gewählte Farb-/Formbasis gleich.
+**Aktuell: grüner Stern am schwarzen Pferd 15 % größer (Runde 22).** Die feine
+Augenkontur aus Runde 21 und die gewählte Farb-/Formbasis aus Runde 19 bleiben erhalten.
 Die beiden Varianten aus Runde 20 bleiben ungewählte Alternativen im Archiv.
 Keine finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
 Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 22 – grüner Stern am schwarzen Pferd etwas größer
+
+**Auftrag:** den Stern etwas vergrößern; hier den grünen Bauchstern des schwarzen
+Pferdes, an dem zuletzt die Augenmitte verfeinert wurde.
+
+- **Nur dieser Stern wächst gleichmäßig um 15 %**, um den festen lokalen
+  Mittelpunkt `(356, 240)`. Keine Verschiebung; Lime-Farbe und Grundform unverändert.
+- **Feine Augenkontur aus Runde 21 erhalten.** Alle übrigen Details, die Sterne
+  der anderen Pferde, Körper, Farben, Größen, Positionen und Hinterbeine bleiben gleich.
+  Genau ein lokales Skalierungsattribut ergänzt.
+
+![Grüner Stern vorher und nachher: 15 Prozent größer bei unveränderter Position](round-22/overview.png)
+
+**[PNG 1024 × 1024](round-22/png/73-wild-blue-pop-larger-middle-star.png) ·
+[Editierbares SVG](round-22/svg/73-wild-blue-pop-larger-middle-star.svg)**
+
+[Vergleich als PNG](round-22/overview.png) · [SVG](round-22/overview.svg), mit identisch
+vergrößerten Stern-Ausschnitten und 60-/120-Pixel-Vorschauen.
+[Vorherige Fassung](round-21/png/72-wild-blue-pop-ink-eye-outline.png) und alle früheren
+Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 21 – feine Augenkontur, in Runde 22 beibehalten</summary>
 
 ## Runde 21 – hauchdünne Kontur an der grünen Augenmitte
 
@@ -28,6 +52,8 @@ Linie umranden, damit er deutlicher hervortritt. Basis bleibt Runde 19.
 vergrößerten Augenausschnitten und 60-/120-Pixel-Vorschauen.
 [Gewählte Basis aus Runde 19](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png)
 und alle früheren Exporte bleiben unverändert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 19 – gewählte Farb-/Formbasis, unveränderte Originalexporte</summary>
@@ -630,13 +656,13 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **100 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 21, zwei aus
-  Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein Feinschliff
-  aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und
-  60 verworfene aus Runden 1–6. Dazu 20 Vergleichsblätter.
+- **101 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 21–22,
+  zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein
+  Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus
+  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 21 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–21 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–22 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
