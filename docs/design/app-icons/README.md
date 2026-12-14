@@ -1,10 +1,42 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** Feinschliff von **Blue Pop (D, Runde 9)** – dieselben drei
-rennenden Pferde auf Electric Blue, jetzt etwas größer und in den Details verfeinert.
+**Aktueller Fokus:** **Blue Pop mit harmonisierten Details** – dieselbe größere
+Dreierherde auf Electric Blue, mit ruhigerer, gemeinsamer Formensprache.
 Die Richtung ist für die Weiterarbeit gewählt, noch nicht final freigegeben oder
 in die App integriert. Runden 1–6 bleiben verworfene Historie.
+
+## Runde 11 – Blue Pop, harmonisch abgestimmte Details
+
+**Auftrag:** die Details weiter verfeinern und möglichst harmonisch aufeinander abstimmen.
+Keine neue Motivrichtung oder Auswahlmatrix; die größere Fassung bleibt die Basis.
+
+![Blue Pop vorher und nachher: abgestimmte Augen, Mähnen, Stickblumen und Konturen](round-11/overview.png)
+
+- **Ruhigere Augen:** leicht kompakter, mit feinerer Kontur und geschwungenen Wimpern.
+  Pupillen und Wimpern nutzen jetzt ebenfalls Electric Blue statt separatem Schwarz.
+- **Ein gemeinsamer Rhythmus:** drei gleiche Mähnenstreifen folgen dem Halsverlauf;
+  exakt gleiche Abstände, gleiche Strichstärke und runde Enden auf allen Pferden.
+- **Symmetrische Stickblumen:** vier identische Spitzen mit tangential verbundenen
+  Kurven; etwas mehr Luft um das Motiv, keine zusätzlichen Ornamente.
+- **Fließendere Konturen:** weichere Rücken-/Hals-, Ohr- und Schnauzenübergänge,
+  leichtere Schweife mit stetigen Bögen und weichere Knie bei weiterhin flachen Hufenden.
+
+Beibehalten: drei rennende Pferde, Laufrichtung und Größenverhältnisse sowie
+Off-White, Lime und Pink auf Electric Blue. Die **12-%-Skalierung aus Runde 10**
+bleibt erhalten; nur ein kleiner optischer Feinausgleich der Gesamtgruppe.
+
+**[PNG 1024 × 1024](round-11/png/59-wild-blue-pop-harmony.png) ·
+[Editierbares SVG](round-11/svg/59-wild-blue-pop-harmony.svg)**
+
+[Vorher/Nachher als PNG](round-11/overview.png) · [Vergleich als SVG](round-11/overview.svg),
+mit 60-/120-Pixel-Vorschauen und gleich großen Detailvergleichen.
+[Vorherige Fassung](round-10/png/58-wild-blue-pop-refined.png) ·
+[vorheriges SVG](round-10/svg/58-wild-blue-pop-refined.svg) bleiben unverändert.
+Keine finale Freigabe, App-Integration oder Änderung des übrigen UI-Stils.
+
+<details>
+<summary>Runde 10 – erster Blue-Pop-Feinschliff und Vergrößerung, unveränderte Vergleichsbasis</summary>
 
 ## Runde 10 – Blue Pop, größer und verfeinert
 
@@ -31,6 +63,8 @@ Detailvergleiche ohne den zusätzlichen Skalierungssprung.
 [Bisheriges Blue Pop](round-9/png/51-wild-blue-pop.png) ·
 [bisheriges SVG](round-9/svg/51-wild-blue-pop.svg) bleiben unverändert archiviert.
 Keine App-Integration, finale Freigabe oder Änderung des übrigen UI-Stils.
+
+</details>
 
 <details>
 <summary>Runde 9 – zehn Varianten; Blue Pop (D) ist die Basis des aktuellen Feinschliffs</summary>
@@ -332,12 +366,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **86 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 10, zehn aus Runde 9,
-  zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu
-  13 Vergleichsblätter.
+- **87 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 11 und 10,
+  zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
+  Runden 1–6. Dazu 14 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–10 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–11 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

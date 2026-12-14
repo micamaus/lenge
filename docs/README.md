@@ -31,9 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue-Pop-Feinschliff** –
-  die Dreierherde auf Electric Blue ist 12 % größer, Augen und Stickdetails sind
-  verfeinert. PNG/SVG und Vorher/Nachher; noch keine finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **harmonisierte Blue-Pop-Details** –
+  ruhigere Augen, abgestimmte Mähnen und Stickblumen, fließendere Konturen.
+  Größere Dreierherde beibehalten; PNG/SVG und Vorher/Nachher, noch keine finale
+  Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.
