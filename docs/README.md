@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): Neustart mit fünf neuen Richtungen:
-  abstrakte Gemeinschaft, zwei verspielte Motive, Neon-Pop und eine Pferdeherde nach
-  dem gelieferten Foto. Alle bisherigen Entwürfe sind verworfen; nur die Palette
-  bleibt. PNG und SVG; noch keine finale Auswahl oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): Der Pferde-/Herdenansatz
+  **Wild Company** gefällt. Aktuell zehn weitere, bewusst unterschiedliche
+  Pferde-Icons – von Folk-Art über abstrakte Signets bis zu Neon und Papierfaltung.
+  PNG und SVG; noch keine finale Auswahl oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

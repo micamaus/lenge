@@ -1,13 +1,47 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Neustart: Alle bisherigen Richtungen sind verworfen.** Nur die Palette bleibt;
-Runden 1–6 sind eingeklappte Historie, keine Favoriten oder aktuellen Vorschläge.
-Noch kein finales Icon ausgewählt oder in die App integriert.
+**Aktueller Ansatz:** Das Pferde-/Herdenmotiv **Wild Company (E, Runde 7)** gefällt.
+Dazu gibt es jetzt zehn weitere, deutlich unterschiedliche Pferde-Studien.
+Runden 1–6 bleiben verworfene Historie. Noch kein finales Icon ausgewählt oder
+in die App integriert.
+
+## Runde 8 – zehn neue Pferde-Richtungen
+
+**Briefing:** Der Pferde-Ansatz ist gut; gewünscht sind **zehn weitere Icons**, die
+sich möglichst deutlich voneinander abheben. Ausgangspunkt bleiben Folk-Art-Pferd,
+gemeinsame Bewegung und die vereinbarte Palette – keine bloße Farbmatrix.
+
+![A–E: Folk Solo, Kindred, Stride, Roundup und Mane Flow](round-8/overview-01.png)
+
+![F–J: Patchwork, Herdmark, Afterimage, Pocket Pony und Paper Run](round-8/overview-02.png)
+
+| Variante | Eigenständige Richtung | Colorway | Dateien |
+| --- | --- | --- | --- |
+| **A · Folk Solo** | Stehendes Textil-/Spielzeugpferd mit Bauchblume, Ziernähten und gestreifter Mähne; nah am Referenzfoto. | Pink und Blue auf Off-White. | [PNG](round-8/png/38-folk-solo-cream.png) · [SVG](round-8/svg/38-folk-solo-cream.svg) |
+| **B · Kindred** | Zwei spiegelbildliche Pferdeporträts mit gemeinsamem Zielpunkt statt vollständiger Körper. | Blue, Pink und Lime auf Off-White. | [PNG](round-8/png/39-kindred-cream.png) · [SVG](round-8/svg/39-kindred-cream.svg) |
+| **C · Stride** | Sportliches Einzelpferd im Galopp als geschwungene Silhouette, ohne Folk-Ornamente. | Tiefschwarz auf Sunset Orange. | [PNG](round-8/png/40-stride-orange.png) · [SVG](round-8/svg/40-stride-orange.svg) |
+| **D · Roundup** | Drei bekannte Folk-Pferdesilhouetten neu als kreisende Herde um ein gemeinsames Zentrum. | Off-White und Lime auf Blue. | [PNG](round-8/png/41-roundup-blue.png) · [SVG](round-8/svg/41-roundup-blue.svg) |
+| **E · Mane Flow** | Elegantes, großes Pferdeprofil mit fließender Mähne und wenigen Flächen statt ganzer Körper. | Off-White und Pink auf Violett. | [PNG](round-8/png/42-mane-flow-violet.png) · [SVG](round-8/svg/42-mane-flow-violet.svg) |
+| **F · Patchwork** | Kantiges Ganzkörper-Pferd als Farbmosaik mit Rauten-Stickmotiv. | Pink, Orange, Lime und Blue auf Off-White. | [PNG](round-8/png/43-patchwork-cream.png) · [SVG](round-8/svg/43-patchwork-cream.svg) |
+| **G · Herdmark** | Abstraktes, symmetrisches Signet: zwei Pferdeköpfe bilden ein Hufeisen. | Lime auf Blue. | [PNG](round-8/png/44-herdmark-blue.png) · [SVG](round-8/svg/44-herdmark-blue.svg) |
+| **H · Afterimage** | Kantige Pferdebüste als Neon-Kontur mit Farbversatz und Bewegungslinien. | Off-White, Blue und Pink auf Tiefschwarz. | [PNG](round-8/png/45-afterimage-night.png) · [SVG](round-8/svg/45-afterimage-night.svg) |
+| **I · Pocket Pony** | Weiche, freundliche Frontansicht mit Stirnlocke und breitem Maul, bewusst charakterhafter. | Off-White und Blue auf Pink. | [PNG](round-8/png/46-pocket-pony-pink.png) · [SVG](round-8/svg/46-pocket-pony-pink.svg) |
+| **J · Paper Run** | Ganzkörper-Pferd aus gefalteten Papierflächen und Dreiecken, ohne Stickornamente. | Off-White, Violett und Blue auf Lime. | [PNG](round-8/png/47-paper-run-lime.png) · [SVG](round-8/svg/47-paper-run-lime.svg) |
+
+**Genau zehn neue SVG/PNG-Paare**, jeweils PNG in 1024 × 1024. Unterschiede in
+Silhouette, Perspektive, Komposition und Ausarbeitung, nicht nur in der Farbe.
+[Übersicht A–E](round-8/overview-01.png) · [SVG](round-8/overview-01.svg) ·
+[Übersicht F–J](round-8/overview-02.png) · [SVG](round-8/overview-02.svg), jeweils
+mit 60-Pixel-Vorschauen. Der bisherige Wild-Company-Entwurf bleibt unverändert.
+Noch keine finale Auswahl, App-Integration oder Änderung des übrigen UI-Stils.
 
 ## Runde 7 – fünf neue Richtungen
 
-**Neues Briefing:** zuerst ein minimales, abstraktes Zeichen für Menschen, die sich
+**Neues Feedback:** E · Wild Company gefällt als Ansatz und ist Ausgangspunkt für
+die zehn Pferde-Studien in Runde 8; noch keine finale Auswahl.
+
+**Briefing dieser Runde:** zuerst ein minimales, abstraktes Zeichen für Menschen, die sich
 zu einem gemeinsamen Vorhaben zusammenschließen. Dazu zwei eigenständige,
 verspielte Richtungen, ein extrem poppiges Icon mit TikTok-artiger Energie und ein
 Pferde-/Herdenmotiv nach dem bereitgestellten Foto. Keine Weiterentwicklung der
@@ -215,10 +249,11 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **65 vollständige SVG/PNG-Paare**: fünf aktuelle aus Runde 7 und 60 verworfene
-  aus Runden 1–6. Dazu acht Vergleichsblätter. Alte Exporte bleiben unverändert.
+- **75 vollständige SVG/PNG-Paare**: zehn neue aus Runde 8, fünf aus Runde 7
+  und 60 verworfene aus Runden 1–6. Dazu zehn Vergleichsblätter. Alte Exporte
+  bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–7 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–8 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
