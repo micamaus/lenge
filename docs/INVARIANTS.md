@@ -38,6 +38,11 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
    für deren Mitglieder zugänglich; eigene Serverdaten samt Backups/Logs bleiben
    in der EU. DSGVO-Konformität ist umzusetzen und zu prüfen, nicht durch diesen
    Plan belegt. Siehe [Konto und Datenschutz](README.md#konto-sync-und-datenschutz--entschieden).
+10. **Design und Ton (bestätigt):** Minimalistisch und clean, Energie aus der
+    [festgelegten Palette](README.md#gefühl-und-design--entschieden), große
+    fette Sans-Serif-Zahlen, kurze belohnende Abhak-Animationen und Dark Mode
+    mit leuchtenden Farben. Nicht verspielt-kindlich oder überladen; keine
+    Schuld-Texte, auch nach einem Fehltag.
 
 ## Never miss twice – entschieden
 
@@ -65,6 +70,9 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 
 ## Vor der Umsetzung entscheiden
 
+- **Design:** Farbrollen/-kombinationen und Kontraste, konkrete Schriftfamilie,
+  helle Darstellung und Standardmodus. Für die spätere Prüfung vorgeschlagen:
+  lesbare große Schrift und eine reduzierte Animation bei „Bewegung reduzieren“.
 - **Konto/Sync:** Nutzung vor Erstanmeldung, Sitzungsverhalten, Konflikte,
   Tageszuordnung bei spätem Sync, Wiederherstellung und mehrere Geräte.
 - **Private Challenge:** Einladung/Beitritt, sichtbare Daten, Wertung und

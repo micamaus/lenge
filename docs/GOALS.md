@@ -8,7 +8,9 @@ Siehe [Planung und Interview](README.md).
 
 - Menschen helfen, Gewohnheiten gemeinsam aufzubauen: Accountability und
   positive Konkurrenz statt eines rein persönlichen Trackers.
-- Eine ästhetische, minimalistische Basis mit vibranten, energischen Farben.
+- Minimalistisch und clean; Energie aus Farben statt Überladung. Große fette
+  Sans-Serif-Zahlen, kurze belohnende Abhak-Animationen und leuchtender Dark Mode.
+  Siehe [Design und exakte Farbpalette](README.md#gefühl-und-design--entschieden).
 - Schon in Version 1: private Challenge mit Leaderboard und Apple-Anmeldung.
 - Später: erweiterte soziale Funktionen und teilbare Erfolge für TikTok/Instagram.
 

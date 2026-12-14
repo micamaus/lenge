@@ -15,7 +15,8 @@ und in den Grundlagen ergänzt; Vorschläge sind noch keine Entscheidungen.
 Lenge (lenge.club) hilft beim gemeinsamen Aufbau von Gewohnheiten durch
 Accountability und positive Konkurrenz. Die Basis ist ein ästhetischer
 Habit-Tracker; schon die erste Version ergänzt eine private Challenge mit Leaderboard.
-Das Design soll minimalistisch sein, mit vibranten, energischen Farben.
+Das Design ist minimalistisch und clean; Energie kommt aus Farben, nicht aus
+Überladung.
 
 **Für die erste Version gewünscht:** Mehrere tägliche Gewohnheiten anlegen,
 jeweils mit eigenem Ja/Nein-Haken abhaken, Streaks nach „Never miss twice“
@@ -99,6 +100,33 @@ ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
   EU-Hosting allein belegt keine DSGVO-Konformität; bislang ist nichts davon
   implementiert oder geprüft.
 
+## Gefühl und Design – entschieden
+
+- **Minimalistisch und clean, vibrant und energisch.** Farbe liefert die
+  Energie, nicht eine überladene Oberfläche.
+- **Typografie:** Fette Sans-Serif für große Zahlen; eine konkrete
+  Schriftfamilie ist noch nicht ausgewählt.
+- **Abhaken:** Knackige, kurze und belohnende Animationen.
+- **Dark Mode:** Die Farben sollen leuchten, ohne die Oberfläche zu überladen.
+  Das legt noch keinen ausschließlich dunklen Modus fest.
+- **No-Gos:** verspielt-kindlich, überladen, Schuld-Texte. Nach einem Fehltag
+  locker und motivierend, wie „Okay, passiert. Heute geht's weiter.“
+  Die App startet weiterhin Englisch; der Text beschreibt den Ton.
+
+| Farbe | Hex |
+| --- | --- |
+| Electric Blue | `#2F5BFF` |
+| Hot Pink | `#FF3D8B` |
+| Sunset Orange | `#FF7A1A` |
+| Lime | `#B6F23A` |
+| Violett | `#8B5CFF` |
+| Off-White | `#FAFAF7` |
+| Tiefschwarz | `#0E0E10` |
+
+Konkrete Farbrollen/-kombinationen, Kontraste, helle Darstellung und
+Standardmodus sind vor der Umsetzung zu klären. Die Palette ist noch kein
+fertiges oder auf Lesbarkeit geprüftes Oberflächendesign.
+
 ## Schritte nach dem Interview
 
 1. Antworten und ausführlichen Prompt abgleichen; offene Regeln einschließlich
@@ -134,8 +162,10 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 7. **Konto und Daten – beantwortet:** Apple-Anmeldung, private Challenge mit
    Leaderboard ab Version 1. Persönlicher Tracker offline mit späterem Sync;
    EU-Datenhaltung und DSGVO-Konformität als zu erfüllende Anforderungen.
-8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und
-   weitere No-Gos für Ton oder Design. Ermutigung nach einem Fehltag ist bestätigt.
+8. **Gefühl und Design – beantwortet:** Minimalistisch/clean, Energie aus der
+   festgelegten Farbpalette, große fette Sans-Serif-Zahlen, kurze belohnende
+   Abhak-Animationen und leuchtender Dark Mode. Nicht verspielt-kindlich,
+   überladen oder vorwurfsvoll; nach Fehltagen locker und motivierend.
 
 Weitere Entscheidungen – etwa Erinnerungen und genaue Challenge-Sichtbarkeit –
 klären wir vor der betroffenen Umsetzung. Bezahlversion und öffentlicher Start
