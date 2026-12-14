@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **gesamte Pferdegruppe weitere
-  8 % größer** (Runde 24), weiterhin zentriert. Proportionen, große Sterne und
-  feine Augenkontur erhalten; PNG/SVG und Größenvergleich, noch keine finale
-  Icon-Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **gesamte Pferdegruppe nochmals
+  3 % größer** (Runde 25, gegenüber Runde 24), weiterhin zentriert. Proportionen,
+  große Sterne und feine Augenkontur erhalten; PNG/SVG und Größenvergleich,
+  noch keine finale Icon-Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.
