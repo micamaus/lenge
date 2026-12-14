@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): Der Pferde-/Herdenansatz
-  **Wild Company** gefällt. Aktuell zehn weitere, bewusst unterschiedliche
-  Pferde-Icons – von Folk-Art über abstrakte Signets bis zu Neon und Papierfaltung.
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell zehn Versionen von
+  **genau den drei rennenden Wild-Company-Pferden** aus Runde 7. Nur Farben,
+  Größenverhältnisse und Abstände variieren, keine neuen Pferdemotive.
   PNG und SVG; noch keine finale Auswahl oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.

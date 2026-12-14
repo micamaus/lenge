@@ -1,14 +1,58 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Ansatz:** Das Pferde-/Herdenmotiv **Wild Company (E, Runde 7)** gefällt.
-Dazu gibt es jetzt zehn weitere, deutlich unterschiedliche Pferde-Studien.
-Runden 1–6 bleiben verworfene Historie. Noch kein finales Icon ausgewählt oder
-in die App integriert.
+**Aktueller Fokus:** genau die **drei rennenden Pferde aus Wild Company (E, Runde 7)**.
+Runde 9 variiert nur Farben, gleichmäßige Größen und Abstände dieses Motivs –
+keine neuen Pferde-Silhouetten. Runden 1–6 bleiben verworfene Historie.
+Noch kein finales Icon ausgewählt oder in die App integriert.
+
+## Runde 9 – dieselben drei Pferde, zehn Varianten
+
+**Präzisierung:** Gewünscht sind zehn Versionen des ursprünglichen Dreier-Galopps,
+nicht zehn neue Pferdemotive wie in Runde 8. **Alle zehn behalten exakt dieselben
+Pferdeformen, Posen, Augen, Mähnen und Bauchblumen.** Geändert sind ausschließlich
+Farben, Positionen und gleichmäßige Skalierung; keine Spiegelung, Drehung oder
+Verzerrung. Alle drei Pferde laufen weiterhin nach rechts.
+[Unverändertes Original: Wild Company, Runde 7 · E](round-7/png/37-wild-company-cream.png) ·
+[Original-SVG](round-7/svg/37-wild-company-cream.svg).
+
+![A–E: Classic XL, Classic Air, Equal Crew, Blue Pop und Pink Ink](round-9/overview-01.png)
+
+![F–J: Lime Hero, Violet Ice, Night Festival, Orange Rally und Blue Print](round-9/overview-02.png)
+
+| Variante | Farbwelt | Größe / Anordnung | Dateien |
+| --- | --- | --- | --- |
+| **A · Classic XL** | Original: Violett, Blue und Pink auf Off-White. | Ganze Originalgruppe auf **110 %**, gleichmäßig um die Bildmitte vergrößert. | [PNG](round-9/png/48-wild-classic-xl-cream.png) · [SVG](round-9/svg/48-wild-classic-xl-cream.svg) |
+| **B · Classic Air** | Dieselben Originalfarben. | Ganze Originalgruppe auf **82 %**, mehr Luft am Rand. | [PNG](round-9/png/49-wild-classic-air-cream.png) · [SVG](round-9/svg/49-wild-classic-air-cream.svg) |
+| **C · Equal Crew** | Dieselben Originalfarben. | Alle drei Pferde gleich groß (**0,74 / 0,74 / 0,74**), eng diagonal gestaffelt. | [PNG](round-9/png/50-wild-equal-crew-cream.png) · [SVG](round-9/svg/50-wild-equal-crew-cream.svg) |
+| **D · Blue Pop** | Off-White, Lime und Pink auf Electric Blue. | **Originalgrößen und -positionen**, nur neue Farben. | [PNG](round-9/png/51-wild-blue-pop.png) · [SVG](round-9/svg/51-wild-blue-pop.svg) |
+| **E · Pink Ink** | Schwarze Pferde auf Hot Pink, helle Bauchblumen. | Alle drei **0,65**, lockerer vertikaler Abstand. | [PNG](round-9/png/52-wild-pink-ink.png) · [SVG](round-9/svg/52-wild-pink-ink.svg) |
+| **F · Lime Hero** | Schwarz, Blue und Violett auf Lime. | **0,46 / 0,68 / 1,02**: deutlich größerer Vorreiter, kleine Begleiter. | [PNG](round-9/png/53-wild-lime-hero.png) · [SVG](round-9/svg/53-wild-lime-hero.svg) |
+| **G · Violet Ice** | Off-White-Pferde auf Violett, bunte Stickdetails. | Alle drei **0,72**, locker und überwiegend vertikal gestaffelt. | [PNG](round-9/png/54-wild-violet-ice.png) · [SVG](round-9/svg/54-wild-violet-ice.svg) |
+| **H · Night Festival** | Violett, Pink und Lime auf Tiefschwarz. | **Dieselbe XL-Komposition wie A**, als direkter Colorway-Vergleich. | [PNG](round-9/png/55-wild-night-festival.png) · [SVG](round-9/svg/55-wild-night-festival.svg) |
+| **I · Orange Rally** | Off-White, Blue und Schwarz auf Sunset Orange. | **0,54 / 0,70 / 0,78**, weiter nach vorn versetzt, breitere Diagonale. | [PNG](round-9/png/56-wild-orange-rally.png) · [SVG](round-9/svg/56-wild-orange-rally.svg) |
+| **J · Blue Print** | Blaue Pferde auf Off-White, helle Stickdetails. | Alle drei **0,70**, ruhige Staffelung mit größerem vertikalem Abstand. | [PNG](round-9/png/57-wild-blue-print-cream.png) · [SVG](round-9/svg/57-wild-blue-print-cream.svg) |
+
+Skalierungsfaktoren beziehen sich auf dieselbe lokale Pferde-Vektorform, jeweils
+hinten / Mitte / vorne. Das Original nutzt **0,62 / 0,75 / 0,90**. Die Prozentwerte
+bei A/B beziehen sich dagegen auf die gesamte Originalgruppe, nicht aufs Einzelpferd.
+
+**Genau zehn neue SVG/PNG-Paare**, PNG jeweils 1024 × 1024.
+[Übersicht A–E](round-9/overview-01.png) · [SVG](round-9/overview-01.svg) ·
+[Übersicht F–J](round-9/overview-02.png) · [SVG](round-9/overview-02.svg), jeweils
+mit 60-Pixel-Vorschauen und dem unveränderten Original oben rechts als Referenz.
+Das Original und alle früheren Exporte bleiben unverändert. Keine finale Auswahl,
+App-Integration oder Änderung des übrigen UI-Stils.
+
+<details>
+<summary>Runde 8 – breitere Pferde-Motivsuche, nicht der aktuelle Fokus</summary>
 
 ## Runde 8 – zehn neue Pferde-Richtungen
 
-**Briefing:** Der Pferde-Ansatz ist gut; gewünscht sind **zehn weitere Icons**, die
+**Einordnung:** Das war die breitere Motivsuche. Aktuell werden ausschließlich
+die ursprünglichen drei rennenden Pferde in Runde 9 weiterverfolgt.
+
+**Briefing dieser Runde:** Der Pferde-Ansatz ist gut; gewünscht sind **zehn weitere Icons**, die
 sich möglichst deutlich voneinander abheben. Ausgangspunkt bleiben Folk-Art-Pferd,
 gemeinsame Bewegung und die vereinbarte Palette – keine bloße Farbmatrix.
 
@@ -36,10 +80,16 @@ Silhouette, Perspektive, Komposition und Ausarbeitung, nicht nur in der Farbe.
 mit 60-Pixel-Vorschauen. Der bisherige Wild-Company-Entwurf bleibt unverändert.
 Noch keine finale Auswahl, App-Integration oder Änderung des übrigen UI-Stils.
 
+</details>
+
+<details>
+<summary>Runde 7 – Ursprung von Wild Company und damalige Alternativen</summary>
+
 ## Runde 7 – fünf neue Richtungen
 
-**Neues Feedback:** E · Wild Company gefällt als Ansatz und ist Ausgangspunkt für
-die zehn Pferde-Studien in Runde 8; noch keine finale Auswahl.
+**Weiterverfolgter Ansatz:** E · Wild Company. Zuerst entstanden die breiteren
+Pferde-Studien in Runde 8; aktuell bleibt Runde 9 exakt bei seiner Dreierherde.
+Noch keine finale Auswahl.
 
 **Briefing dieser Runde:** zuerst ein minimales, abstraktes Zeichen für Menschen, die sich
 zu einem gemeinsamen Vorhaben zusammenschließen. Dazu zwei eigenständige,
@@ -69,6 +119,8 @@ keine Fotodurchpausung; das Originalfoto bleibt außerhalb des Repositorys.
 
 Nur Logo-Studien, keine Freigabe für einen verspielteren UI-Stil. Noch keine Auswahl,
 App-Integration oder nativen iOS-Tests.
+
+</details>
 
 <details>
 <summary>Verworfen: Runden 1–6 – ausschließlich Archiv, keine aktuellen Richtungen</summary>
@@ -249,11 +301,11 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **75 vollständige SVG/PNG-Paare**: zehn neue aus Runde 8, fünf aus Runde 7
-  und 60 verworfene aus Runden 1–6. Dazu zehn Vergleichsblätter. Alte Exporte
-  bleiben unverändert.
+- **85 vollständige SVG/PNG-Paare**: zehn neue aus Runde 9, zehn aus Runde 8,
+  fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu zwölf Vergleichsblätter.
+  Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–8 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–9 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
