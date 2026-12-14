@@ -1,42 +1,96 @@
 # Invariants – Regeln, auf die man sich verlassen kann
 
 Eine Invariante ist eine Regel, die immer gelten soll, auch wenn wir später
-weitere Funktionen ergänzen. Status: Vorschläge zur gemeinsamen Bestätigung,
-noch keine freigegebene technische Spezifikation.
+weitere Funktionen ergänzen. Status: teils bestätigte Leitplanken, teils
+Vorschläge; noch keine freigegebene technische Gesamtspezifikation.
 Siehe [Planung und Interview](README.md).
 
-## Vorgeschlagene Produktregeln
+## Produktregeln
 
-1. **Ehrlicher Fortschritt:** Ein ausgelassener Tag wird nie als erledigt
-   dargestellt. Auch ein erlaubter Fehltag bleibt in der Heatmap sichtbar.
+Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
+
+1. **Ehrlicher Fortschritt (bestätigt):** Ein ausgelassener Tag wird nie als
+   erledigt dargestellt. Auch ein erlaubter Fehltag bleibt in der Heatmap sichtbar.
 2. **Eine gemeinsame Wahrheit:** Tagesansicht, Streak und Heatmap verwenden
    dieselben gespeicherten Erfolge und dieselben Tagesregeln.
-3. **Kein Doppelzählen:** Bei einer täglichen Ja/Nein-Gewohnheit zählt ein Tag
-   höchstens einmal. Gilt nur, falls wir dieses einfache Modell wählen.
-4. **Verlässliches Speichern:** Ein als gespeichert bestätigter Haken bleibt
-   nach Schließen und Neustart erhalten. Gerätesicherung und Sync sind davon
-   getrennte, noch offene Entscheidungen.
-5. **Motivation statt Beschämung:** Ein Fehltag führt zu einem ermutigenden
-   Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
+3. **Ein Haken je Gewohnheit und Tag (bestätigt):** Mehrere tägliche
+   Gewohnheiten haben jeweils einen eigenen Ja/Nein-Status. Ein Haken erledigt
+   keine andere Gewohnheit; erneutes Abhaken zählt nicht zusätzlich.
+   Auch Mengen-Ziele werden zunächst nur als erledigt oder nicht erfasst.
+4. **Offline-Tracker mit Sync (bestätigt):** Persönliche Haken und ihr
+   Zurücknehmen funktionieren offline und bleiben nach Neustart erhalten.
+   Änderungen werden bei wieder verfügbarer Verbindung synchronisiert;
+   Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen.
+5. **Motivation statt Beschämung (bestätigt):** Ein Fehltag führt zu einem
+   ermutigenden Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
 6. **Privat als Ausgangspunkt:** Persönliche Gewohnheiten werden nicht ohne
-   bewusste Freigabe öffentlich oder geteilt. Keine vorsorglichen Social- oder
-   Analyse-Dienste in der ersten Version.
+   bewusste Freigabe öffentlich oder geteilt. Bestätigte Challenge-Sichtbarkeit:
+   Anzeigename und Challenge-Fortschritt für Mitglieder, keine persönlichen
+   Gewohnheiten außerhalb der Challenge. Keine zusätzlichen Analyse-Dienste
+   ohne Entscheidung.
 7. **Verständliches Design:** Farbe vermittelt Energie, ist aber nicht der
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
+8. **Nur heute ändern (bestätigt):** Haken lassen sich nur für heute setzen
+   und zurücknehmen. Vergangene und zukünftige Tage sind nicht änderbar.
+   Rückwirkendes Abhaken kommt später; die genaue Tagesgrenze bleibt offen.
+9. **Konto und Datenhaltung (bestätigte Anforderungen):** Apple-Anmeldung
+   und private Challenge mit Leaderboard ab Version 1. Challenge-Daten sind nur
+   für deren Mitglieder zugänglich; eigene Serverdaten samt Backups/Logs bleiben
+   in der EU. DSGVO-Konformität ist umzusetzen und zu prüfen, nicht durch diesen
+   Plan belegt. Siehe [Konto und Datenschutz](README.md#konto-sync-und-datenschutz--entschieden).
+10. **Design und Ton (bestätigt):** Minimalistisch und clean, Energie aus der
+    [festgelegten Palette](README.md#gefühl-und-design--entschieden), große
+    fette Sans-Serif-Zahlen, kurze belohnende Abhak-Animationen und Dark Mode
+    mit leuchtenden Farben. Nicht verspielt-kindlich oder überladen; keine
+    Schuld-Texte, auch nach einem Fehltag.
+11. **Challenge-Wertung (bestätigt):** Gleiche tägliche Aufgaben für alle;
+    ein vollständig erledigter Tag zählt genau einen Punkt. Zusätzliche
+    persönliche Gewohnheiten geben keine Punkte, gleiche Punktzahl ergibt
+    gleichen Rang. Fehltage führen weder zu Rauswurf noch zum Verlust früherer
+    Punkte; ein Serienreset ist kein Punktereset. Siehe [Challenge-Regeln](README.md#private-challenge--regeln-bestätigt).
+
+## Never miss twice – entschieden
+
+**Variante B:** Ein einzelner Fehltag lässt die Serie bestehen, erhöht sie
+aber nicht. Die Serie zählt nur tatsächliche Erfolge, nicht die Länge des
+Kalenderzeitraums. Nach einem Erfolg ist ein weiterer einzelner Fehltag
+wieder möglich; entscheidend sind zwei Fehltage direkt hintereinander.
+
+Nach dem zweiten aufeinanderfolgenden Fehltag steht die Serie auf 0. Der
+nächste Erfolg startet bei 1. Bisherige Erfolge und echte Lücken bleiben
+im Kalender bzw. in der Heatmap erhalten; ein Fehltag wird nie aufgefüllt.
+Die Beispiele unten gelten für eine tägliche Gewohnheit und abgeschlossene
+Tage; die genaue Tagesgrenze ist weiterhin offen.
+
+## Bestätigte Sprachleitplanke
+
+Englisch ist die erste App-Sprache, auch auf deutsch eingestellten Geräten der
+DACH-Testrunde. Weitere Sprachen müssen ohne Umbau der Ansichten ergänzbar sein;
+Deutsch wird erst später ausgeliefert. Die geplante native Lokalisierung steht
+in der [Planung](README.md#sprache-und-markt--entschieden).
+
+Übersetzungen betreffen App-Texte, nicht die vom Nutzer eingegebenen
+Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
+übersetzten Anzeigetexten abhängen.
 
 ## Vor der Umsetzung entscheiden
 
-- **Streak:** Endet sie beim ersten Fehltag, oder erst bei zwei Fehltagen
-  hintereinander? „Never miss twice“ allein beantwortet das nicht.
-- **Zählweise bei erlaubter Lücke:** Vorschlag: nur tatsächliche Erfolge zählen.
-  Montag ✓, Dienstag – , Mittwoch ✓ ergibt dann 2, nicht 3. Zwei aufeinanderfolgende
-  Fehltage setzen die Serie zurück; der nächste Erfolg startet wieder bei 1.
-- **Rhythmus:** Nur tägliche Gewohnheiten oder auch ausgewählte Wochentage?
-  Falls Letzteres: Welche Tage gelten überhaupt als verpasst?
+- **Design:** Farbrollen/-kombinationen und Kontraste, konkrete Schriftfamilie,
+  helle Darstellung und Standardmodus. Für die spätere Prüfung vorgeschlagen:
+  lesbare große Schrift und eine reduzierte Animation bei „Bewegung reduzieren“.
+- **Konto/Sync:** Nutzung vor Erstanmeldung, Sitzungsverhalten, Konflikte,
+  Tageszuordnung bei spätem Sync, Wiederherstellung und mehrere Geräte.
+- **Challenge-Details:** konkrete gemeinsame Aufgaben, Start/Dauer, genauer
+  Beitrittsablauf per privatem Link und Einladungsrechte. Ein veralteter oder
+  noch nicht synchronisierter Stand darf nicht als aktuelles gemeinsames
+  Ergebnis erscheinen.
+- **Datenschutz:** EU-Hosting samt Backups/Logs, Dienstleister und mögliche
+  Drittlandtransfers (auch Apple), Auftragsverarbeitung, Rechtsgrundlagen,
+  Hinweise sowie Löschung, Auskunft/Export und Aufbewahrung klären.
+
 - **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
   24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
-- **Korrekturen:** Nur heute abhaken/zurücknehmen oder auch rückwirkend?
 - **Heatmap:** Pro Gewohnheit oder eine Gesamtübersicht? Vorschlag: zunächst
   pro Gewohnheit; zukünftige Tage und Tage vor dem Anlegen sind keine Fehltage.
   Zeitraum und Legende vor der Umsetzung kurz festlegen.
@@ -45,12 +99,45 @@ Siehe [Planung und Interview](README.md).
 
 ## Beispiele für spätere Tests
 
-Erst nach Bestätigung der Regeln als Soll-Verhalten verwenden:
+Für bestätigte Regeln als Soll-Verhalten verwenden, offene Regeln erst nach
+Bestätigung:
 
-- Mehrfaches Abhaken desselben Tages erzeugt keinen zusätzlichen Erfolg.
-- Ein einzelner Fehltag und zwei Fehltage hintereinander zeigen die jeweils
-  vereinbarte Wirkung auf die Serie; die Heatmap zeigt die echten Lücken.
-- Eine erlaubte Korrektur aktualisiert Tagesansicht, Serie und Heatmap gemeinsam.
-- Tageswechsel und Neustart verlieren keine gespeicherten Erfolge.
+- Mehrere Gewohnheiten desselben Tages lassen sich unabhängig abhaken;
+  der Haken einer Gewohnheit verändert die anderen nicht.
+- Einen heutigen Haken setzen, zurücknehmen und erneut setzen zählt
+  höchstens als ein Erfolg dieser Gewohnheit für heute.
+- „2 Liter Wasser“ hat nur den Status erledigt/nicht erledigt, keinen Mengenwert
+  oder Teilfortschritt.
+- Montag ✓, Dienstag –: Serie bleibt 1; mit Mittwoch ✓ wird sie 2, nicht 3.
+  Der Dienstag bleibt im Kalender sichtbar ausgelassen.
+- Montag ✓, Dienstag – , Mittwoch –: Serie 0; Donnerstag ✓ startet bei 1.
+  Die frühere Erledigung und beide Lücken bleiben sichtbar.
+- Montag ✓, Dienstag – , Mittwoch ✓, Donnerstag – , Freitag ✓: Serie 3.
+  Zwei getrennte einzelne Fehltage beenden sie nicht.
+- Nach einem Fehltag erscheint eine ermutigende Nachricht ohne Vorwurf;
+  sie behauptet weder eine Erledigung noch einen höheren Serienstand.
+- Ein heutiger Haken lässt sich zurücknehmen: Heute ist wieder nicht erledigt;
+  Tagesansicht, Serie und Heatmap spiegeln diesen Status gemeinsam wider.
+- Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen;
+  auch für zukünftige Tage lässt sich kein Haken setzen.
+- Tageswechsel und Neustart verlieren keine gespeicherten Erfolge, auch offline.
+- Ein am Montag offline gesetzter Haken lässt sich am Dienstag synchronisieren:
+  spätes Übertragen ist kein nachträgliches Abhaken. Das gilt ebenso für ein
+  am Montag offline erfolgtes Zurücknehmen; es darf keinen doppelten oder
+  wiederhergestellten Haken erzeugen. Genaue Sync-Regeln vorab festlegen.
+- Bei drei Challenge-Aufgaben ergeben zwei Haken noch 0 Tagespunkte; alle
+  drei ergeben 1. Eine zusätzliche persönliche Gewohnheit erhöht die Punkte nicht.
+- Zurücknehmen eines heutigen Challenge-Hakens nimmt den heutigen Tagespunkt
+  zurück, falls der Tag dadurch unvollständig wird. Erneutes Abhaken kann
+  wieder 1, aber nie einen zweiten Punkt für diesen Tag ergeben.
+- Zwei vollständige Challenge-Tage, dann zwei Fehltage: weiterhin 2 Punkte
+  und kein Rauswurf, auch wenn die Serie endet. Gleiche Punktzahlen ergeben
+  denselben Rang.
+- Challenge-Mitglieder sehen Anzeigenamen und Challenge-Fortschritt;
+  zusätzliche persönliche Gewohnheiten bleiben unsichtbar.
+- Apple-Anmeldung ordnet Änderungen dem richtigen Konto zu. Nicht geteilte
+  persönliche Daten sowie private Challenges ohne Mitgliedschaft sind für andere
+  Konten nicht les- oder änderbar; innerhalb der eigenen Challenge gilt die
+  vereinbarte Sichtbarkeit.
 
 Es sind noch keine dieser App-Regeln implementiert oder automatisch getestet.

@@ -14,36 +14,147 @@ und in den Grundlagen ergänzt; Vorschläge sind noch keine Entscheidungen.
 
 Lenge (lenge.club) hilft beim gemeinsamen Aufbau von Gewohnheiten durch
 Accountability und positive Konkurrenz. Die Basis ist ein ästhetischer
-Habit-Tracker; das spätere Herzstück sind Challenges mit Freunden und Rankings.
-Das Design soll minimalistisch sein, mit vibranten, energischen Farben.
+Habit-Tracker; schon die erste Version ergänzt eine private Challenge mit Leaderboard.
+Das Design ist minimalistisch und clean; Energie kommt aus Farben, nicht aus
+Überladung.
 
-**Für die erste Version gewünscht:** Gewohnheiten anlegen und abhaken,
-Streaks nach „Never miss twice“ und eine Heatmap.
+**Für die erste Version gewünscht:** Mehrere tägliche Gewohnheiten anlegen,
+jeweils mit eigenem Ja/Nein-Haken abhaken, Streaks nach „Never miss twice“
+und eine Heatmap. Dazu kommen Anmeldung mit Apple, eine private Challenge
+mit Leaderboard und ein offline nutzbarer persönlicher Tracker mit Sync.
 
-**Für später vorgemerkt, nicht Teil dieses ersten Bauplans:** Challenges,
-Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
-TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
+**Für später vorgemerkt:** Erweiterte Freundes- und Challenge-Funktionen,
+weiterführende Statistiken und Share-Karten für TikTok/Instagram.
+Ihre genaue Reihenfolge ist offen.
 
-**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesrhythmus,
-Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
+**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
+konkrete Challenge-Aufgaben und Zeitraum, Beitrittsablauf, Sync-Regeln
+und Datenschutzumsetzung.
 
 ## Technik – einfach erklärt
 
 | Bereich | Stand und Bedeutung |
 | --- | --- |
 | iPhone-App | Bereits entschieden: Swift mit SwiftUI, also Apples native Oberfläche. Das bestehende Projekt setzt iOS 17+ voraus. Android/Web gehören derzeit nicht zum vereinbarten Bauplan. |
-| Speicherung | Vorschlag: zunächst offline auf dem iPhone, ohne Konto und Sync. SwiftData wäre dafür Apples eingebauter Speicher. Erst nach Zustimmung festlegen; Wiederherstellung bei Geräteverlust ist damit noch nicht zugesagt. |
-| Späterer Server | Bereits entschieden: TypeScript mit Effect. Für die neue Tracker-Version ist noch kein Backend eingerichtet. Hosting ist offen; Cloudflare Workers ist nur ein Kandidat. |
+| Speicherung | Entschieden: persönlicher Tracker funktioniert offline und synchronisiert bei wieder verfügbarer Verbindung. SwiftData bleibt ein Vorschlag für den lokalen Speicher. Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen. |
+| Konto und Server | Anmeldung mit Apple und gemeinsamer Datenbestand ab Version 1. TypeScript mit Effect bleibt entschieden; noch kein Backend eingerichtet. Hosting ist offen und muss die EU-Datenanforderung nachweisbar erfüllen; Cloudflare Workers ist nur ein Kandidat, keine EU-Zusage. |
 | Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Diese Planungsrunde läuft auf Linux und ändert nur Dokumentation. |
+
+## Sprache und Markt – entschieden
+
+- **App-Sprache zuerst Englisch**, auch für die private Testrunde mit deinen
+  Leuten in Deutschland/DACH. Ausgangspunkt ist die internationale,
+  englischsprachige Challenge-Community rund um 75 Hard und Project 50.
+- **Deutsch folgt als zweite Sprache später.** Weitere Sprachen sollen leicht
+  ergänzbar sein; jetzt weder deutsche Übersetzung noch eigene Sprachauswahl.
+- **Von Anfang an lokalisierbar bauen.** Für die spätere SwiftUI-Umsetzung sind
+  Apples String Catalogs (`.xcstrings`) mit Englisch als Ausgangs- und
+  Rückfallsprache vorgesehen. Texte, Platzhalter und Pluralformen gehören in
+  die Lokalisierung, nicht als zusammengesetzte Satzfragmente in die Ansichten.
+  Datums- und Zahlenformate verwenden Apples Formatierung statt fester Muster.
+
+Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
+über den bestehenden Startbildschirm hinaus.
+
+## Gewohnheiten zum Start – entschieden
+
+- **Mehrere Gewohnheiten pro Tag**, jede täglich mit einem eigenen Haken:
+  erledigt oder nicht erledigt. Kein einzelner Haken für den gesamten Tag.
+- **Mengen zunächst nur als Ja/Nein-Ziel:** „2 Liter Wasser“ ist eine
+  Gewohnheit zum Abhaken, kein Literzähler und kein Teilfortschritt.
+- **Nur heute ändern:** Heutige Haken lassen sich setzen und zurücknehmen.
+  Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen.
+- **Später:** rückwirkendes Abhaken, bestimmte Wochentage und echtes
+  Mengen-Tracking. Die genaue Tagesgrenze bleibt noch festzulegen.
+
+Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
+Gewohnheiten abbilden. Eine private Challenge mit Leaderboard gehört nun zum
+Erstumfang; eine automatische Prüfung der 75-Hard-Regeln ist nicht beschlossen.
+
+## Private Challenge – Regeln bestätigt
+
+| Punkt | Regel für die Testrunde |
+| --- | --- |
+| Teilnahme | Du erstellst die Pilot-Challenge und lädst deine Leute über einen privaten Link ein. |
+| Aufgaben | Alle haben dieselben täglichen Challenge-Aufgaben. Zusätzliche persönliche Gewohnheiten zählen nicht ins Ranking. |
+| Leaderboard | Ein vollständig erledigter Challenge-Tag gibt einen Punkt, höchstens einen pro Tag. Gleichstand bedeutet denselben Rang. |
+| Fehltage | Kein Rauswurf, kein Löschen bisheriger Punkte. „Never miss twice“ bleibt die motivierende Serienregel, getrennt von der Punktesumme. |
+| Sichtbarkeit | Anzeigename und Challenge-Fortschritt für Mitglieder; keine persönlichen Gewohnheiten außerhalb der Challenge. |
+
+Beim Zurücknehmen eines heutigen Challenge-Hakens entfällt der heutige Tagespunkt,
+falls dadurch nicht mehr alle Challenge-Aufgaben erledigt sind. Punkte
+früherer Tage bleiben erhalten; ein Serienreset setzt die Punktesumme nicht zurück.
+Aufgabenliste, Start/Dauer, Tagesgrenze und genauer Beitrittsablauf sind noch
+festzulegen. Die bestätigten Regeln sind noch keine Codefreigabe.
+
+## Never miss twice – entschieden
+
+**Variante B:** Ein einzelner Fehltag beendet die Serie nicht; erst zwei
+Fehltage in Folge setzen sie zurück. Nur echte Erfolge erhöhen die Serie,
+Lücken bleiben im Kalender sichtbar. Montag ✓, Dienstag – , Mittwoch ✓
+ergibt daher 2, nicht 3. Regeln und Beispiele stehen in den
+[Invarianten](INVARIANTS.md#never-miss-twice--entschieden).
+
+Nach einem Fehltag motiviert Lenge ohne Vorwurf, wie in deinem Beispiel:
+„Okay, passiert. Heute geht's weiter.“ Die App bleibt dabei Englisch;
+ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
+
+## Konto, Sync und Datenschutz – entschieden
+
+- **Anmeldung mit Apple ab Version 1**, weil die private Challenge und ihr
+  Leaderboard Daten mehrerer Teilnehmender zusammenführen. Das ersetzt den
+  bisherigen Vorschlag eines rein lokalen Starts ohne Konto.
+- **Persönlicher Tracker offline:** Haken und Zurücknehmen bleiben ohne Netz
+  möglich; Änderungen werden später bei Verbindung synchronisiert, nicht
+  erst in einer späteren App-Version. Apple-Erstanmeldung benötigt Netz;
+  Nutzung vor der ersten Anmeldung und das genaue Sitzungsverhalten sind offen.
+- **EU-Datenhaltung und DSGVO-Konformität sind Anforderungen.** Für eigene
+  Serverdaten einschließlich Backups und Logs muss die EU-Datenhaltung
+  geprüft werden. Apple-Anmeldung und weitere Dienstleister sind gesondert
+  auf Datenflüsse und mögliche Drittlandtransfers zu prüfen.
+- **Vor Umsetzung klären:** Challenge-Details, Berechtigungen, Sync-Verhalten
+  sowie Hosting und Datenschutzprozesse; siehe [offene Entscheidungen](INVARIANTS.md#vor-der-umsetzung-entscheiden).
+  EU-Hosting allein belegt keine DSGVO-Konformität; bislang ist nichts davon
+  implementiert oder geprüft.
+
+## Gefühl und Design – entschieden
+
+- **Minimalistisch und clean, vibrant und energisch.** Farbe liefert die
+  Energie, nicht eine überladene Oberfläche.
+- **Typografie:** Fette Sans-Serif für große Zahlen; eine konkrete
+  Schriftfamilie ist noch nicht ausgewählt.
+- **Abhaken:** Knackige, kurze und belohnende Animationen.
+- **Dark Mode:** Die Farben sollen leuchten, ohne die Oberfläche zu überladen.
+  Das legt noch keinen ausschließlich dunklen Modus fest.
+- **No-Gos:** verspielt-kindlich, überladen, Schuld-Texte. Nach einem Fehltag
+  locker und motivierend, wie „Okay, passiert. Heute geht's weiter.“
+  Die App startet weiterhin Englisch; der Text beschreibt den Ton.
+
+| Farbe | Hex |
+| --- | --- |
+| Electric Blue | `#2F5BFF` |
+| Hot Pink | `#FF3D8B` |
+| Sunset Orange | `#FF7A1A` |
+| Lime | `#B6F23A` |
+| Violett | `#8B5CFF` |
+| Off-White | `#FAFAF7` |
+| Tiefschwarz | `#0E0E10` |
+
+Konkrete Farbrollen/-kombinationen, Kontraste, helle Darstellung und
+Standardmodus sind vor der Umsetzung zu klären. Die Palette ist noch kein
+fertiges oder auf Lesbarkeit geprüftes Oberflächendesign.
 
 ## Schritte nach dem Interview
 
-1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
-   den kleinen ersten Umfang gemeinsam freigeben.
-2. Die Ansichten für „Heute“, Anlegen und Verlauf/Heatmap kurz skizzieren.
-3. Gewohnheiten anlegen, speichern und abhaken umsetzen.
-4. Die vereinbarten Tages-/Streak-Regeln und die Heatmap umsetzen und testen.
-5. Auf einem iPhone-Simulator prüfen und mit ersten Testpersonen ausprobieren.
+1. Antworten und ausführlichen Prompt abgleichen; offene Details einschließlich
+   Challenge-Zeitraum, Tagesgrenze, Sync und Datenschutz entscheiden und den
+   Erstumfang freigeben.
+2. Ansichten für Tracker, Apple-Anmeldung und private Challenge/Leaderboard skizzieren.
+3. Persönlichen Tracker mit lokalem Speichern, Abhaken und Zurücknehmen umsetzen.
+4. Apple-Anmeldung, Backend, Sync und private Challenge/Leaderboard umsetzen.
+5. Tages-/Streak-Regeln und Heatmap testen, ebenso Offline-Nutzung, spätes
+   Synchronisieren und Zugriffsgrenzen zwischen Teilnehmenden.
+6. Auf iPhone-Simulatoren und mit ersten Testpersonen prüfen.
 
 Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 „Halomika“. Das Interview ist keine Freigabe, darüber hinaus Code zu schreiben.
@@ -52,25 +163,28 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 
 1. **Erste Nutzer:** Wer wären deine ersten 10–20 Nutzer? Beschreibe eine
    typische Person, ihre bisherige Lösung und eine konkrete Gewohnheit.
-2. **Erfolg und Start:** Was soll nach zwei Wochen mit Lenge besser sein?
-   Starten wir mit einer kostenlosen kleinen Testrunde oder planst du direkt
-   einen öffentlichen bzw. kostenpflichtigen Start? Vorschlag: kleine Testrunde.
-3. **Sprache und Markt:** Zuerst Deutsch/DACH oder Englisch/international?
-4. **Gewohnheiten:** Reicht zunächst „jeden Tag erledigt oder nicht“, oder sind
-   bestimmte Wochentage bzw. Mengen wie „2 Liter Wasser“ bereits unverzichtbar?
-   Vorschlag: zunächst täglich und ein Haken.
-5. **Never miss twice:** A: Die klassische Serie endet beim ersten Fehltag;
-   Lenge motiviert zusätzlich, keinen zweiten zu verpassen. Oder B: Ein
-   einzelner Fehltag ist erlaubt, erst zwei hintereinander beenden die Serie?
-   Vorschlag: B, aber nur tatsächliche Erfolge zählen. Beispiel: Montag erledigt,
-   Dienstag ausgelassen, Mittwoch erledigt → A: 1, B: 2, nicht 3.
-6. **Korrekturen:** Darf man nur heute abhaken und einen heutigen Haken
-   zurücknehmen, oder auch vergangene Tage nachtragen? Vorschlag: nur heute.
-7. **Daten:** Ist ein Start ohne Konto, nur auf diesem iPhone, für dich okay,
-   oder brauchst du sofort Sicherung/Wiederherstellung oder mehrere Geräte?
-8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und
-   einen No-Go für Ton oder Design. Wie darf Lenge dich nach einem Fehltag ansprechen?
+2. **Erfolg und Start – beantwortet:** Kostenlose private Testrunde mit 10–20
+   Leuten, idealerweise gemeinsamer Januar-Start. Nach zwei Wochen Dranbleiben,
+   eigenständige Nutzung, Teilen und Nutzen prüfen; Messschwellen noch offen.
+   Bezahlversion und öffentlicher Start bleiben außen vor. Siehe [Ziele](GOALS.md).
+3. **Sprache und Markt – beantwortet:** App zuerst Englisch für die internationale
+   Challenge-Community; private Testrunde in DACH, Deutsch als zweite Sprache später.
+4. **Gewohnheiten – beantwortet:** Mehrere tägliche Gewohnheiten, je ein
+   Ja/Nein-Haken. Auch „2 Liter Wasser“ wird nur abgehakt; bestimmte Wochentage
+   und echtes Mengen-Tracking folgen später.
+5. **Never miss twice – beantwortet:** Variante B. Ein Fehltag ist erlaubt,
+   zwei in Folge beenden die Serie. Nur echte Erfolge zählen, die Lücke
+   bleibt sichtbar. Nach einem Fehltag ermutigen statt Vorwürfe machen.
+6. **Korrekturen – beantwortet:** Nur heute abhaken und heutige Haken
+   zurücknehmen. Rückwirkendes Abhaken kommt später.
+7. **Konto und Daten – beantwortet:** Apple-Anmeldung, private Challenge mit
+   Leaderboard ab Version 1. Persönlicher Tracker offline mit späterem Sync;
+   EU-Datenhaltung und DSGVO-Konformität als zu erfüllende Anforderungen.
+8. **Gefühl und Design – beantwortet:** Minimalistisch/clean, Energie aus der
+   festgelegten Farbpalette, große fette Sans-Serif-Zahlen, kurze belohnende
+   Abhak-Animationen und leuchtender Dark Mode. Nicht verspielt-kindlich,
+   überladen oder vorwurfsvoll; nach Fehltagen locker und motivierend.
 
-Weitere Entscheidungen – etwa Bezahlmodell, Erinnerungen und soziale
-Sichtbarkeit – sammeln wir nach deinen Antworten und vor der jeweils
-betroffenen Umsetzung. Wir planen dafür jetzt noch keine Systeme.
+Weitere Entscheidungen – etwa Erinnerungen und konkrete Challenge-Details –
+klären wir vor der betroffenen Umsetzung. Bezahlversion und öffentlicher Start
+bleiben außen vor; diese Planungsentscheidungen sind noch keine Codefreigabe.
