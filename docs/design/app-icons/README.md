@@ -1,12 +1,42 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Noch kein finales Icon ausgewählt oder in die App integriert.** Die erste Runde
-bleibt unverändert erhalten.
+**Noch kein finales Icon ausgewählt oder in die App integriert.** Alle bisherigen
+Exporte bleiben als Referenz unverändert erhalten.
+
+## Runde 3 – zurück zum ursprünglichen Club
+
+**Aktuelles Feedback:** Runde 2 gefällt nicht. Gewünscht sind genau **sechs nahe
+Varianten von Club 05 aus Runde 1**, mit unterschiedlichen Colorways und nur
+leichten Formänderungen. Keine neuen Motive, Ketten, Schnitte oder Metalleffekte.
+
+Alle sechs behalten die **vier kreisförmigen Lappen und den zentralen Freiraum**,
+sind achsengerade, flach und zweifarbig. In der Übersicht steht das unveränderte
+Original oben rechts als Referenz; A–F sind jeweils groß und bei 60 Pixeln zu sehen.
+
+![Sechs nahe Club-Varianten mit dem Original als Referenz](round-3/overview.png)
+
+| Variante | Colorway | Kleine Änderung gegenüber Club 05 | Dateien |
+| --- | --- | --- | --- |
+| **A · Pink / Classic** | Tiefschwarz auf Hot Pink | Etwas vollere Kreise, minimal kleinere Raute; sehr nah am Original. | [PNG](round-3/png/15-club-classic-pink.png) · [SVG](round-3/svg/15-club-classic-pink.svg) |
+| **B · Lime / Open** | Tiefschwarz auf Lime | Kreise etwas weiter auseinander, etwas größere Mitte. | [PNG](round-3/png/16-club-open-lime.png) · [SVG](round-3/svg/16-club-open-lime.svg) |
+| **C · Blue / Soft** | Off-White auf Electric Blue | Etwas vollere Kreise und leicht abgerundete Ecken im Innenraum. | [PNG](round-3/png/17-club-soft-blue.png) · [SVG](round-3/svg/17-club-soft-blue.svg) |
+| **D · Orange / Air** | Tiefschwarz auf Sunset Orange | Original-Silhouette, nur die mittlere Raute wird größer. | [PNG](round-3/png/18-club-air-orange.png) · [SVG](round-3/svg/18-club-air-orange.svg) |
+| **E · Violet / Compact** | Lime auf Violett | Kreise dichter verbunden, kleinere mittlere Raute. | [PNG](round-3/png/19-club-compact-violet.png) · [SVG](round-3/svg/19-club-compact-violet.svg) |
+| **F · Pink / Night** | Hot Pink auf Tiefschwarz | Original-Silhouette, etwas längere und schmalere mittlere Raute. | [PNG](round-3/png/20-club-night-pink.png) · [SVG](round-3/svg/20-club-night-pink.svg) |
+
+**Genau sechs neue Icon-Dateipaare, keine zusätzliche Farbmatrix.**
+[Übersicht als PNG](round-3/overview.png) · [editierbare SVG-Übersicht](round-3/overview.svg).
+Noch keine Variante ausgewählt oder in die App übernommen.
+
+<details>
+<summary>Runde 2 – abgelehnte Varianten, nur als Archiv</summary>
 
 ## Runde 2 – Club. Chain. Chaos.
 
-**Dein Feedback:** Club (05) und Kette/Loop (06) gefallen am besten. Die nächste
+**Stand:** Alle Vorschläge dieser Runde wurden abgelehnt; keine aktuelle Designrichtung.
+
+**Damals gewünschte Richtung:** Club (05) und Kette/Loop (06) gefallen am besten. Die nächste
 Runde soll frecher, rauer, abstrakter und weniger glatt werden, mit allen Farbthemen.
 Daraus entstehen **sieben neue Motive, jeweils in allen fünf leuchtenden Colorways:
 35 Varianten**. Schwarz und Off-White dienen zusätzlich als Kontrastflächen.
@@ -36,6 +66,8 @@ im Zeichen auf Off-White; bei den anderen Motiven im Hintergrund. **Crowd** enth
 in jeder Variante alle fünf leuchtenden Farben, mit wechselnder Rollenverteilung.
 Die Themenbezeichnungen bedeuten daher nicht immer eine andere Hintergrundfarbe.
 
+</details>
+
 ## Runde 1 – die ursprünglichen sieben Richtungen
 
 Sieben eigenständig konstruierte Vektorentwürfe mit unterschiedlichen Bildideen,
@@ -56,7 +88,8 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **42 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2.
+- **48 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2 und
+  genau sechs aus Runde 3. Runde 2 ist nur noch Archiv.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
   SVG mit Titel und Beschreibung. Alle Zeichen sind selbst aus Vektorformen
   konstruiert, ohne externe Bilder, gerenderte Schrift oder Skripte.
@@ -75,12 +108,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 PNG-Exporte mit librsvg, vom Repository-Stamm aus:
 
 ```sh
-for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-2/svg/*.svg; do
+for source in docs/design/app-icons/svg/*.svg docs/design/app-icons/round-2/svg/*.svg docs/design/app-icons/round-3/svg/*.svg; do
   folder=$(dirname "$(dirname "$source")")
   name=$(basename "$source" .svg)
   rsvg-convert "$source" -o "$folder/png/$name.png"
 done
-for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-2/overview.svg docs/design/app-icons/round-2/colorways.svg; do
+for sheet in docs/design/app-icons/overview.svg docs/design/app-icons/round-2/overview.svg docs/design/app-icons/round-2/colorways.svg docs/design/app-icons/round-3/overview.svg; do
   rsvg-convert "$sheet" -o "${sheet%.svg}.png"
 done
 ```

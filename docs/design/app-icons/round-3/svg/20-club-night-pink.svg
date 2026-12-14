@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="20-club-night-pink-title 20-club-night-pink-desc">
+<title id="20-club-night-pink-title">Lenge — Club F: Pink / Night</title>
+<desc id="20-club-night-pink-desc">Runde 3, nahe Variante des ursprünglichen Club-Logos 05. Pink auf Schwarz, leicht längere Raute. Vier Kreisformen, flach und zweifarbig.</desc>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<g fill="#FF3D8B">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 444L564 512L512 580L460 512Z" fill="#0E0E10"/>
+</svg>

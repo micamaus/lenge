@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="18-club-air-orange-title 18-club-air-orange-desc">
+<title id="18-club-air-orange-title">Lenge — Club D: Orange / Air</title>
+<desc id="18-club-air-orange-desc">Runde 3, nahe Variante des ursprünglichen Club-Logos 05. Original-Silhouette, größere Raute. Vier Kreisformen, flach und zweifarbig.</desc>
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<g fill="#0E0E10">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 432L592 512L512 592L432 512Z" fill="#FF7A1A"/>
+</svg>
