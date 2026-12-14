@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **drei Mittelfarben für
-  Blue Pop** – Orange, Violett und Tiefschwarz, mit passenden Details am weißen
-  Pferd links. Pinkes Pferd vorne und offene Beinstellung unverändert; PNG/SVG
-  und Vergleich, noch keine neue Farbauswahl, finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Variante C weitergeführt** –
+  weißes Pferd mit pinken Details, pinkes Pferd mit blauen Details; Mitte weiterhin
+  Tiefschwarz + Lime. Formen und Beinstellung unverändert; PNG/SVG und Vergleich,
+  noch keine finale Icon-Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

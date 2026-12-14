@@ -1,11 +1,35 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **drei neue Mittelfarben für Blue Pop**, mit passenden
-Details am weißen Pferd oben links. Das pinke Pferd vorne bleibt unverändert;
-alle Formen und die geöffnete Hinterbein-Stellung aus Runde 17 bleiben erhalten.
-Noch keine neue Farbauswahl, finale Freigabe oder App-Integration.
+**Aktueller Fokus:** **Variante C weiterentwickelt** – pinke Details am weißen
+Pferd, blaue Details am pinken Pferd. Die Mitte bleibt Tiefschwarz mit Lime.
+Alle Formen und die geöffnete Hinterbein-Stellung bleiben erhalten. C ist als
+Arbeitsbasis gewählt, noch keine finale Icon-Freigabe oder App-Integration.
 Runden 1–6 und der Weiß-Versuch bleiben verworfene Historie.
+
+## Runde 19 – Variante C: Pink am weißen Pferd, Blau vorne
+
+**Auftrag:** mit Variante C weiterarbeiten, die Details des weißen Pferdes pink
+und die des pinken Pferdes blau machen.
+
+- **Weißes Pferd oben links:** Stern, Mähne, Augenkontur, Pupille und Wimpern
+  in Hot Pink `#FF3D8B` statt Tiefschwarz.
+- **Pinkes Pferd vorne:** dieselben fünf Details in Electric Blue `#2F5BFF` statt Lime.
+- **Mittleres Pferd unverändert:** Tiefschwarz `#0E0E10` mit Lime `#B6F23A`.
+  Helle Augenflächen, sämtliche Formen, Größen, Positionen und die geöffnete
+  Hinterbein-Stellung bleiben erhalten. Genau zehn Farbwerte geändert.
+
+![Variante C vorher und nachher: pinke Details links, blaue Details vorne](round-19/overview.png)
+
+**[PNG 1024 × 1024](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png) ·
+[Editierbares SVG](round-19/svg/69-wild-blue-pop-ink-pink-blue-details.svg)**
+
+[Vorher/Nachher als PNG](round-19/overview.png) · [SVG](round-19/overview.svg), mit
+60-/120-Pixel-Vorschauen. [Ursprüngliche Variante C](round-18/png/68-wild-blue-pop-middle-ink.png)
+und alle vorherigen Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 18 – C zur Weiterarbeit gewählt, A/B als Alternativen archiviert</summary>
 
 ## Runde 18 – drei Farbideen für die Mitte, passende Details links
 
@@ -22,8 +46,8 @@ Pupille und Wimpern greifen exakt die neue Mittelfarbe auf.
 | **B · Violett** | `#8B5CFF`; Details links ebenfalls Violett. | Mähne/Stern Off-White für Kontrast; Auge weiterhin blau. | Kühler und tonaler. [PNG](round-18/png/67-wild-blue-pop-middle-violet.png) · [SVG](round-18/svg/67-wild-blue-pop-middle-violet.svg) |
 | **C · Tiefschwarz** | `#0E0E10`; Details links ebenfalls Tiefschwarz. | Lime-Akzente für klaren Kontrast. | Grafischer und kontrastreicher. [PNG](round-18/png/68-wild-blue-pop-middle-ink.png) · [SVG](round-18/svg/68-wild-blue-pop-middle-ink.svg) |
 
-**Tendenz:** A/Orange bringt mehr Wärme in die bestehende Farbwelt; das ist eine
-Empfehlung, noch keine Auswahl. Alle drei Varianten bleiben Vorschläge.
+**Auswahl:** C/Tiefschwarz wird ab Runde 19 weitergeführt. A/Orange und B/Violett
+bleiben ungewählte Alternativen im Archiv; die frühere Empfehlung für A ist abgelöst.
 
 Genau drei neue **1024 × 1024 PNG-/SVG-Paare**. **Nur Farben geändert** – keine neuen
 Konturen, Form-/Größenänderungen oder Verschiebungen. Das pinke Pferd vorne mit
@@ -32,6 +56,8 @@ seinen Lime-Details bleibt vollständig unverändert, ebenso die geöffnete Bein
 [Vergleich als PNG](round-18/overview.png) · [SVG](round-18/overview.svg), mit gleich
 großen Ansichten, 60-/120-Pixel-Vorschauen und der [bisherigen Lime-Fassung](round-17/png/65-wild-blue-pop-open-hindlegs.png)
 oben rechts als Referenz. Bisherige Exporte unverändert; keine App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 17 – geöffnete Hinterbeine, unveränderte Formbasis der Farbvarianten</summary>
@@ -542,12 +568,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **96 vollständige SVG/PNG-Paare**: drei aus Runde 18, je ein Feinschliff
-  aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und
-  60 verworfene aus Runden 1–6. Dazu 17 Vergleichsblätter.
+- **97 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 19, drei aus
+  Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus
+  Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu 18 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–18 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–19 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
