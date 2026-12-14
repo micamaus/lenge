@@ -2,5 +2,12 @@
 # Workspace setup entry point. Safe to rerun from any working directory.
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
-xcodebuild -version
-printf '%s\n' 'lenge setup complete: native SwiftUI app, no external dependencies.'
+case "$(uname -s)" in
+  Darwin)
+    xcodebuild -version
+    printf '%s\n' 'lenge setup complete: native SwiftUI app, no external dependencies.'
+    ;;
+  *)
+    printf '%s\n' 'lenge setup complete: iOS/Xcode checks skipped on non-macOS host.'
+    ;;
+esac
