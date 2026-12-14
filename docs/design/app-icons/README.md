@@ -1,10 +1,32 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit pinkem Auge, Mähne und Stern am weißen Pferd**.
-Alles im selben Hot Pink; die helle Augenfläche und alle Formen bleiben erhalten.
+**Aktueller Fokus:** **Blue Pop mit weißem Auge und sehr feiner dunkler Kontur am
+pinken Pferd vorne**. Die pinken Details am weißen Pferd bleiben erhalten.
 Noch nicht final freigegeben oder in die App integriert.
 Runden 1–6 bleiben verworfene Historie.
+
+## Runde 15 – weißes Auge mit feiner dunkler Kontur vorne
+
+**Auftrag:** das Auge des pinken Pferdes ganz vorne ebenfalls weiß, aber mit
+sehr dünner dunkler Kontur zum Abheben.
+
+- **Augenfläche, Pupille und Wimpern in Off-White `#FAFAF7`**, passend zu Mähne und Stern.
+- **Sehr feine Kontur in Tiefschwarz `#0E0E10`** um Augenfläche und Pupille,
+  jeweils 1,25 lokale SVG-Einheiten; die weiße Pupille bleibt so im Auge erkennbar.
+- Nur dieses Auge angepasst; Augenform, alles Übrige und die anderen beiden
+  Pferde einschließlich der pinken Details am weißen Pferd bleiben unverändert.
+
+![Blue Pop mit weißem Auge und feiner dunkler Kontur am pinken Pferd vorne](round-15/png/63-wild-blue-pop-white-eye.png)
+
+**[PNG 1024 × 1024](round-15/png/63-wild-blue-pop-white-eye.png) ·
+[Editierbares SVG](round-15/svg/63-wild-blue-pop-white-eye.svg)**
+
+[Vorherige Fassung](round-14/png/62-wild-blue-pop-pink-eye.png) unverändert archiviert.
+Keine App-Integration oder finale Freigabe.
+
+<details>
+<summary>Runde 14 – pinkes Auge am weißen Pferd, unveränderte Basis</summary>
 
 ## Runde 14 – auch das Auge am weißen Pferd in Pink
 
@@ -20,6 +42,8 @@ Augenform, alle übrigen Details und die anderen beiden Pferde sind unverändert
 
 [Vorherige Fassung](round-13/png/61-wild-blue-pop-pink-accents.png) unverändert archiviert.
 Keine App-Integration oder finale Freigabe.
+
+</details>
 
 <details>
 <summary>Runde 13 – pinke Mähne und Stern, unveränderte Basis der Augenfarbe</summary>
@@ -435,12 +459,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **90 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 14, 13, 12, 11 und 10,
+- **91 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–15,
   zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
   Runden 1–6. Dazu 15 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–14 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–15 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
