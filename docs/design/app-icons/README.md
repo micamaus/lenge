@@ -1,11 +1,35 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: grüner Stern am schwarzen Pferd 15 % größer (Runde 22).** Die feine
-Augenkontur aus Runde 21 und die gewählte Farb-/Formbasis aus Runde 19 bleiben erhalten.
-Die beiden Varianten aus Runde 20 bleiben ungewählte Alternativen im Archiv.
+**Aktuell: alle drei Bauchsterne gleichmäßig 15 % größer (Runde 23).** Neu wachsen
+auch die Sterne am weißen und pinken Pferd; der grüne bleibt wie in Runde 22.
+Feine Augenkontur und gewählte Farb-/Formbasis erhalten, Runde 20 bleibt im Archiv.
 Keine finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
 Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 23 – auch die anderen Sterne 15 % größer
+
+**Auftrag:** die Sterne der anderen Pferde ebenfalls um 15 % vergrößern.
+
+- **Pinkfarbener Stern am weißen Pferd und blauer Stern am pinken Pferd** erhalten
+  dieselbe gleichmäßige 115%-Skalierung um `(356, 240)` wie der grüne Stern.
+- **Der mittlere grüne Stern bleibt unverändert zu Runde 22**, wird also nicht
+  erneut vergrößert. Alle drei stehen jetzt bei **115 % ihrer ursprünglichen Größe**.
+- Mittelpunkte, Grundformen, Farben, feine Augenkontur, Körper, Positionen und
+  Beinstellung unverändert. Genau zwei lokale Skalierungsattribute ergänzt.
+
+![Vorher und nachher: alle drei Sterne gleichmäßig 15 Prozent größer](round-23/overview.png)
+
+**[PNG 1024 × 1024](round-23/png/74-wild-blue-pop-matched-larger-stars.png) ·
+[Editierbares SVG](round-23/svg/74-wild-blue-pop-matched-larger-stars.svg)**
+
+[Vergleich als PNG](round-23/overview.png) · [SVG](round-23/overview.svg), mit identisch
+vergrößerten Ausschnitten beider betroffenen Sterne und 60-/120-Pixel-Vorschauen.
+[Vorherige Fassung](round-22/png/73-wild-blue-pop-larger-middle-star.png) und alle früheren
+Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 22 – grüner Stern vergrößert, in Runde 23 unverändert beibehalten</summary>
 
 ## Runde 22 – grüner Stern am schwarzen Pferd etwas größer
 
@@ -27,6 +51,8 @@ Pferdes, an dem zuletzt die Augenmitte verfeinert wurde.
 vergrößerten Stern-Ausschnitten und 60-/120-Pixel-Vorschauen.
 [Vorherige Fassung](round-21/png/72-wild-blue-pop-ink-eye-outline.png) und alle früheren
 Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 21 – feine Augenkontur, in Runde 22 beibehalten</summary>
@@ -656,13 +682,13 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **101 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 21–22,
+- **102 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 21–23,
   zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein
   Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus
-  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 21 Vergleichsblätter.
+  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 22 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–22 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–23 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
