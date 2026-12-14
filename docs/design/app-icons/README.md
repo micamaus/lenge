@@ -4,9 +4,42 @@ Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschi
 **Noch kein finales Icon ausgewählt oder in die App integriert.** Alle bisherigen
 Exporte bleiben als Referenz unverändert erhalten.
 
+## Runde 6 – mehr Buddy, weniger Insekt
+
+**Aktuelles Feedback:** Die Ameisen sehen zu gruselig und zu nah an echten Insekten
+aus. Gewünscht sind **abstraktere und vielleicht auch süßere** Varianten. Die Idee
+von Disziplin, Beständigkeit und Zusammenarbeit bleibt, die Anatomie fällt weg.
+
+Vier freundliche Fantasie-Charaktere mit **weichen Rundungen, kurzen Knubbel-Fühlern
+und dezenten Gesichtern**. Keine Krabbelbeine, Mandibeln, Panzerformen oder schmale
+Insekten-Taille. Die Ameise ist nur noch eine Anspielung. Keine schwarzen
+Ganzkörper-Silhouetten: Farbe und Off-White bestimmen die großen Formen.
+
+![Vier weichere, abstrakte Ameisen-Buddies](round-6/overview.png)
+
+| Variante | Aufbau | Colorway | Dateien |
+| --- | --- | --- | --- |
+| **A · Buddy** | Ein weicher Kopf mit zwei kurzen Fühlern, kleinen Augen, Lächeln und dezenten Wangen. Kein sichtbarer Körper. | Off-White auf Hot Pink. | [PNG](round-6/png/29-soft-ant-buddy-pink.png) · [SVG](round-6/svg/29-soft-ant-buddy-pink.svg) |
+| **B · Pebble** | Kompakter, leicht geneigter Kiesel-Charakter mit zwei breit überlappenden weichen Formen und einem Zwinkern. Keine Beine oder enge Taille. | Lime auf Violett. | [PNG](round-6/png/30-soft-ant-pebble-violet.png) · [SVG](round-6/svg/30-soft-ant-pebble-violet.svg) |
+| **C · Together** | Zwei freundliche, aneinandergelehnte Köpfe als Sinnbild für Zusammenarbeit. | Electric Blue und Hot Pink auf Off-White. | [PNG](round-6/png/31-soft-ant-together-cream.png) · [SVG](round-6/svg/31-soft-ant-together-cream.svg) |
+| **D · Club Buddy** | Die ursprüngliche runde Club-Viererform mit zwei kurzen Fühlern und einem entspannten Gesicht. Kein Insektenkörper. | Electric Blue auf Sunset Orange. | [PNG](round-6/png/32-soft-ant-club-buddy-orange.png) · [SVG](round-6/svg/32-soft-ant-club-buddy-orange.svg) |
+
+**Genau vier neue Logo-Dateipaare** als PNG in 1024 × 1024 und selbstenthaltendes SVG.
+[Vergleichsübersicht als PNG](round-6/overview.png) ·
+[editierbare SVG-Übersicht](round-6/overview.svg), einschließlich 60-Pixel-Vorschauen.
+Die freundlichere Charakter-Richtung gilt für diese Logo-Studien, nicht als
+freigegebener Wechsel des übrigen UI-Stils. Noch keine Auswahl oder App-Integration.
+
+<details>
+<summary>Runde 5 – zu insektenhafte Ameisen, nur als Archiv</summary>
+
 ## Runde 5 – Ameise: kleine Schritte, große Ziele
 
-**Aktuelle Richtung:** eine Ameise als Sinnbild für **Disziplin, Beständigkeit,
+**Stand:** Die Darstellung wurde als zu gruselig und zu nah an echten Insekten
+abgelehnt. Die Ameisen-Metapher bleibt; diese konkrete Formensprache wird nicht
+weiterverfolgt. Die Dateien bleiben nur als Archiv erhalten.
+
+**Briefing dieser Runde:** eine Ameise als Sinnbild für **Disziplin, Beständigkeit,
 Zusammenarbeit und kleine Schritte zu großen Zielen**. Vier reduzierte Logo-Richtungen
 in der bestehenden Palette, keine niedlichen Comic-Maskottchen.
 
@@ -27,6 +60,8 @@ Die Ameisen sind stilisiert, aber bewusst mit **drei Hauptkörperteilen, schmale
 Taille, sechs Beinen und zwei geknickten Fühlern** konstruiert. Keine Flügel, Augen
 oder Comic-Gesichter. Keine externen Bilder, Schriftdateien oder neuen Abhängigkeiten;
 noch keine Auswahl oder App-Integration. Vorherige Entwürfe bleiben unverändert.
+
+</details>
 
 ## Runde 4 – chinesisches Wortlogo: 俱乐部
 
@@ -140,10 +175,11 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **56 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
-  sechs aus Runde 3, vier aus Runde 4 und vier aus Runde 5. Runde 2 ist nur noch Archiv.
+- **60 vollständige SVG/PNG-Paare**: sieben aus Runde 1, 35 aus Runde 2,
+  sechs aus Runde 3, vier aus Runde 4, vier aus Runde 5 und vier aus Runde 6.
+  Runden 2 und 5 sind nur noch Archiv.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3, 5 und 6 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

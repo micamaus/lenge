@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1750" viewBox="0 0 1560 1750" role="img" aria-labelledby="sheet-title sheet-desc">
+<title id="sheet-title">Lenge — vier weichere, abstrakte Ameisen-Buddies</title>
+<desc id="sheet-desc">Neue Richtung nach dem Feedback, dass die vorherigen Ameisen zu gruselig sind: runde freundliche Fantasie-Charaktere ohne lange Beine, Körperpanzer oder schmale Insekten-Taille. Vier Richtungen Buddy, Pebble, Together und Club Buddy, jeweils groß und bei 60 Pixeln.</desc>
+<rect width="1560" height="1750" fill="#FAFAF7"/>
+
+<text x="70" y="58" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="700" letter-spacing="2.5">LENGE / ICON STUDIES / 06</text>
+<text x="66" y="125" font-family="Lato, sans-serif" font-size="58" fill="#0E0E10" font-weight="900" letter-spacing="-1.5">Mehr Buddy. Weniger Insekt.</text>
+<text x="70" y="169" font-family="Lato, sans-serif" font-size="23" fill="#6A6A70" font-weight="400" >Runde Formen · kurze Fühler · freundliche Gesichter · keine Krabbelbeine</text>
+<circle cx="1270" cy="66" r="13" fill="#2F5BFF"/>
+<circle cx="1313" cy="66" r="13" fill="#FF3D8B"/>
+<circle cx="1356" cy="66" r="13" fill="#FF7A1A"/>
+<circle cx="1399" cy="66" r="13" fill="#B6F23A"/>
+<circle cx="1442" cy="66" r="13" fill="#8B5CFF"/>
+<path d="M70 205H1490" stroke="#0E0E10" stroke-opacity="0.14"/>
+<defs><clipPath id="mask-A"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="140" y="244" width="500" height="500" viewBox="0 0 1024 1024"><g clip-path="url(#mask-A)"><rect width="1024" height="1024" fill="#FF3D8B"/>
+<g data-role="buddy" data-name="Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#FAFAF7" stroke-width="34" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M420 350Q408 292 376 272"/>
+<path data-part="feeler-stem" data-side="right" d="M604 350Q616 292 648 272"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="376" cy="272" r="27" fill="#FAFAF7"/>
+<circle data-part="feeler-tip" data-side="right" cx="648" cy="272" r="27" fill="#FAFAF7"/>
+<path data-part="head" d="M512 330C688 330 792 426 792 563C792 702 678 766 512 766C346 766 232 702 232 563C232 426 336 330 512 330Z" fill="#FAFAF7"/>
+<g fill="#0E0E10"><ellipse data-part="eye" cx="432" cy="528" rx="19" ry="27"/><ellipse data-part="eye" cx="592" cy="528" rx="19" ry="27"/></g>
+<path data-part="mouth" d="M461 603Q512 642 563 603" fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round"/>
+<g fill="#FF3D8B"><ellipse data-part="cheek" cx="360" cy="588" rx="32" ry="15"/><ellipse data-part="cheek" cx="664" cy="588" rx="32" ry="15"/></g>
+</g></g></svg>
+<rect x="140.5" y="244.5" width="499" height="499" rx="105.0" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="140" y="795" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >A</text>
+<text x="175" y="795" font-family="Lato, sans-serif" font-size="28" fill="#0E0E10" font-weight="900" >Buddy</text>
+<text x="140" y="834" font-family="Lato, sans-serif" font-size="20" fill="#6A6A70" font-weight="400" >Ein weicher Kopf. Ein kleines Lächeln.</text>
+<defs><clipPath id="mask-mini-A"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="140" y="859" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-A)"><rect width="1024" height="1024" fill="#FF3D8B"/>
+<g data-role="buddy" data-name="Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#FAFAF7" stroke-width="34" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M420 350Q408 292 376 272"/>
+<path data-part="feeler-stem" data-side="right" d="M604 350Q616 292 648 272"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="376" cy="272" r="27" fill="#FAFAF7"/>
+<circle data-part="feeler-tip" data-side="right" cx="648" cy="272" r="27" fill="#FAFAF7"/>
+<path data-part="head" d="M512 330C688 330 792 426 792 563C792 702 678 766 512 766C346 766 232 702 232 563C232 426 336 330 512 330Z" fill="#FAFAF7"/>
+<g fill="#0E0E10"><ellipse data-part="eye" cx="432" cy="528" rx="19" ry="27"/><ellipse data-part="eye" cx="592" cy="528" rx="19" ry="27"/></g>
+<path data-part="mouth" d="M461 603Q512 642 563 603" fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round"/>
+<g fill="#FF3D8B"><ellipse data-part="cheek" cx="360" cy="588" rx="32" ry="15"/><ellipse data-part="cheek" cx="664" cy="588" rx="32" ry="15"/></g>
+</g></g></svg>
+<rect x="140.5" y="859.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="218" y="895" font-family="Lato, sans-serif" font-size="16" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-B"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="920" y="244" width="500" height="500" viewBox="0 0 1024 1024"><g clip-path="url(#mask-B)"><rect width="1024" height="1024" fill="#8B5CFF"/>
+<g data-role="buddy" data-name="Pebble" transform="rotate(-18 512 512)">
+<g data-role="soft-feelers" fill="none" stroke="#B6F23A" stroke-width="30" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M431 281Q421 236 401 220"/>
+<path data-part="feeler-stem" data-side="right" d="M593 281Q603 236 623 220"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="401" cy="220" r="22" fill="#B6F23A"/>
+<circle data-part="feeler-tip" data-side="right" cx="623" cy="220" r="22" fill="#B6F23A"/>
+<ellipse data-part="body" cx="490" cy="650" rx="142" ry="130" fill="#B6F23A"/>
+<ellipse data-part="head" cx="512" cy="438" rx="220" ry="190" fill="#B6F23A"/>
+<ellipse data-part="eye" cx="450" cy="429" rx="16" ry="22" fill="#0E0E10"/>
+<path data-part="eye" d="M556 423Q574 407 592 423" fill="none" stroke="#0E0E10" stroke-width="16" stroke-linecap="round"/>
+<path data-part="mouth" d="M478 499Q512 521 546 499" fill="none" stroke="#0E0E10" stroke-width="17" stroke-linecap="round"/>
+</g></g></svg>
+<rect x="920.5" y="244.5" width="499" height="499" rx="105.0" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="920" y="795" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >B</text>
+<text x="955" y="795" font-family="Lato, sans-serif" font-size="28" fill="#0E0E10" font-weight="900" >Pebble</text>
+<text x="920" y="834" font-family="Lato, sans-serif" font-size="20" fill="#6A6A70" font-weight="400" >Wie ein kleiner, freundlicher Kiesel.</text>
+<defs><clipPath id="mask-mini-B"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="920" y="859" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-B)"><rect width="1024" height="1024" fill="#8B5CFF"/>
+<g data-role="buddy" data-name="Pebble" transform="rotate(-18 512 512)">
+<g data-role="soft-feelers" fill="none" stroke="#B6F23A" stroke-width="30" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M431 281Q421 236 401 220"/>
+<path data-part="feeler-stem" data-side="right" d="M593 281Q603 236 623 220"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="401" cy="220" r="22" fill="#B6F23A"/>
+<circle data-part="feeler-tip" data-side="right" cx="623" cy="220" r="22" fill="#B6F23A"/>
+<ellipse data-part="body" cx="490" cy="650" rx="142" ry="130" fill="#B6F23A"/>
+<ellipse data-part="head" cx="512" cy="438" rx="220" ry="190" fill="#B6F23A"/>
+<ellipse data-part="eye" cx="450" cy="429" rx="16" ry="22" fill="#0E0E10"/>
+<path data-part="eye" d="M556 423Q574 407 592 423" fill="none" stroke="#0E0E10" stroke-width="16" stroke-linecap="round"/>
+<path data-part="mouth" d="M478 499Q512 521 546 499" fill="none" stroke="#0E0E10" stroke-width="17" stroke-linecap="round"/>
+</g></g></svg>
+<rect x="920.5" y="859.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="998" y="895" font-family="Lato, sans-serif" font-size="16" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-C"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="140" y="994" width="500" height="500" viewBox="0 0 1024 1024"><g clip-path="url(#mask-C)"><rect width="1024" height="1024" fill="#FAFAF7"/>
+<g data-role="buddy" data-name="Blue">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M320 437Q316 400 306 384"/>
+<path data-part="feeler-stem" data-side="right" d="M424 437Q428 400 438 384"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="306" cy="384" r="19" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="438" cy="384" r="19" fill="#2F5BFF"/>
+<ellipse data-part="head" cx="372" cy="584" rx="174" ry="164" fill="#2F5BFF"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="323" cy="567" rx="12" ry="18"/><ellipse data-part="eye" cx="421" cy="567" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M345 623Q372 643 399 623" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+<g data-role="buddy" data-name="Pink">
+<g data-role="soft-feelers" fill="none" stroke="#FF3D8B" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M598 389Q594 352 584 336"/>
+<path data-part="feeler-stem" data-side="right" d="M702 389Q706 352 716 336"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="584" cy="336" r="19" fill="#FF3D8B"/>
+<circle data-part="feeler-tip" data-side="right" cx="716" cy="336" r="19" fill="#FF3D8B"/>
+<ellipse data-part="head" cx="650" cy="536" rx="174" ry="164" fill="#FF3D8B"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="601" cy="519" rx="12" ry="18"/><ellipse data-part="eye" cx="699" cy="519" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M623 575Q650 595 677 575" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+</g></svg>
+<rect x="140.5" y="994.5" width="499" height="499" rx="105.0" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="140" y="1545" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >C</text>
+<text x="175" y="1545" font-family="Lato, sans-serif" font-size="28" fill="#0E0E10" font-weight="900" >Together</text>
+<text x="140" y="1584" font-family="Lato, sans-serif" font-size="20" fill="#6A6A70" font-weight="400" >Zwei Begleiter. Ein gemeinsames Ziel.</text>
+<defs><clipPath id="mask-mini-C"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="140" y="1609" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-C)"><rect width="1024" height="1024" fill="#FAFAF7"/>
+<g data-role="buddy" data-name="Blue">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M320 437Q316 400 306 384"/>
+<path data-part="feeler-stem" data-side="right" d="M424 437Q428 400 438 384"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="306" cy="384" r="19" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="438" cy="384" r="19" fill="#2F5BFF"/>
+<ellipse data-part="head" cx="372" cy="584" rx="174" ry="164" fill="#2F5BFF"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="323" cy="567" rx="12" ry="18"/><ellipse data-part="eye" cx="421" cy="567" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M345 623Q372 643 399 623" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+<g data-role="buddy" data-name="Pink">
+<g data-role="soft-feelers" fill="none" stroke="#FF3D8B" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M598 389Q594 352 584 336"/>
+<path data-part="feeler-stem" data-side="right" d="M702 389Q706 352 716 336"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="584" cy="336" r="19" fill="#FF3D8B"/>
+<circle data-part="feeler-tip" data-side="right" cx="716" cy="336" r="19" fill="#FF3D8B"/>
+<ellipse data-part="head" cx="650" cy="536" rx="174" ry="164" fill="#FF3D8B"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="601" cy="519" rx="12" ry="18"/><ellipse data-part="eye" cx="699" cy="519" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M623 575Q650 595 677 575" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+</g></svg>
+<rect x="140.5" y="1609.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="218" y="1645" font-family="Lato, sans-serif" font-size="16" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-D"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="920" y="994" width="500" height="500" viewBox="0 0 1024 1024"><g clip-path="url(#mask-D)"><rect width="1024" height="1024" fill="#FF7A1A"/>
+<g data-role="buddy" data-name="Club Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="30" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M382 255Q374 208 358 188"/>
+<path data-part="feeler-stem" data-side="right" d="M642 255Q650 208 666 188"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="358" cy="188" r="22" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="666" cy="188" r="22" fill="#2F5BFF"/>
+<g data-part="head" data-shape="original-club" fill="#2F5BFF"><circle cx="382" cy="382" r="180"/><circle cx="642" cy="382" r="180"/><circle cx="382" cy="642" r="180"/><circle cx="642" cy="642" r="180"/><circle cx="512" cy="512" r="35"/></g>
+<g fill="none" stroke="#FAFAF7" stroke-width="20" stroke-linecap="round">
+<path data-part="eye" d="M399 475Q426 443 453 475"/>
+<path data-part="eye" d="M571 475Q598 443 625 475"/>
+<path data-part="mouth" d="M458 570Q512 608 566 570"/>
+</g>
+</g></g></svg>
+<rect x="920.5" y="994.5" width="499" height="499" rx="105.0" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="920" y="1545" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >D</text>
+<text x="955" y="1545" font-family="Lato, sans-serif" font-size="28" fill="#0E0E10" font-weight="900" >Club Buddy</text>
+<text x="920" y="1584" font-family="Lato, sans-serif" font-size="20" fill="#6A6A70" font-weight="400" >Die bekannte Club-Form bekommt ein Gesicht.</text>
+<defs><clipPath id="mask-mini-D"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="920" y="1609" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-D)"><rect width="1024" height="1024" fill="#FF7A1A"/>
+<g data-role="buddy" data-name="Club Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="30" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M382 255Q374 208 358 188"/>
+<path data-part="feeler-stem" data-side="right" d="M642 255Q650 208 666 188"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="358" cy="188" r="22" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="666" cy="188" r="22" fill="#2F5BFF"/>
+<g data-part="head" data-shape="original-club" fill="#2F5BFF"><circle cx="382" cy="382" r="180"/><circle cx="642" cy="382" r="180"/><circle cx="382" cy="642" r="180"/><circle cx="642" cy="642" r="180"/><circle cx="512" cy="512" r="35"/></g>
+<g fill="none" stroke="#FAFAF7" stroke-width="20" stroke-linecap="round">
+<path data-part="eye" d="M399 475Q426 443 453 475"/>
+<path data-part="eye" d="M571 475Q598 443 625 475"/>
+<path data-part="mouth" d="M458 570Q512 608 566 570"/>
+</g>
+</g></g></svg>
+<rect x="920.5" y="1609.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="998" y="1645" font-family="Lato, sans-serif" font-size="16" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<path d="M70 1699H1490" stroke="#0E0E10" stroke-opacity="0.14"/>
+<text x="70" y="1733" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >Vier neue Logo-Studien · SVG + PNG in 1024 × 1024 · Noch keine Auswahl oder App-Integration</text>
+<text x="1490" y="1733" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" text-anchor="end">LENGE / BUDDIES / 06</text>
+</svg>

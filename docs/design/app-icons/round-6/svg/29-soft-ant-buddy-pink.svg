@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="29-soft-ant-buddy-pink-title 29-soft-ant-buddy-pink-desc" data-motif="abstract-ant-buddy" data-buddy-count="1">
+<title id="29-soft-ant-buddy-pink-title">Lenge — weicher Ameisen-Buddy A: Buddy</title>
+<desc id="29-soft-ant-buddy-pink-desc">Ein großer Off-White-Kopf auf Hot Pink, kurze runde Fühler, kleine Augen und ein dezentes Lächeln. Keine Beine oder sichtbare Körpersegmente. Ein weicher Kopf. Ein kleines Lächeln. Bewusst abstrakter Fantasie-Charakter statt realistischer Insektensilhouette. Logo-Entwurf, Runde 6.</desc>
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g data-role="buddy" data-name="Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#FAFAF7" stroke-width="34" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M420 350Q408 292 376 272"/>
+<path data-part="feeler-stem" data-side="right" d="M604 350Q616 292 648 272"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="376" cy="272" r="27" fill="#FAFAF7"/>
+<circle data-part="feeler-tip" data-side="right" cx="648" cy="272" r="27" fill="#FAFAF7"/>
+<path data-part="head" d="M512 330C688 330 792 426 792 563C792 702 678 766 512 766C346 766 232 702 232 563C232 426 336 330 512 330Z" fill="#FAFAF7"/>
+<g fill="#0E0E10"><ellipse data-part="eye" cx="432" cy="528" rx="19" ry="27"/><ellipse data-part="eye" cx="592" cy="528" rx="19" ry="27"/></g>
+<path data-part="mouth" d="M461 603Q512 642 563 603" fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round"/>
+<g fill="#FF3D8B"><ellipse data-part="cheek" cx="360" cy="588" rx="32" ry="15"/><ellipse data-part="cheek" cx="664" cy="588" rx="32" ry="15"/></g>
+</g>
+</svg>
