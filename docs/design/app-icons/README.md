@@ -1,10 +1,38 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit harmonisierten Details** – dieselbe größere
-Dreierherde auf Electric Blue, mit ruhigerer, gemeinsamer Formensprache.
-Die Richtung ist für die Weiterarbeit gewählt, noch nicht final freigegeben oder
-in die App integriert. Runden 1–6 bleiben verworfene Historie.
+**Aktueller Fokus:** **Blue Pop mit länglichen Augen näher am Referenzfoto**.
+Nur Augenform, Pupillen und Wimpern sind gegenüber Runde 11 geändert; die größere
+Dreierherde und der übrige Feinschliff bleiben erhalten. Noch nicht final freigegeben
+oder in die App integriert. Runden 1–6 bleiben verworfene Historie.
+
+## Runde 12 – Augenform näher am Foto
+
+**Auftrag:** das Pferdeauge länglicher und detailtreuer zum Foto gestalten; die
+Referenz wurde erneut als Ganzes und im Augenausschnitt betrachtet.
+
+![Blue Pop vorher und nachher: längliche Mandelaugen statt runder Ovalaugen](round-12/overview.png)
+
+- **Längliche, schräg stehende Mandelform** mit zulaufenden Lidwinkeln statt rundem Oval.
+- **Ovales, leicht gedrehtes Augeninneres** statt kleiner Kreis-Pupille.
+- **Fünf fein gefächerte Wimpern entlang einer Lidkante**, wie bei der textilen
+  Vorlage vereinfacht; nicht mehr drei einzelne Wimpern über einem runden Auge.
+- An allen drei Pferden konsistent; bestehende blaue Gesichtsdetails beibehalten.
+  **Außerhalb von Augen/Pupillen/Wimpern keine Änderungen:** Körper, Mähnen,
+  Stickblumen, Beine, Schweife, Größen, Positionen und Hintergrund bleiben gleich.
+
+**[PNG 1024 × 1024](round-12/png/60-wild-blue-pop-almond-eye.png) ·
+[Editierbares SVG](round-12/svg/60-wild-blue-pop-almond-eye.svg)**
+
+[Vorher/Nachher als PNG](round-12/overview.png) · [Vergleich als SVG](round-12/overview.svg),
+mit gleich großen Augen-Details und 60-/120-Pixel-Vorschauen.
+[Vorherige Fassung](round-11/png/59-wild-blue-pop-harmony.png) ·
+[vorheriges SVG](round-11/svg/59-wild-blue-pop-harmony.svg) unverändert archiviert.
+Das Originalfoto bleibt außerhalb des Repositorys und ist nicht in den Exporten
+enthalten. Keine finale Freigabe, App-Integration oder Änderung des übrigen UI-Stils.
+
+<details>
+<summary>Runde 11 – harmonisierte Details, unveränderte Basis der Augen-Korrektur</summary>
 
 ## Runde 11 – Blue Pop, harmonisch abgestimmte Details
 
@@ -34,6 +62,8 @@ mit 60-/120-Pixel-Vorschauen und gleich großen Detailvergleichen.
 [Vorherige Fassung](round-10/png/58-wild-blue-pop-refined.png) ·
 [vorheriges SVG](round-10/svg/58-wild-blue-pop-refined.svg) bleiben unverändert.
 Keine finale Freigabe, App-Integration oder Änderung des übrigen UI-Stils.
+
+</details>
 
 <details>
 <summary>Runde 10 – erster Blue-Pop-Feinschliff und Vergrößerung, unveränderte Vergleichsbasis</summary>
@@ -366,12 +396,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **87 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 11 und 10,
+- **88 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 12, 11 und 10,
   zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
-  Runden 1–6. Dazu 14 Vergleichsblätter.
+  Runden 1–6. Dazu 15 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–11 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–12 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **harmonisierte Blue-Pop-Details** –
-  ruhigere Augen, abgestimmte Mähnen und Stickblumen, fließendere Konturen.
-  Größere Dreierherde beibehalten; PNG/SVG und Vorher/Nachher, noch keine finale
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue-Pop-Augen näher am Foto** –
+  längliche, schräge Mandelaugen mit ovalen Pupillen und Lidwimpern. Restliche
+  größere Dreierherde unverändert; PNG/SVG und Vorher/Nachher, noch keine finale
   Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
