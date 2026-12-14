@@ -26,7 +26,7 @@ Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
 TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
 
 **Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
-Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
+Korrekturen, Konto/Sync und Datenschutz.
 
 ## Technik – einfach erklärt
 
@@ -65,6 +65,18 @@ Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
 Gewohnheiten abbilden. Das bedeutet noch keine eigene Challenge-Funktion oder
 automatische Prüfung der 75-Hard-Regeln.
 
+## Never miss twice – entschieden
+
+**Variante B:** Ein einzelner Fehltag beendet die Serie nicht; erst zwei
+Fehltage in Folge setzen sie zurück. Nur echte Erfolge erhöhen die Serie,
+Lücken bleiben im Kalender sichtbar. Montag ✓, Dienstag – , Mittwoch ✓
+ergibt daher 2, nicht 3. Regeln und Beispiele stehen in den
+[Invarianten](INVARIANTS.md#never-miss-twice--entschieden).
+
+Nach einem Fehltag motiviert Lenge ohne Vorwurf, wie in deinem Beispiel:
+„Okay, passiert. Heute geht's weiter.“ Die App bleibt dabei Englisch;
+ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
+
 ## Schritte nach dem Interview
 
 1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
@@ -90,17 +102,15 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 4. **Gewohnheiten – beantwortet:** Mehrere tägliche Gewohnheiten, je ein
    Ja/Nein-Haken. Auch „2 Liter Wasser“ wird nur abgehakt; bestimmte Wochentage
    und echtes Mengen-Tracking folgen später.
-5. **Never miss twice:** A: Die klassische Serie endet beim ersten Fehltag;
-   Lenge motiviert zusätzlich, keinen zweiten zu verpassen. Oder B: Ein
-   einzelner Fehltag ist erlaubt, erst zwei hintereinander beenden die Serie?
-   Vorschlag: B, aber nur tatsächliche Erfolge zählen. Beispiel: Montag erledigt,
-   Dienstag ausgelassen, Mittwoch erledigt → A: 1, B: 2, nicht 3.
+5. **Never miss twice – beantwortet:** Variante B. Ein Fehltag ist erlaubt,
+   zwei in Folge beenden die Serie. Nur echte Erfolge zählen, die Lücke
+   bleibt sichtbar. Nach einem Fehltag ermutigen statt Vorwürfe machen.
 6. **Korrekturen:** Darf man nur heute abhaken und einen heutigen Haken
    zurücknehmen, oder auch vergangene Tage nachtragen? Vorschlag: nur heute.
 7. **Daten:** Ist ein Start ohne Konto, nur auf diesem iPhone, für dich okay,
    oder brauchst du sofort Sicherung/Wiederherstellung oder mehrere Geräte?
 8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und
-   einen No-Go für Ton oder Design. Wie darf Lenge dich nach einem Fehltag ansprechen?
+   weitere No-Gos für Ton oder Design. Ermutigung nach einem Fehltag ist bestätigt.
 
 Weitere Entscheidungen – etwa Bezahlmodell, Erinnerungen und soziale
 Sichtbarkeit – sammeln wir nach deinen Antworten und vor der jeweils

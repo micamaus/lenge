@@ -9,8 +9,8 @@ Siehe [Planung und Interview](README.md).
 
 Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
 
-1. **Ehrlicher Fortschritt:** Ein ausgelassener Tag wird nie als erledigt
-   dargestellt. Auch ein erlaubter Fehltag bleibt in der Heatmap sichtbar.
+1. **Ehrlicher Fortschritt (bestätigt):** Ein ausgelassener Tag wird nie als
+   erledigt dargestellt. Auch ein erlaubter Fehltag bleibt in der Heatmap sichtbar.
 2. **Eine gemeinsame Wahrheit:** Tagesansicht, Streak und Heatmap verwenden
    dieselben gespeicherten Erfolge und dieselben Tagesregeln.
 3. **Ein Haken je Gewohnheit und Tag (bestätigt):** Mehrere tägliche
@@ -20,14 +20,27 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
 4. **Verlässliches Speichern:** Ein als gespeichert bestätigter Haken bleibt
    nach Schließen und Neustart erhalten. Gerätesicherung und Sync sind davon
    getrennte, noch offene Entscheidungen.
-5. **Motivation statt Beschämung:** Ein Fehltag führt zu einem ermutigenden
-   Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
+5. **Motivation statt Beschämung (bestätigt):** Ein Fehltag führt zu einem
+   ermutigenden Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
 6. **Privat als Ausgangspunkt:** Persönliche Gewohnheiten werden nicht ohne
    bewusste Freigabe öffentlich oder geteilt. Keine vorsorglichen Social- oder
    Analyse-Dienste in der ersten Version.
 7. **Verständliches Design:** Farbe vermittelt Energie, ist aber nicht der
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
+
+## Never miss twice – entschieden
+
+**Variante B:** Ein einzelner Fehltag lässt die Serie bestehen, erhöht sie
+aber nicht. Die Serie zählt nur tatsächliche Erfolge, nicht die Länge des
+Kalenderzeitraums. Nach einem Erfolg ist ein weiterer einzelner Fehltag
+wieder möglich; entscheidend sind zwei Fehltage direkt hintereinander.
+
+Nach dem zweiten aufeinanderfolgenden Fehltag steht die Serie auf 0. Der
+nächste Erfolg startet bei 1. Bisherige Erfolge und echte Lücken bleiben
+im Kalender bzw. in der Heatmap erhalten; ein Fehltag wird nie aufgefüllt.
+Die Beispiele unten gelten für eine tägliche Gewohnheit und abgeschlossene
+Tage; Tagesgrenze und Korrekturen sind weiterhin offen.
 
 ## Bestätigte Sprachleitplanke
 
@@ -42,11 +55,6 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 
 ## Vor der Umsetzung entscheiden
 
-- **Streak:** Endet sie beim ersten Fehltag, oder erst bei zwei Fehltagen
-  hintereinander? „Never miss twice“ allein beantwortet das nicht.
-- **Zählweise bei erlaubter Lücke:** Vorschlag: nur tatsächliche Erfolge zählen.
-  Montag ✓, Dienstag – , Mittwoch ✓ ergibt dann 2, nicht 3. Zwei aufeinanderfolgende
-  Fehltage setzen die Serie zurück; der nächste Erfolg startet wieder bei 1.
 - **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
   24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
 - **Korrekturen:** Nur heute abhaken/zurücknehmen oder auch rückwirkend?
@@ -67,8 +75,14 @@ Bestätigung:
   zusätzlichen Erfolg.
 - „2 Liter Wasser“ hat nur den Status erledigt/nicht erledigt, keinen Mengenwert
   oder Teilfortschritt.
-- Ein einzelner Fehltag und zwei Fehltage hintereinander zeigen die jeweils
-  vereinbarte Wirkung auf die Serie; die Heatmap zeigt die echten Lücken.
+- Montag ✓, Dienstag –: Serie bleibt 1; mit Mittwoch ✓ wird sie 2, nicht 3.
+  Der Dienstag bleibt im Kalender sichtbar ausgelassen.
+- Montag ✓, Dienstag – , Mittwoch –: Serie 0; Donnerstag ✓ startet bei 1.
+  Die frühere Erledigung und beide Lücken bleiben sichtbar.
+- Montag ✓, Dienstag – , Mittwoch ✓, Donnerstag – , Freitag ✓: Serie 3.
+  Zwei getrennte einzelne Fehltage beenden sie nicht.
+- Nach einem Fehltag erscheint eine ermutigende Nachricht ohne Vorwurf;
+  sie behauptet weder eine Erledigung noch einen höheren Serienstand.
 - Eine erlaubte Korrektur aktualisiert Tagesansicht, Serie und Heatmap gemeinsam.
 - Tageswechsel und Neustart verlieren keine gespeicherten Erfolge.
 

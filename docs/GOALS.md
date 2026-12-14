@@ -18,8 +18,10 @@ Mehrere tägliche Gewohnheiten anlegen, unabhängig voneinander mit je einem
 Ja/Nein-Haken abhaken und den eigenen Verlauf über Streaks und eine Heatmap
 verstehen. Auch Mengen-Ziele wie „2 Liter Wasser“ werden zunächst nur abgehakt;
 bestimmte Wochentage und echtes Mengen-Tracking kommen später.
-„Never miss twice“ ist das Leitmotiv; die genaue Zählweise wird vor der Umsetzung
-gemeinsam entschieden.
+„Never miss twice“ folgt der bestätigten Variante B: Ein einzelner Fehltag
+lässt die Serie bestehen, zwei Fehltage in Folge beenden sie. Nur echte
+Erfolge zählen; Lücken bleiben sichtbar. Lenge ermutigt nach einem Fehltag
+zum Wiedereinstieg, ohne Vorwurf.
 
 Freundesfunktionen, Challenges, Rankings, Share-Karten und weiterführende
 Statistiken sind vorgemerkt, aber nicht Teil dieser ersten Umsetzung.
