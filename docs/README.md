@@ -14,27 +14,28 @@ und in den Grundlagen ergänzt; Vorschläge sind noch keine Entscheidungen.
 
 Lenge (lenge.club) hilft beim gemeinsamen Aufbau von Gewohnheiten durch
 Accountability und positive Konkurrenz. Die Basis ist ein ästhetischer
-Habit-Tracker; das spätere Herzstück sind Challenges mit Freunden und Rankings.
+Habit-Tracker; schon die erste Version ergänzt eine private Challenge mit Leaderboard.
 Das Design soll minimalistisch sein, mit vibranten, energischen Farben.
 
 **Für die erste Version gewünscht:** Mehrere tägliche Gewohnheiten anlegen,
 jeweils mit eigenem Ja/Nein-Haken abhaken, Streaks nach „Never miss twice“
-und eine Heatmap.
+und eine Heatmap. Dazu kommen Anmeldung mit Apple, eine private Challenge
+mit Leaderboard und ein offline nutzbarer persönlicher Tracker mit Sync.
 
-**Für später vorgemerkt, nicht Teil dieses ersten Bauplans:** Challenges,
-Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
-TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
+**Für später vorgemerkt:** Erweiterte Freundes- und Challenge-Funktionen,
+weiterführende Statistiken und Share-Karten für TikTok/Instagram.
+Ihre genaue Reihenfolge ist offen.
 
 **Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
-Konto/Sync und Datenschutz.
+Challenge-Beitritt, Wertung/Sichtbarkeit, Sync-Regeln und Datenschutzumsetzung.
 
 ## Technik – einfach erklärt
 
 | Bereich | Stand und Bedeutung |
 | --- | --- |
 | iPhone-App | Bereits entschieden: Swift mit SwiftUI, also Apples native Oberfläche. Das bestehende Projekt setzt iOS 17+ voraus. Android/Web gehören derzeit nicht zum vereinbarten Bauplan. |
-| Speicherung | Vorschlag: zunächst offline auf dem iPhone, ohne Konto und Sync. SwiftData wäre dafür Apples eingebauter Speicher. Erst nach Zustimmung festlegen; Wiederherstellung bei Geräteverlust ist damit noch nicht zugesagt. |
-| Späterer Server | Bereits entschieden: TypeScript mit Effect. Für die neue Tracker-Version ist noch kein Backend eingerichtet. Hosting ist offen; Cloudflare Workers ist nur ein Kandidat. |
+| Speicherung | Entschieden: persönlicher Tracker funktioniert offline und synchronisiert bei wieder verfügbarer Verbindung. SwiftData bleibt ein Vorschlag für den lokalen Speicher. Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen. |
+| Konto und Server | Anmeldung mit Apple und gemeinsamer Datenbestand ab Version 1. TypeScript mit Effect bleibt entschieden; noch kein Backend eingerichtet. Hosting ist offen und muss die EU-Datenanforderung nachweisbar erfüllen; Cloudflare Workers ist nur ein Kandidat, keine EU-Zusage. |
 | Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Diese Planungsrunde läuft auf Linux und ändert nur Dokumentation. |
 
 ## Sprache und Markt – entschieden
@@ -65,8 +66,8 @@ Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
   Mengen-Tracking. Die genaue Tagesgrenze bleibt noch festzulegen.
 
 Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
-Gewohnheiten abbilden. Das bedeutet noch keine eigene Challenge-Funktion oder
-automatische Prüfung der 75-Hard-Regeln.
+Gewohnheiten abbilden. Eine private Challenge mit Leaderboard gehört nun zum
+Erstumfang; eine automatische Prüfung der 75-Hard-Regeln ist nicht beschlossen.
 
 ## Never miss twice – entschieden
 
@@ -80,14 +81,34 @@ Nach einem Fehltag motiviert Lenge ohne Vorwurf, wie in deinem Beispiel:
 „Okay, passiert. Heute geht's weiter.“ Die App bleibt dabei Englisch;
 ein englischer Textvorschlag ist „It happens. Let’s keep going today.“
 
+## Konto, Sync und Datenschutz – entschieden
+
+- **Anmeldung mit Apple ab Version 1**, weil die private Challenge und ihr
+  Leaderboard Daten mehrerer Teilnehmender zusammenführen. Das ersetzt den
+  bisherigen Vorschlag eines rein lokalen Starts ohne Konto.
+- **Persönlicher Tracker offline:** Haken und Zurücknehmen bleiben ohne Netz
+  möglich; Änderungen werden später bei Verbindung synchronisiert, nicht
+  erst in einer späteren App-Version. Apple-Erstanmeldung benötigt Netz;
+  Nutzung vor der ersten Anmeldung und das genaue Sitzungsverhalten sind offen.
+- **EU-Datenhaltung und DSGVO-Konformität sind Anforderungen.** Für eigene
+  Serverdaten einschließlich Backups und Logs muss die EU-Datenhaltung
+  geprüft werden. Apple-Anmeldung und weitere Dienstleister sind gesondert
+  auf Datenflüsse und mögliche Drittlandtransfers zu prüfen.
+- **Vor Umsetzung klären:** Challenge-Regeln, Berechtigungen, Sync-Verhalten
+  sowie Hosting und Datenschutzprozesse; siehe [offene Entscheidungen](INVARIANTS.md#vor-der-umsetzung-entscheiden).
+  EU-Hosting allein belegt keine DSGVO-Konformität; bislang ist nichts davon
+  implementiert oder geprüft.
+
 ## Schritte nach dem Interview
 
-1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
-   den kleinen ersten Umfang gemeinsam freigeben.
-2. Die Ansichten für „Heute“, Anlegen und Verlauf/Heatmap kurz skizzieren.
-3. Gewohnheiten anlegen, speichern und abhaken umsetzen.
-4. Die vereinbarten Tages-/Streak-Regeln und die Heatmap umsetzen und testen.
-5. Auf einem iPhone-Simulator prüfen und mit ersten Testpersonen ausprobieren.
+1. Antworten und ausführlichen Prompt abgleichen; offene Regeln einschließlich
+   Challenge, Sync und Datenschutz entscheiden und den Erstumfang freigeben.
+2. Ansichten für Tracker, Apple-Anmeldung und private Challenge/Leaderboard skizzieren.
+3. Persönlichen Tracker mit lokalem Speichern, Abhaken und Zurücknehmen umsetzen.
+4. Apple-Anmeldung, Backend, Sync und private Challenge/Leaderboard umsetzen.
+5. Tages-/Streak-Regeln und Heatmap testen, ebenso Offline-Nutzung, spätes
+   Synchronisieren und Zugriffsgrenzen zwischen Teilnehmenden.
+6. Auf iPhone-Simulatoren und mit ersten Testpersonen prüfen.
 
 Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 „Halomika“. Das Interview ist keine Freigabe, darüber hinaus Code zu schreiben.
@@ -110,11 +131,12 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
    bleibt sichtbar. Nach einem Fehltag ermutigen statt Vorwürfe machen.
 6. **Korrekturen – beantwortet:** Nur heute abhaken und heutige Haken
    zurücknehmen. Rückwirkendes Abhaken kommt später.
-7. **Daten:** Ist ein Start ohne Konto, nur auf diesem iPhone, für dich okay,
-   oder brauchst du sofort Sicherung/Wiederherstellung oder mehrere Geräte?
+7. **Konto und Daten – beantwortet:** Apple-Anmeldung, private Challenge mit
+   Leaderboard ab Version 1. Persönlicher Tracker offline mit späterem Sync;
+   EU-Datenhaltung und DSGVO-Konformität als zu erfüllende Anforderungen.
 8. **Gefühl:** Nenne ein bis zwei visuelle Vorbilder oder Wunschfarben und
    weitere No-Gos für Ton oder Design. Ermutigung nach einem Fehltag ist bestätigt.
 
-Weitere Entscheidungen – etwa Bezahlmodell, Erinnerungen und soziale
-Sichtbarkeit – sammeln wir nach deinen Antworten und vor der jeweils
-betroffenen Umsetzung. Wir planen dafür jetzt noch keine Systeme.
+Weitere Entscheidungen – etwa Erinnerungen und genaue Challenge-Sichtbarkeit –
+klären wir vor der betroffenen Umsetzung. Bezahlversion und öffentlicher Start
+bleiben außen vor; diese Planungsentscheidungen sind noch keine Codefreigabe.

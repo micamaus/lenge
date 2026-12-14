@@ -9,8 +9,8 @@ Siehe [Planung und Interview](README.md).
 - Menschen helfen, Gewohnheiten gemeinsam aufzubauen: Accountability und
   positive Konkurrenz statt eines rein persönlichen Trackers.
 - Eine ästhetische, minimalistische Basis mit vibranten, energischen Farben.
-- Langfristig: Challenges mit Freunden, Rankings und teilbare Erfolge für
-  TikTok/Instagram.
+- Schon in Version 1: private Challenge mit Leaderboard und Apple-Anmeldung.
+- Später: erweiterte soziale Funktionen und teilbare Erfolge für TikTok/Instagram.
 
 ## Fokus der ersten Version
 
@@ -25,29 +25,37 @@ lässt die Serie bestehen, zwei Fehltage in Folge beenden sie. Nur echte
 Erfolge zählen; Lücken bleiben sichtbar. Lenge ermutigt nach einem Fehltag
 zum Wiedereinstieg, ohne Vorwurf.
 
-Freundesfunktionen, Challenges, Rankings, Share-Karten und weiterführende
-Statistiken sind vorgemerkt, aber nicht Teil dieser ersten Umsetzung.
+Zusätzlich zum Tracker gehört eine private Challenge mit Leaderboard und
+Anmeldung mit Apple zur ersten Version. Der persönliche Tracker funktioniert
+offline und synchronisiert bei wieder verfügbarer Verbindung. EU-Datenhaltung
+und DSGVO-Konformität sind verbindliche Anforderungen, noch keine geprüften
+Eigenschaften. Erweiterte Freundes-/Challenge-Funktionen, Share-Karten und
+weiterführende Statistiken bleiben für später.
 
 ## Vorschläge für überprüfbare Ziele – noch abzustimmen
 
 - Eine Testperson kann ohne Erklärung mehrere tägliche Gewohnheiten anlegen
   und unabhängig voneinander für heute abhaken und zurücknehmen, auch ein
   Mengen-Ziel als Ja/Nein-Aufgabe.
-- Nach einem Neustart ist der gespeicherte Fortschritt noch vorhanden.
+- Nach einem Neustart ist der gespeicherte Fortschritt noch vorhanden, auch offline.
+- Offline gesetzte und zurückgenommene Haken werden später korrekt synchronisiert.
+- Teilnehmende können sich mit Apple anmelden und innerhalb ihrer privaten
+  Challenge den gemeinsamen Stand sehen; Wertung und Sichtbarkeit sind noch offen.
 - Eine Testperson versteht, was ihre Serie und die Heatmap bedeuten, auch nach
   einem ausgelassenen Tag.
 - Eine kleine Testrunde beobachtet zwei Wochen lang, ob Lenge beim Dranbleiben
   und besonders beim Wiedereinstieg nach einem Fehltag hilft.
 
-Die erste Version prüft den Tracker, noch nicht die Wirkung gemeinsamer
-Challenges. Dafür brauchen wir später einen eigenen Test mit Freunden.
+Die erste Version prüft nun den persönlichen Tracker und die private Challenge
+mit Leaderboard gemeinsam. Die bisherige reine Tracker-Abgrenzung ist ersetzt;
+Wertung, Beitritt und der genaue Challenge-Umfang sind vor Umsetzung festzulegen.
 
 ## Erste Testrunde – entschieden
 
 Der erste Erfolg ist eine kostenlose, private Testrunde mit 10–20 Leuten aus
 deinem Umfeld in Deutschland/DACH, idealerweise mit gemeinsamem Challenge-Start
-im Januar. Das ist noch keine Freigabe, gemeinsame Challenges in der App zu
-bauen; der dafür nötige Umfang ist vorab mit dem Tracker-Bauplan abzugleichen.
+im Januar. Die private Challenge mit Leaderboard gehört jetzt zum Erstumfang;
+die Detailplanung und anschließende Codefreigabe stehen noch aus.
 App-Sprache ist auch hier Englisch, Deutsch folgt später.
 
 Nach zwei Wochen prüfen wir Dranbleiben, Nutzung ohne persönliches Nachhaken,

@@ -17,20 +17,27 @@ Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
    Gewohnheiten haben jeweils einen eigenen Ja/Nein-Status. Ein Haken erledigt
    keine andere Gewohnheit; erneutes Abhaken zählt nicht zusätzlich.
    Auch Mengen-Ziele werden zunächst nur als erledigt oder nicht erfasst.
-4. **Verlässliches Speichern:** Ein als gespeichert bestätigter Haken bleibt
-   nach Schließen und Neustart erhalten. Gerätesicherung und Sync sind davon
-   getrennte, noch offene Entscheidungen.
+4. **Offline-Tracker mit Sync (bestätigt):** Persönliche Haken und ihr
+   Zurücknehmen funktionieren offline und bleiben nach Neustart erhalten.
+   Änderungen werden bei wieder verfügbarer Verbindung synchronisiert;
+   Wiederherstellung und Mehrgeräte-Verhalten sind noch festzulegen.
 5. **Motivation statt Beschämung (bestätigt):** Ein Fehltag führt zu einem
    ermutigenden Wiedereinstieg, nicht zu abwertenden Texten oder erfundenen Erfolgen.
 6. **Privat als Ausgangspunkt:** Persönliche Gewohnheiten werden nicht ohne
-   bewusste Freigabe öffentlich oder geteilt. Keine vorsorglichen Social- oder
-   Analyse-Dienste in der ersten Version.
+   bewusste Freigabe öffentlich oder geteilt. Die private Challenge benötigt
+   gemeinsame Daten; deren Umfang und Sichtbarkeit sind vorab festzulegen.
+   Keine zusätzlichen Analyse-Dienste ohne Entscheidung.
 7. **Verständliches Design:** Farbe vermittelt Energie, ist aber nicht der
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
 8. **Nur heute ändern (bestätigt):** Haken lassen sich nur für heute setzen
    und zurücknehmen. Vergangene und zukünftige Tage sind nicht änderbar.
    Rückwirkendes Abhaken kommt später; die genaue Tagesgrenze bleibt offen.
+9. **Konto und Datenhaltung (bestätigte Anforderungen):** Apple-Anmeldung
+   und private Challenge mit Leaderboard ab Version 1. Challenge-Daten sind nur
+   für deren Mitglieder zugänglich; eigene Serverdaten samt Backups/Logs bleiben
+   in der EU. DSGVO-Konformität ist umzusetzen und zu prüfen, nicht durch diesen
+   Plan belegt. Siehe [Konto und Datenschutz](README.md#konto-sync-und-datenschutz--entschieden).
 
 ## Never miss twice – entschieden
 
@@ -57,6 +64,15 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 übersetzten Anzeigetexten abhängen.
 
 ## Vor der Umsetzung entscheiden
+
+- **Konto/Sync:** Nutzung vor Erstanmeldung, Sitzungsverhalten, Konflikte,
+  Tageszuordnung bei spätem Sync, Wiederherstellung und mehrere Geräte.
+- **Private Challenge:** Einladung/Beitritt, sichtbare Daten, Wertung und
+  Berechtigungen. Ein veralteter oder noch nicht synchronisierter Stand
+  darf nicht als aktuelles gemeinsames Ergebnis erscheinen.
+- **Datenschutz:** EU-Hosting samt Backups/Logs, Dienstleister und mögliche
+  Drittlandtransfers (auch Apple), Auftragsverarbeitung, Rechtsgrundlagen,
+  Hinweise sowie Löschung, Auskunft/Export und Aufbewahrung klären.
 
 - **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
   24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
@@ -89,6 +105,14 @@ Bestätigung:
   Tagesansicht, Serie und Heatmap spiegeln diesen Status gemeinsam wider.
 - Für vergangene Tage lassen sich weder Haken nachtragen noch zurücknehmen;
   auch für zukünftige Tage lässt sich kein Haken setzen.
-- Tageswechsel und Neustart verlieren keine gespeicherten Erfolge.
+- Tageswechsel und Neustart verlieren keine gespeicherten Erfolge, auch offline.
+- Ein am Montag offline gesetzter Haken lässt sich am Dienstag synchronisieren:
+  spätes Übertragen ist kein nachträgliches Abhaken. Das gilt ebenso für ein
+  am Montag offline erfolgtes Zurücknehmen; es darf keinen doppelten oder
+  wiederhergestellten Haken erzeugen. Genaue Sync-Regeln vorab festlegen.
+- Apple-Anmeldung ordnet Änderungen dem richtigen Konto zu. Nicht geteilte
+  persönliche Daten sowie private Challenges ohne Mitgliedschaft sind für andere
+  Konten nicht les- oder änderbar; innerhalb der eigenen Challenge gilt die
+  vereinbarte Sichtbarkeit.
 
 Es sind noch keine dieser App-Regeln implementiert oder automatisch getestet.
