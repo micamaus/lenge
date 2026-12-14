@@ -54,7 +54,8 @@ Die erste Version prüft den persönlichen Tracker und die private Challenge
 mit Leaderboard gemeinsam. Die [Challenge-Regeln](README.md#private-challenge--regeln-bestätigt)
 sind bestätigt: privater Einladungslink, gleiche Aufgaben, ein Punkt je
 vollständigem Tag, gleiche Ränge bei Gleichstand, kein Rauswurf/Punkteverlust
-durch Fehltage. Aufgabenliste, Zeitraum und Beitrittsdetails bleiben offen.
+durch Fehltage. Die Aufgaben sind 30 Minuten Sport/Bewegung, 30 Minuten lesen und vor 7 Uhr
+aufstehen; Zeitraum und Beitrittsdetails bleiben offen.
 
 ## Erste Testrunde – entschieden
 

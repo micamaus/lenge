@@ -81,7 +81,7 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
   lesbare große Schrift und eine reduzierte Animation bei „Bewegung reduzieren“.
 - **Konto/Sync:** Nutzung vor Erstanmeldung, Sitzungsverhalten, Konflikte,
   Tageszuordnung bei spätem Sync, Wiederherstellung und mehrere Geräte.
-- **Challenge-Details:** konkrete gemeinsame Aufgaben, Start/Dauer, genauer
+- **Challenge-Details:** Auslegung der bestätigten Aufgaben, Start/Dauer, genauer
   Beitrittsablauf per privatem Link und Einladungsrechte. Ein veralteter oder
   noch nicht synchronisierter Stand darf nicht als aktuelles gemeinsames
   Ergebnis erscheinen.
