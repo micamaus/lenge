@@ -31,8 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [Sieben App-Icon-Entwürfe](design/app-icons/README.md): unterschiedliche Richtungen
-  in der vereinbarten Farbwelt, als PNG und SVG; noch keine Auswahl oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): erste Runde mit sieben Richtungen;
+  danach Club-/Chain-Favoriten rauer und abstrakter weiterentwickelt — sieben neue
+  Motive in fünf Colorways. PNG und SVG; noch keine finale Auswahl oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="13-tag-pink-title 13-tag-pink-desc">
+<title id="13-tag-pink-title">Lenge — Tag / Hot Pink</title>
+<desc id="13-tag-pink-desc">Runde 2: chain / roh &amp; handgezogen. Hot Pink-Colorway als eigenständiger Club-/Chain-Entwurf.</desc>
+
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g transform="rotate(-7 512 512)" fill="none" stroke="#0E0E10" stroke-linejoin="round">
+  <path d="M550 250C712 184 800 389 641 491L470 610C330 704 208 535 339 416Z" stroke-width="88"/>
+  <path d="M682 455C836 545 698 813 534 729L344 619C195 535 363 334 495 403Z" stroke-width="90"/>
+  <path d="M641 491L753 422M534 729L436 780" stroke-width="61" stroke-linecap="square"/>
+  <path d="M298 493Q285 535 312 568M675 562Q695 595 674 635" stroke="#FAFAF7" stroke-width="16" stroke-linecap="square"/>
+</g>
+</svg>
