@@ -1,10 +1,34 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit weißem Auge und sehr feiner dunkler Kontur am
-pinken Pferd vorne**. Die pinken Details am weißen Pferd bleiben erhalten.
-Noch nicht final freigegeben oder in die App integriert.
-Runden 1–6 bleiben verworfene Historie.
+**Aktueller Fokus:** **Blue Pop mit Lime-Details am pinken Pferd vorne**.
+Stern, Mähne und Augendetails im Grün des mittleren Pferdes; der Weiß-Versuch
+ist verworfen. Die übrige Illustration bleibt erhalten. Noch nicht final
+freigegeben oder in die App integriert. Runden 1–6 bleiben verworfene Historie.
+
+## Runde 16 – grüne Details vorne statt Weiß
+
+**Auftrag:** Weiß verwerfen und Stern, Mähne und Augen des pinken Pferdes im
+Grünton des zweiten, mittleren Pferdes gestalten.
+
+- **Stern, Mähne, Augenkontur, Pupille und Wimpern in Lime `#B6F23A`**,
+  direkt von der Fellfarbe des mittleren Pferdes übernommen.
+- Dunkle Zusatzkonturen des Weiß-Versuchs entfernt; etablierte farbige
+  Augenfassung wiederhergestellt. Die bestehende helle Augenfläche bleibt Off-White.
+- Formen, Größen, Anordnung, alle übrigen Farben und die anderen beiden Pferde unverändert.
+
+![Blue Pop mit grünen Details am pinken Pferd vorne](round-16/png/64-wild-blue-pop-lime-details.png)
+
+**[PNG 1024 × 1024](round-16/png/64-wild-blue-pop-lime-details.png) ·
+[Editierbares SVG](round-16/svg/64-wild-blue-pop-lime-details.svg)**
+
+[Weiß-Versuch aus Runde 15](round-15/png/63-wild-blue-pop-white-eye.png) verworfen,
+aber unverändert archiviert. Keine App-Integration oder finale Freigabe.
+
+<details>
+<summary>Runde 15 – weißes Auge verworfen, unverändertes Archiv</summary>
+
+**Status:** Der Weiß-Versuch ist verworfen und durch die Lime-Details aus Runde 16 ersetzt.
 
 ## Runde 15 – weißes Auge mit feiner dunkler Kontur vorne
 
@@ -24,6 +48,8 @@ sehr dünner dunkler Kontur zum Abheben.
 
 [Vorherige Fassung](round-14/png/62-wild-blue-pop-pink-eye.png) unverändert archiviert.
 Keine App-Integration oder finale Freigabe.
+
+</details>
 
 <details>
 <summary>Runde 14 – pinkes Auge am weißen Pferd, unveränderte Basis</summary>
@@ -459,12 +485,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **91 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–15,
+- **92 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–16,
   zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
   Runden 1–6. Dazu 15 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–15 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–16 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

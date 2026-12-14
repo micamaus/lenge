@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue Pop mit weißem Auge
-  und sehr feiner dunkler Kontur am pinken Pferd vorne**. Die pinken Details am
-  weißen Pferd und alles Übrige bleiben erhalten; PNG/SVG, noch keine finale
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue Pop mit grünen
+  Details am pinken Pferd vorne** – Stern, Mähne und Augen im Lime des mittleren
+  Pferdes; Weiß-Versuch verworfen, Rest unverändert. PNG/SVG, noch keine finale
   Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
