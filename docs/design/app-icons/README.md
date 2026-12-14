@@ -1,11 +1,51 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: gesamte Pferdegruppe nochmals 3 % größer (Runde 25)** gegenüber
-Runde 24, weiterhin um denselben optischen Mittelpunkt zentriert. Proportionen,
-vergrößerte Sterne und feine Augenkontur bleiben erhalten; Runde 20 im Archiv.
-Keine finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
-Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+**Aktuell: zehn blaue Hintergründe mit minimalistischen Lime-Akzenten (Runde 26).**
+Pferdegruppe aus Runde 25 vollständig unverändert, inklusive Größe, Sternen und
+feiner Augenkontur. **Noch keine Hintergrundvariante gewählt**, finale Icon-Freigabe
+oder App-Integration. Runde 20 bleibt im Archiv; Runden 1–6 und der Weiß-Versuch
+aus Runde 15 bleiben verworfene Historie.
+
+## Runde 26 – zehn minimalistische Hintergrundvorschläge
+
+**Auftrag:** Blau beibehalten, sehr reduzierte grüne Elemente auf einer Ebene
+hinter den Pferden ergänzen. Das Icon etwas hervorheben, ohne das Motiv zu überladen.
+
+- **Electric Blue `#2F5BFF` bleibt**, neue Akzente ausschließlich **Lime `#B6F23A`**.
+  Eigene Ebene zwischen blauer Grundfläche und Pferdegruppe, keine Verläufe oder
+  großen Farbflächen. Pro Vorschlag nur **1–3 kleine Elemente**.
+- **Alle Pferde exakt wie in Runde 25**: letzter +3%-Schritt, Proportionen,
+  Positionen, Beinstellungen, Farben, vergrößerte Sterne und feine Augenkontur erhalten.
+- Mindestens **16 Pixel Abstand** zwischen Akzenten und Pferden; kein Überdecken
+  oder Beschnitt. Akzente belegen jeweils **weniger als 0,2 % der Iconfläche**.
+
+![Zehn Hintergrundvorschläge A bis J mit kleinen Lime-Akzenten auf Blau](round-26/overview.png)
+
+[Übersicht als PNG](round-26/overview.png) · [Editierbares SVG](round-26/overview.svg),
+mit gleich großen Hauptansichten und 60-/120-Pixel-Vorschauen.
+
+| Variante | Idee | 1024-PNG | SVG |
+| --- | --- | --- | --- |
+| **A · Punktduett** | Zwei ruhige Punkte. Diagonal als Gegengewicht. | [PNG](round-26/png/77-wild-blue-pop-lime-dots.png) | [SVG](round-26/svg/77-wild-blue-pop-lime-dots.svg) |
+| **B · Leises Funkeln** | Zwei kleine Sternformen. Echo der Bauchsterne. | [PNG](round-26/png/78-wild-blue-pop-lime-sparkles.png) | [SVG](round-26/svg/78-wild-blue-pop-lime-sparkles.svg) |
+| **C · Windstriche** | Zwei kurze Windlinien. Bewegung, ohne Kulisse. | [PNG](round-26/png/79-wild-blue-pop-lime-wind.png) | [SVG](round-26/svg/79-wild-blue-pop-lime-wind.svg) |
+| **D · Offener Bogen** | Ein offener, leichter Bogen. Spannung im freien Blau. | [PNG](round-26/png/80-wild-blue-pop-lime-arc.png) | [SVG](round-26/svg/80-wild-blue-pop-lime-arc.svg) |
+| **E · Mini-Konfetti** | Zwei Mini-Striche, ein Punkt. Sehr wenig, etwas spielerischer. | [PNG](round-26/png/81-wild-blue-pop-lime-confetti.png) | [SVG](round-26/svg/81-wild-blue-pop-lime-confetti.svg) |
+| **F · Kleiner Orbit** | Ein dünner Ring mit Punkt. Kleiner Akzent im Freiraum. | [PNG](round-26/png/82-wild-blue-pop-lime-orbit.png) | [SVG](round-26/svg/82-wild-blue-pop-lime-orbit.svg) |
+| **G · Blattpaar** | Zwei abstrahierte Blätter. Organisch zur Folk-Art-Form. | [PNG](round-26/png/83-wild-blue-pop-lime-leaves.png) | [SVG](round-26/svg/83-wild-blue-pop-lime-leaves.svg) |
+| **H · Drei Takte** | Drei schlanke Schrägstriche. Echo des Mähnenrhythmus. | [PNG](round-26/png/84-wild-blue-pop-lime-rhythm.png) | [SVG](round-26/svg/84-wild-blue-pop-lime-rhythm.svg) |
+| **I · Pluspunkt** | Ein kleines Plus, ein Punkt. Ein reduzierter Energieimpuls. | [PNG](round-26/png/85-wild-blue-pop-lime-plus.png) | [SVG](round-26/svg/85-wild-blue-pop-lime-plus.svg) |
+| **J · Bodenbogen** | Ein flacher Bogen darunter. Gibt den Hufen leise Halt. | [PNG](round-26/png/86-wild-blue-pop-lime-ground.png) | [SVG](round-26/svg/86-wild-blue-pop-lime-ground.svg) |
+
+**Empfehlung, noch keine Auswahl:** **B · Leises Funkeln** greift die bestehenden
+Sterne auf. **A · Punktduett** ist die noch ruhigere Alternative.
+
+[Unveränderte Basis ohne Zusätze](round-25/png/76-wild-blue-pop-herd-plus3.png).
+Alle früheren Exporte bleiben erhalten. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 25 – unveränderte Pferdegruppe als Basis der Hintergrundvorschläge</summary>
 
 ## Runde 25 – gesamte Gruppe nochmals 3 % größer
 
@@ -29,6 +69,8 @@ Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
 großen Icon-Ansichten und 60-/120-Pixel-Vorschauen.
 [Vorherige Fassung](round-24/png/75-wild-blue-pop-larger-herd.png) und alle früheren
 Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 24 – gesamte Gruppe +8 %, Basis für die weiteren 3 % in Runde 25</summary>
@@ -738,13 +780,14 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **104 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 21–25,
-  zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein
-  Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus
-  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 24 Vergleichsblätter.
+- **114 vollständige SVG/PNG-Paare**: zehn Hintergründe aus Runde 26, je ein
+  Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19,
+  drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
+  zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
+  Dazu 25 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–25 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–26 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
