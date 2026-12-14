@@ -1,10 +1,40 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit mehr Abstand zwischen den Hinterbeinen**.
-Alle drei Pferde einheitlich angepasst; Farben und Details einschließlich der
-Lime-Akzente vorne bleiben erhalten. Noch nicht final freigegeben oder in die App
-integriert. Runden 1–6 und der Weiß-Versuch bleiben verworfene Historie.
+**Aktueller Fokus:** **drei neue Mittelfarben für Blue Pop**, mit passenden
+Details am weißen Pferd oben links. Das pinke Pferd vorne bleibt unverändert;
+alle Formen und die geöffnete Hinterbein-Stellung aus Runde 17 bleiben erhalten.
+Noch keine neue Farbauswahl, finale Freigabe oder App-Integration.
+Runden 1–6 und der Weiß-Versuch bleiben verworfene Historie.
+
+## Runde 18 – drei Farbideen für die Mitte, passende Details links
+
+**Auftrag:** mindestens drei Vorschläge aus der vereinbarten Palette für das mittlere
+Pferd; die Details des linken Pferdes jeweils darauf abstimmen.
+**Links** meint hier das weiße Pferd oben links: Stern, Mähne, Augenkontur,
+Pupille und Wimpern greifen exakt die neue Mittelfarbe auf.
+
+![Drei Farbvarianten: Sunset Orange, Violett und Tiefschwarz, mit passenden Details links](round-18/overview.png)
+
+| Vorschlag | Mittleres Pferd | Details in der Mitte | Wirkung / Dateien |
+| --- | --- | --- | --- |
+| **A · Sunset Orange** | `#FF7A1A`; Details links ebenfalls Orange. | Blau wie bisher. | Warm und energetisch. [PNG](round-18/png/66-wild-blue-pop-middle-orange.png) · [SVG](round-18/svg/66-wild-blue-pop-middle-orange.svg) |
+| **B · Violett** | `#8B5CFF`; Details links ebenfalls Violett. | Mähne/Stern Off-White für Kontrast; Auge weiterhin blau. | Kühler und tonaler. [PNG](round-18/png/67-wild-blue-pop-middle-violet.png) · [SVG](round-18/svg/67-wild-blue-pop-middle-violet.svg) |
+| **C · Tiefschwarz** | `#0E0E10`; Details links ebenfalls Tiefschwarz. | Lime-Akzente für klaren Kontrast. | Grafischer und kontrastreicher. [PNG](round-18/png/68-wild-blue-pop-middle-ink.png) · [SVG](round-18/svg/68-wild-blue-pop-middle-ink.svg) |
+
+**Tendenz:** A/Orange bringt mehr Wärme in die bestehende Farbwelt; das ist eine
+Empfehlung, noch keine Auswahl. Alle drei Varianten bleiben Vorschläge.
+
+Genau drei neue **1024 × 1024 PNG-/SVG-Paare**. **Nur Farben geändert** – keine neuen
+Konturen, Form-/Größenänderungen oder Verschiebungen. Das pinke Pferd vorne mit
+seinen Lime-Details bleibt vollständig unverändert, ebenso die geöffnete Beinstellung.
+
+[Vergleich als PNG](round-18/overview.png) · [SVG](round-18/overview.svg), mit gleich
+großen Ansichten, 60-/120-Pixel-Vorschauen und der [bisherigen Lime-Fassung](round-17/png/65-wild-blue-pop-open-hindlegs.png)
+oben rechts als Referenz. Bisherige Exporte unverändert; keine App-Integration.
+
+<details>
+<summary>Runde 17 – geöffnete Hinterbeine, unveränderte Formbasis der Farbvarianten</summary>
 
 ## Runde 17 – mehr Luft zwischen den Hinterbeinen
 
@@ -25,6 +55,8 @@ mehr freier Raum entsteht, ähnlich wie bei den Vorderbeinen.
 mit gleich großen Hinterbein-Details und 60-/120-Pixel-Vorschauen.
 [Vorherige Fassung](round-16/png/64-wild-blue-pop-lime-details.png) unverändert archiviert.
 Keine App-Integration oder finale Freigabe.
+
+</details>
 
 <details>
 <summary>Runde 16 – grüne Details vorne, unveränderte Basis der Bein-Korrektur</summary>
@@ -510,12 +542,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **93 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 10–17,
-  zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
-  Runden 1–6. Dazu 16 Vergleichsblätter.
+- **96 vollständige SVG/PNG-Paare**: drei aus Runde 18, je ein Feinschliff
+  aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und
+  60 verworfene aus Runden 1–6. Dazu 17 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–17 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–18 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
