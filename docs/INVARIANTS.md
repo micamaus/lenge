@@ -25,6 +25,17 @@ Siehe [Planung und Interview](README.md).
    einzige Hinweis auf „erledigt“ oder „ausgelassen“. Text und Symbole bleiben
    lesbar, auch bei größerer Schrift.
 
+## Bestätigte Sprachleitplanke
+
+Englisch ist die erste App-Sprache, auch auf deutsch eingestellten Geräten der
+DACH-Testrunde. Weitere Sprachen müssen ohne Umbau der Ansichten ergänzbar sein;
+Deutsch wird erst später ausgeliefert. Die geplante native Lokalisierung steht
+in der [Planung](README.md#sprache-und-markt--entschieden).
+
+Übersetzungen betreffen App-Texte, nicht die vom Nutzer eingegebenen
+Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
+übersetzten Anzeigetexten abhängen.
+
 ## Vor der Umsetzung entscheiden
 
 - **Streak:** Endet sie beim ersten Fehltag, oder erst bei zwei Fehltagen

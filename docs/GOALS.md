@@ -1,6 +1,7 @@
 # Goals – was Lenge erreichen soll
 
-Status: Arbeitsentwurf aus deinem Briefing. Messbare Ziele sind noch offen.
+Status: Private Testrunde als erstes Ziel bestätigt; konkrete Messschwellen
+sind noch abzustimmen. Weitere Produktdetails bleiben Arbeitsentwurf.
 Siehe [Planung und Interview](README.md).
 
 ## Von dir vorgegeben
@@ -32,11 +33,20 @@ Statistiken sind vorgemerkt, aber nicht Teil dieser ersten Umsetzung.
 Die erste Version prüft den Tracker, noch nicht die Wirkung gemeinsamer
 Challenges. Dafür brauchen wir später einen eigenen Test mit Freunden.
 
-## Im Interview festlegen
+## Erste Testrunde – entschieden
 
-- Welche konkrete Alltagsverbesserung zählt für die erste Zielgruppe?
-- Wer testet zuerst, und welches Ergebnis wäre ein Grund weiterzubauen?
-- Kostenloser privater Test, öffentlicher Start oder bereits ein Bezahlangebot?
+Der erste Erfolg ist eine kostenlose, private Testrunde mit 10–20 Leuten aus
+deinem Umfeld in Deutschland/DACH, idealerweise mit gemeinsamem Challenge-Start
+im Januar. Das ist noch keine Freigabe, gemeinsame Challenges in der App zu
+bauen; der dafür nötige Umfang ist vorab mit dem Tracker-Bauplan abzugleichen.
+App-Sprache ist auch hier Englisch, Deutsch folgt später.
 
-Noch keine Nutzerzahlen, Umsatz-, Bindungs- oder Wachstumsziele vereinbart.
-Keine zusätzliche Datenerfassung oder Analyse-Software ohne Entscheidung.
+Nach zwei Wochen prüfen wir Dranbleiben, Nutzung ohne persönliches Nachhaken,
+freiwilliges Teilen und konkreten wahrgenommenen Nutzen. Bezahlversion und
+öffentlicher Start bleiben außen vor. Fehlen die Kernsignale, verbessern wir
+zuerst das tägliche Erlebnis und testen erneut, statt Funktionen oder Vermarktung
+aufzusetzen.
+
+**Noch vor Beginn festlegen:** Messschwellen und Auswertung. Der Vorschlag
+„mindestens 70 % der Gestarteten an mindestens 10 von 14 Tagen“ ist noch nicht
+bestätigt. Keine zusätzliche Datenerfassung oder Analyse-Software ohne Entscheidung.

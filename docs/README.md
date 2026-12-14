@@ -36,6 +36,22 @@ Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
 | Späterer Server | Bereits entschieden: TypeScript mit Effect. Für die neue Tracker-Version ist noch kein Backend eingerichtet. Hosting ist offen; Cloudflare Workers ist nur ein Kandidat. |
 | Überprüfung | iOS-Build und sichtbarer App-Test benötigen einen Mac mit Xcode/iPhone-Simulator. Diese Planungsrunde läuft auf Linux und ändert nur Dokumentation. |
 
+## Sprache und Markt – entschieden
+
+- **App-Sprache zuerst Englisch**, auch für die private Testrunde mit deinen
+  Leuten in Deutschland/DACH. Ausgangspunkt ist die internationale,
+  englischsprachige Challenge-Community rund um 75 Hard und Project 50.
+- **Deutsch folgt als zweite Sprache später.** Weitere Sprachen sollen leicht
+  ergänzbar sein; jetzt weder deutsche Übersetzung noch eigene Sprachauswahl.
+- **Von Anfang an lokalisierbar bauen.** Für die spätere SwiftUI-Umsetzung sind
+  Apples String Catalogs (`.xcstrings`) mit Englisch als Ausgangs- und
+  Rückfallsprache vorgesehen. Texte, Platzhalter und Pluralformen gehören in
+  die Lokalisierung, nicht als zusammengesetzte Satzfragmente in die Ansichten.
+  Datums- und Zahlenformate verwenden Apples Formatierung statt fester Muster.
+
+Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
+über den bestehenden Startbildschirm hinaus.
+
 ## Schritte nach dem Interview
 
 1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
@@ -52,10 +68,12 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
 
 1. **Erste Nutzer:** Wer wären deine ersten 10–20 Nutzer? Beschreibe eine
    typische Person, ihre bisherige Lösung und eine konkrete Gewohnheit.
-2. **Erfolg und Start:** Was soll nach zwei Wochen mit Lenge besser sein?
-   Starten wir mit einer kostenlosen kleinen Testrunde oder planst du direkt
-   einen öffentlichen bzw. kostenpflichtigen Start? Vorschlag: kleine Testrunde.
-3. **Sprache und Markt:** Zuerst Deutsch/DACH oder Englisch/international?
+2. **Erfolg und Start – beantwortet:** Kostenlose private Testrunde mit 10–20
+   Leuten, idealerweise gemeinsamer Januar-Start. Nach zwei Wochen Dranbleiben,
+   eigenständige Nutzung, Teilen und Nutzen prüfen; Messschwellen noch offen.
+   Bezahlversion und öffentlicher Start bleiben außen vor. Siehe [Ziele](GOALS.md).
+3. **Sprache und Markt – beantwortet:** App zuerst Englisch für die internationale
+   Challenge-Community; private Testrunde in DACH, Deutsch als zweite Sprache später.
 4. **Gewohnheiten:** Reicht zunächst „jeden Tag erledigt oder nicht“, oder sind
    bestimmte Wochentage bzw. Mengen wie „2 Liter Wasser“ bereits unverzichtbar?
    Vorschlag: zunächst täglich und ein Haken.
