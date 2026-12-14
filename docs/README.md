@@ -1,8 +1,13 @@
 # Lenge – Produktplanung
 
-Arbeitsentwurf für unser Interview, keine Freigabe zur App-Entwicklung.
-Dein ausführlicher Funktionsprompt steht noch aus. Neue Antworten werden hier
-und in den Grundlagen ergänzt; Vorschläge sind noch keine Entscheidungen.
+Produktgrundlagen und bestätigte Interview-Antworten, keine Freigabe zur
+App-Entwicklung. Vorschläge sind noch keine Entscheidungen.
+
+**Aktueller [kompakter V1-Bauplan](V1.md):** konkrete vorgeschlagene
+Challenge-Aufgaben und Regeln, textuelle Screen-Entwürfe, Empfehlungen zu
+Tagesgrenze, Beitritt, Offline/Sync und Design sowie Baufolge und Abnahmefälle.
+Er trennt bestätigte Vorgaben von noch freizugebenden Empfehlungen; die unten
+als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
