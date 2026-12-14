@@ -1,10 +1,39 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** genau die **drei rennenden Pferde aus Wild Company (E, Runde 7)**.
-Runde 9 variiert nur Farben, gleichmäßige Größen und Abstände dieses Motivs –
-keine neuen Pferde-Silhouetten. Runden 1–6 bleiben verworfene Historie.
-Noch kein finales Icon ausgewählt oder in die App integriert.
+**Aktueller Fokus:** Feinschliff von **Blue Pop (D, Runde 9)** – dieselben drei
+rennenden Pferde auf Electric Blue, jetzt etwas größer und in den Details verfeinert.
+Die Richtung ist für die Weiterarbeit gewählt, noch nicht final freigegeben oder
+in die App integriert. Runden 1–6 bleiben verworfene Historie.
+
+## Runde 10 – Blue Pop, größer und verfeinert
+
+**Auftrag:** an den Details von Blue Pop arbeiten und die Illustration etwas vergrößern.
+Eine gezielte Weiterentwicklung, keine neue Auswahlmatrix und keine neue Farbwelt.
+
+![Blue Pop vorher und nachher, mit Detailvergleichen und kleinen Vorschauen](round-10/overview.png)
+
+- **Illustration gleichmäßig +12 %**, leicht optisch zentriert; dieselben drei
+  Pferde, Laufrichtung und Größenverhältnisse. Körper-/Kopfkonturen bleiben erhalten.
+- **Augen vereinheitlicht:** blaue Kontur hält die Augenform auch auf hellem Fell
+  erkennbar; etwas größere Pupillen und sauber anliegende Wimpern.
+- **Mähnen präzisiert:** drei exakt gleich lange, parallele Rundstreifen,
+  etwas kräftiger und mit mehr Zwischenraum.
+- **Stickblumen und Huf-/Beinkanten sanft gerundet**, ohne zusätzliche Ornamente.
+  Off-White, Lime und Pink auf Electric Blue bleiben unverändert.
+
+**[PNG 1024 × 1024](round-10/png/58-wild-blue-pop-refined.png) ·
+[Editierbares SVG](round-10/svg/58-wild-blue-pop-refined.svg)**
+
+[Vorher/Nachher als PNG](round-10/overview.png) · [Vergleich als SVG](round-10/overview.svg).
+Das Blatt zeigt auch 60-/120-Pixel-Vorschauen und gleich groß vergrößerte
+Detailvergleiche ohne den zusätzlichen Skalierungssprung.
+[Bisheriges Blue Pop](round-9/png/51-wild-blue-pop.png) ·
+[bisheriges SVG](round-9/svg/51-wild-blue-pop.svg) bleiben unverändert archiviert.
+Keine App-Integration, finale Freigabe oder Änderung des übrigen UI-Stils.
+
+<details>
+<summary>Runde 9 – zehn Varianten; Blue Pop (D) ist die Basis des aktuellen Feinschliffs</summary>
 
 ## Runde 9 – dieselben drei Pferde, zehn Varianten
 
@@ -43,6 +72,8 @@ bei A/B beziehen sich dagegen auf die gesamte Originalgruppe, nicht aufs Einzelp
 mit 60-Pixel-Vorschauen und dem unveränderten Original oben rechts als Referenz.
 Das Original und alle früheren Exporte bleiben unverändert. Keine finale Auswahl,
 App-Integration oder Änderung des übrigen UI-Stils.
+
+</details>
 
 <details>
 <summary>Runde 8 – breitere Pferde-Motivsuche, nicht der aktuelle Fokus</summary>
@@ -301,11 +332,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **85 vollständige SVG/PNG-Paare**: zehn neue aus Runde 9, zehn aus Runde 8,
-  fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu zwölf Vergleichsblätter.
+- **86 vollständige SVG/PNG-Paare**: ein Feinschliff aus Runde 10, zehn aus Runde 9,
+  zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6. Dazu
+  13 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–9 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–10 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

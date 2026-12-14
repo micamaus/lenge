@@ -31,10 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell zehn Versionen von
-  **genau den drei rennenden Wild-Company-Pferden** aus Runde 7. Nur Farben,
-  Größenverhältnisse und Abstände variieren, keine neuen Pferdemotive.
-  PNG und SVG; noch keine finale Auswahl oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue-Pop-Feinschliff** –
+  die Dreierherde auf Electric Blue ist 12 % größer, Augen und Stickdetails sind
+  verfeinert. PNG/SVG und Vorher/Nachher; noch keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.
