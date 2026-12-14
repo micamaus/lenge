@@ -1,10 +1,27 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **Blue Pop mit länglichen Augen näher am Referenzfoto**.
-Nur Augenform, Pupillen und Wimpern sind gegenüber Runde 11 geändert; die größere
-Dreierherde und der übrige Feinschliff bleiben erhalten. Noch nicht final freigegeben
-oder in die App integriert. Runden 1–6 bleiben verworfene Historie.
+**Aktueller Fokus:** **Blue Pop mit pinker Mähne und pinkem Stern am weißen Pferd**.
+Exakt das Hot Pink des vordersten Pferdes; die länglichen Augen aus Runde 12 und
+alles Übrige bleiben unverändert. Noch nicht final freigegeben oder in die App
+integriert. Runden 1–6 bleiben verworfene Historie.
+
+## Runde 13 – pinke Akzente am weißen Pferd
+
+**Auftrag:** Stern und Mähne des weißen Pferdes im Pinkton des vordersten Pferdes.
+Nur diese beiden Farbwerte geändert: **Electric Blue → Hot Pink `#FF3D8B`**.
+Augen, übrige Farben, Formen, Größen und Anordnung bleiben exakt wie in Runde 12.
+
+![Blue Pop mit pinker Mähne und pinkem Stern am weißen Pferd](round-13/png/61-wild-blue-pop-pink-accents.png)
+
+**[PNG 1024 × 1024](round-13/png/61-wild-blue-pop-pink-accents.png) ·
+[Editierbares SVG](round-13/svg/61-wild-blue-pop-pink-accents.svg)**
+
+[Vorherige Fassung](round-12/png/60-wild-blue-pop-almond-eye.png) unverändert archiviert.
+Keine App-Integration oder finale Freigabe.
+
+<details>
+<summary>Runde 12 – längliche Augen nach Fotoreferenz, unveränderte Basis der Farbanpassung</summary>
 
 ## Runde 12 – Augenform näher am Foto
 
@@ -30,6 +47,8 @@ mit gleich großen Augen-Details und 60-/120-Pixel-Vorschauen.
 [vorheriges SVG](round-11/svg/59-wild-blue-pop-harmony.svg) unverändert archiviert.
 Das Originalfoto bleibt außerhalb des Repositorys und ist nicht in den Exporten
 enthalten. Keine finale Freigabe, App-Integration oder Änderung des übrigen UI-Stils.
+
+</details>
 
 <details>
 <summary>Runde 11 – harmonisierte Details, unveränderte Basis der Augen-Korrektur</summary>
@@ -396,12 +415,12 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **88 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 12, 11 und 10,
+- **89 vollständige SVG/PNG-Paare**: je ein Feinschliff aus Runden 13, 12, 11 und 10,
   zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus
   Runden 1–6. Dazu 15 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–12 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–13 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

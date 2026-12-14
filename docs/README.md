@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue-Pop-Augen näher am Foto** –
-  längliche, schräge Mandelaugen mit ovalen Pupillen und Lidwimpern. Restliche
-  größere Dreierherde unverändert; PNG/SVG und Vorher/Nachher, noch keine finale
+- [App-Icon-Entwürfe](design/app-icons/README.md): aktuell **Blue Pop mit pinker Mähne
+  und pinkem Stern am weißen Pferd** – derselbe Pinkton wie vorne. Alles Übrige
+  einschließlich der länglichen Augen unverändert; PNG/SVG, noch keine finale
   Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
