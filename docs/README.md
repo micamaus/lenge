@@ -81,7 +81,7 @@ Erstumfang; eine automatische Prüfung der 75-Hard-Regeln ist nicht beschlossen.
 | Punkt | Regel für die Testrunde |
 | --- | --- |
 | Teilnahme | Du erstellst die Pilot-Challenge und lädst deine Leute über einen privaten Link ein. |
-| Aufgaben | Alle haben dieselben täglichen Challenge-Aufgaben. Zusätzliche persönliche Gewohnheiten zählen nicht ins Ranking. |
+| Aufgaben | Alle haben dieselben täglichen Challenge-Aufgaben: **30 Minuten Sport/Bewegung, 30 Minuten lesen, vor 7 Uhr aufstehen**. Zusätzliche persönliche Gewohnheiten zählen nicht ins Ranking. |
 | Leaderboard | Ein vollständig erledigter Challenge-Tag gibt einen Punkt, höchstens einen pro Tag. Gleichstand bedeutet denselben Rang. |
 | Fehltage | Kein Rauswurf, kein Löschen bisheriger Punkte. „Never miss twice“ bleibt die motivierende Serienregel, getrennt von der Punktesumme. |
 | Sichtbarkeit | Anzeigename und Challenge-Fortschritt für Mitglieder; keine persönlichen Gewohnheiten außerhalb der Challenge. |
@@ -89,8 +89,9 @@ Erstumfang; eine automatische Prüfung der 75-Hard-Regeln ist nicht beschlossen.
 Beim Zurücknehmen eines heutigen Challenge-Hakens entfällt der heutige Tagespunkt,
 falls dadurch nicht mehr alle Challenge-Aufgaben erledigt sind. Punkte
 früherer Tage bleiben erhalten; ein Serienreset setzt die Punktesumme nicht zurück.
-Aufgabenliste, Start/Dauer, Tagesgrenze und genauer Beitrittsablauf sind noch
-festzulegen. Die bestätigten Regeln sind noch keine Codefreigabe.
+Start/Dauer, Tagesgrenze und genauer Beitrittsablauf sind noch festzulegen.
+Empfehlungen zur Aufgabenauslegung (z. B. Zeit aufsummieren und später am
+selben Tag abhaken) stehen im [V1-Bauplan](V1.md#2-konkrete-challenge-regeln). Die bestätigten Regeln sind noch keine Codefreigabe.
 
 ## Never miss twice – entschieden
 
