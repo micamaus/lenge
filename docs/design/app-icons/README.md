@@ -1,11 +1,38 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktueller Fokus:** **zwei neue Detailfarbvarianten auf Basis von C**.
-Die Körper bleiben Weiß, Tiefschwarz und Pink; alle Formen und die geöffnete
-Hinterbein-Stellung bleiben erhalten. Noch keine Auswahl zwischen den beiden
-Varianten, finale Icon-Freigabe oder App-Integration. Runden 1–6 und der frühere
-Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+**Gewählte Arbeitsbasis: Runde 19 unverändert beibehalten.** Weißes Pferd mit
+pinken Details, schwarzes mit Lime-Details, pinkes mit blauen Details.
+Die beiden Varianten aus Runde 20 bleiben ungewählte Alternativen im Archiv.
+Keine neuen Bilddateien, finale Icon-Freigabe oder App-Integration. Runden 1–6
+und der frühere Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 19 – Variante C: Pink am weißen Pferd, Blau vorne
+
+**Auswahl:** Bei dieser unveränderten Basis bleiben. Die beiden Varianten aus
+Runde 20 werden nicht gewählt; Formen, Farben und Exporte bleiben wie in Runde 19.
+
+**Auftrag:** mit Variante C weiterarbeiten, die Details des weißen Pferdes pink
+und die des pinken Pferdes blau machen.
+
+- **Weißes Pferd oben links:** Stern, Mähne, Augenkontur, Pupille und Wimpern
+  in Hot Pink `#FF3D8B` statt Tiefschwarz.
+- **Pinkes Pferd vorne:** dieselben fünf Details in Electric Blue `#2F5BFF` statt Lime.
+- **Mittleres Pferd unverändert:** Tiefschwarz `#0E0E10` mit Lime `#B6F23A`.
+  Helle Augenflächen, sämtliche Formen, Größen, Positionen und die geöffnete
+  Hinterbein-Stellung bleiben erhalten. Genau zehn Farbwerte geändert.
+
+![Gewählte Basis Runde 19: weißes Pferd mit Pink, schwarzes mit Lime, pinkes mit Blau](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png)
+
+**[PNG 1024 × 1024](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png) ·
+[Editierbares SVG](round-19/svg/69-wild-blue-pop-ink-pink-blue-details.svg)**
+
+[Vorher/Nachher als PNG](round-19/overview.png) · [SVG](round-19/overview.svg), mit
+60-/120-Pixel-Vorschauen. [Ursprüngliche Variante C](round-18/png/68-wild-blue-pop-middle-ink.png)
+und alle vorherigen Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 20 – nicht gewählt, beide Varianten unverändert archiviert</summary>
 
 ## Runde 20 – zwei neue Detailfarbvarianten für C
 
@@ -30,31 +57,8 @@ bleibt das weiße Pferd vollständig wie in Runde 19. Zwei neue **1024 × 1024 P
 
 [Vergleich als PNG](round-20/overview.png) · [SVG](round-20/overview.svg), mit gleichen
 Ansichtsgrößen, 60-/120-Pixel-Vorschauen und der [bisherigen Fassung](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png)
-als Referenz. Alte Exporte unverändert archiviert; noch keine Variantenauswahl oder App-Integration.
-
-<details>
-<summary>Runde 19 – unveränderte Basis der zwei neuen Detailvarianten</summary>
-
-## Runde 19 – Variante C: Pink am weißen Pferd, Blau vorne
-
-**Auftrag:** mit Variante C weiterarbeiten, die Details des weißen Pferdes pink
-und die des pinken Pferdes blau machen.
-
-- **Weißes Pferd oben links:** Stern, Mähne, Augenkontur, Pupille und Wimpern
-  in Hot Pink `#FF3D8B` statt Tiefschwarz.
-- **Pinkes Pferd vorne:** dieselben fünf Details in Electric Blue `#2F5BFF` statt Lime.
-- **Mittleres Pferd unverändert:** Tiefschwarz `#0E0E10` mit Lime `#B6F23A`.
-  Helle Augenflächen, sämtliche Formen, Größen, Positionen und die geöffnete
-  Hinterbein-Stellung bleiben erhalten. Genau zehn Farbwerte geändert.
-
-![Variante C vorher und nachher: pinke Details links, blaue Details vorne](round-19/overview.png)
-
-**[PNG 1024 × 1024](round-19/png/69-wild-blue-pop-ink-pink-blue-details.png) ·
-[Editierbares SVG](round-19/svg/69-wild-blue-pop-ink-pink-blue-details.svg)**
-
-[Vorher/Nachher als PNG](round-19/overview.png) · [SVG](round-19/overview.svg), mit
-60-/120-Pixel-Vorschauen. [Ursprüngliche Variante C](round-18/png/68-wild-blue-pop-middle-ink.png)
-und alle vorherigen Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+als Referenz. **Nicht gewählt:** Die Arbeitsbasis bleibt unverändert Runde 19.
+Beide Runde-20-Varianten bleiben im Archiv; keine App-Integration.
 
 </details>
 
