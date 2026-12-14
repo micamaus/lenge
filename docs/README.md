@@ -17,14 +17,15 @@ Accountability und positive Konkurrenz. Die Basis ist ein ästhetischer
 Habit-Tracker; das spätere Herzstück sind Challenges mit Freunden und Rankings.
 Das Design soll minimalistisch sein, mit vibranten, energischen Farben.
 
-**Für die erste Version gewünscht:** Gewohnheiten anlegen und abhaken,
-Streaks nach „Never miss twice“ und eine Heatmap.
+**Für die erste Version gewünscht:** Mehrere tägliche Gewohnheiten anlegen,
+jeweils mit eigenem Ja/Nein-Haken abhaken, Streaks nach „Never miss twice“
+und eine Heatmap.
 
 **Für später vorgemerkt, nicht Teil dieses ersten Bauplans:** Challenges,
 Freundesfunktionen, Rankings, weiterführende Statistiken und Share-Karten für
 TikTok/Instagram. Ihre genaue Reihenfolge ist offen.
 
-**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesrhythmus,
+**Noch abzugrenzen:** Bearbeiten/Archivieren, Erinnerungen, Tagesgrenze,
 Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
 
 ## Technik – einfach erklärt
@@ -52,6 +53,18 @@ Korrekturen, Konto/Sync, Datenschutz und die genaue Streak-Regel.
 Das ist eine Leitplanke für die spätere Umsetzung, keine Freigabe zum Ausbau
 über den bestehenden Startbildschirm hinaus.
 
+## Gewohnheiten zum Start – entschieden
+
+- **Mehrere Gewohnheiten pro Tag**, jede täglich mit einem eigenen Haken:
+  erledigt oder nicht erledigt. Kein einzelner Haken für den gesamten Tag.
+- **Mengen zunächst nur als Ja/Nein-Ziel:** „2 Liter Wasser“ ist eine
+  Gewohnheit zum Abhaken, kein Literzähler und kein Teilfortschritt.
+- **Später:** bestimmte Wochentage und echtes Mengen-Tracking.
+
+Damit lassen sich mehrere tägliche Aufgaben wie bei 75 Hard als einzelne
+Gewohnheiten abbilden. Das bedeutet noch keine eigene Challenge-Funktion oder
+automatische Prüfung der 75-Hard-Regeln.
+
 ## Schritte nach dem Interview
 
 1. Antworten und ausführlichen Prompt abgleichen; offene Regeln entscheiden und
@@ -74,9 +87,9 @@ Der aktuelle App-Stand ist weiterhin nur der bereits angelegte Startbildschirm
    Bezahlversion und öffentlicher Start bleiben außen vor. Siehe [Ziele](GOALS.md).
 3. **Sprache und Markt – beantwortet:** App zuerst Englisch für die internationale
    Challenge-Community; private Testrunde in DACH, Deutsch als zweite Sprache später.
-4. **Gewohnheiten:** Reicht zunächst „jeden Tag erledigt oder nicht“, oder sind
-   bestimmte Wochentage bzw. Mengen wie „2 Liter Wasser“ bereits unverzichtbar?
-   Vorschlag: zunächst täglich und ein Haken.
+4. **Gewohnheiten – beantwortet:** Mehrere tägliche Gewohnheiten, je ein
+   Ja/Nein-Haken. Auch „2 Liter Wasser“ wird nur abgehakt; bestimmte Wochentage
+   und echtes Mengen-Tracking folgen später.
 5. **Never miss twice:** A: Die klassische Serie endet beim ersten Fehltag;
    Lenge motiviert zusätzlich, keinen zweiten zu verpassen. Oder B: Ein
    einzelner Fehltag ist erlaubt, erst zwei hintereinander beenden die Serie?

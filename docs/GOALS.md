@@ -14,16 +14,20 @@ Siehe [Planung und Interview](README.md).
 
 ## Fokus der ersten Version
 
-Gewohnheiten anlegen, täglich abhaken und den eigenen Verlauf über Streaks
-und eine Heatmap verstehen. „Never miss twice“ ist das Leitmotiv; die genaue
-Zählweise wird vor der Umsetzung gemeinsam entschieden.
+Mehrere tägliche Gewohnheiten anlegen, unabhängig voneinander mit je einem
+Ja/Nein-Haken abhaken und den eigenen Verlauf über Streaks und eine Heatmap
+verstehen. Auch Mengen-Ziele wie „2 Liter Wasser“ werden zunächst nur abgehakt;
+bestimmte Wochentage und echtes Mengen-Tracking kommen später.
+„Never miss twice“ ist das Leitmotiv; die genaue Zählweise wird vor der Umsetzung
+gemeinsam entschieden.
 
 Freundesfunktionen, Challenges, Rankings, Share-Karten und weiterführende
 Statistiken sind vorgemerkt, aber nicht Teil dieser ersten Umsetzung.
 
 ## Vorschläge für überprüfbare Ziele – noch abzustimmen
 
-- Eine Testperson kann ohne Erklärung eine Gewohnheit anlegen und abhaken.
+- Eine Testperson kann ohne Erklärung mehrere tägliche Gewohnheiten anlegen
+  und unabhängig voneinander abhaken, auch ein Mengen-Ziel als Ja/Nein-Aufgabe.
 - Nach einem Neustart ist der gespeicherte Fortschritt noch vorhanden.
 - Eine Testperson versteht, was ihre Serie und die Heatmap bedeuten, auch nach
   einem ausgelassenen Tag.

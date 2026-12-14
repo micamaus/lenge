@@ -1,18 +1,22 @@
 # Invariants – Regeln, auf die man sich verlassen kann
 
 Eine Invariante ist eine Regel, die immer gelten soll, auch wenn wir später
-weitere Funktionen ergänzen. Status: Vorschläge zur gemeinsamen Bestätigung,
-noch keine freigegebene technische Spezifikation.
+weitere Funktionen ergänzen. Status: teils bestätigte Leitplanken, teils
+Vorschläge; noch keine freigegebene technische Gesamtspezifikation.
 Siehe [Planung und Interview](README.md).
 
-## Vorgeschlagene Produktregeln
+## Produktregeln
+
+Vorschläge, sofern nicht ausdrücklich als bestätigt markiert.
 
 1. **Ehrlicher Fortschritt:** Ein ausgelassener Tag wird nie als erledigt
    dargestellt. Auch ein erlaubter Fehltag bleibt in der Heatmap sichtbar.
 2. **Eine gemeinsame Wahrheit:** Tagesansicht, Streak und Heatmap verwenden
    dieselben gespeicherten Erfolge und dieselben Tagesregeln.
-3. **Kein Doppelzählen:** Bei einer täglichen Ja/Nein-Gewohnheit zählt ein Tag
-   höchstens einmal. Gilt nur, falls wir dieses einfache Modell wählen.
+3. **Ein Haken je Gewohnheit und Tag (bestätigt):** Mehrere tägliche
+   Gewohnheiten haben jeweils einen eigenen Ja/Nein-Status. Ein Haken erledigt
+   keine andere Gewohnheit; erneutes Abhaken zählt nicht zusätzlich.
+   Auch Mengen-Ziele werden zunächst nur als erledigt oder nicht erfasst.
 4. **Verlässliches Speichern:** Ein als gespeichert bestätigter Haken bleibt
    nach Schließen und Neustart erhalten. Gerätesicherung und Sync sind davon
    getrennte, noch offene Entscheidungen.
@@ -43,8 +47,6 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 - **Zählweise bei erlaubter Lücke:** Vorschlag: nur tatsächliche Erfolge zählen.
   Montag ✓, Dienstag – , Mittwoch ✓ ergibt dann 2, nicht 3. Zwei aufeinanderfolgende
   Fehltage setzen die Serie zurück; der nächste Erfolg startet wieder bei 1.
-- **Rhythmus:** Nur tägliche Gewohnheiten oder auch ausgewählte Wochentage?
-  Falls Letzteres: Welche Tage gelten überhaupt als verpasst?
 - **Tagesgrenze:** Vorschlag: Kalendertag nach lokaler Zeit statt rollender
   24 Stunden. Verhalten bei Reisen/Zeitzonenwechsel vor Umsetzung festlegen.
 - **Korrekturen:** Nur heute abhaken/zurücknehmen oder auch rückwirkend?
@@ -56,9 +58,15 @@ Gewohnheitsnamen. Gespeicherte Daten und Fortschrittsregeln dürfen nicht von
 
 ## Beispiele für spätere Tests
 
-Erst nach Bestätigung der Regeln als Soll-Verhalten verwenden:
+Für bestätigte Regeln als Soll-Verhalten verwenden, offene Regeln erst nach
+Bestätigung:
 
-- Mehrfaches Abhaken desselben Tages erzeugt keinen zusätzlichen Erfolg.
+- Mehrere Gewohnheiten desselben Tages lassen sich unabhängig abhaken;
+  der Haken einer Gewohnheit verändert die anderen nicht.
+- Mehrfaches Abhaken derselben Gewohnheit am selben Tag erzeugt keinen
+  zusätzlichen Erfolg.
+- „2 Liter Wasser“ hat nur den Status erledigt/nicht erledigt, keinen Mengenwert
+  oder Teilfortschritt.
 - Ein einzelner Fehltag und zwei Fehltage hintereinander zeigen die jeweils
   vereinbarte Wirkung auf die Serie; die Heatmap zeigt die echten Lücken.
 - Eine erlaubte Korrektur aktualisiert Tagesansicht, Serie und Heatmap gemeinsam.
