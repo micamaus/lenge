@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="02-streak-title 02-streak-desc">
+<title id="02-streak-title">Lenge — Streak</title>
+<desc id="02-streak-desc">Dranbleiben, nicht ausbrennen. Eigenständiger App-Icon-Entwurf in der Lenge-Farbwelt.</desc>
+
+<defs>
+  <linearGradient id="streak-fire" x1="0.7" y1="0" x2="0.25" y2="1">
+    <stop offset="0" stop-color="#FF7A1A"/>
+    <stop offset="0.42" stop-color="#FF7A1A"/>
+    <stop offset="1" stop-color="#FF3D8B"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<path fill="url(#streak-fire)" fill-rule="evenodd" d="M580 176C600 314 752 367 773 522C797 699 681 831 512 831C341 831 226 719 242 566C253 464 317 398 388 334C366 424 403 476 448 449C521 405 480 282 580 176Z M522 485C507 579 420 608 420 677C420 734 461 775 516 775C581 775 626 730 622 672C617 601 555 566 522 485Z"/>
+</svg>
