@@ -1,0 +1,20 @@
+name: Tracker checks
+on:
+  pull_request:
+  push:
+    branches: [main, 'wieland/**']
+permissions:
+  contents: read
+jobs:
+  tracker:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test day rules and local persistence
+        run: swift test
+      - name: Build the native iOS app
+        run: >-
+          xcodebuild -project ios/Lenge.xcodeproj -scheme Lenge
+          -configuration Debug -sdk iphonesimulator
+          -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath .build/ios CODE_SIGNING_ALLOWED=NO build
