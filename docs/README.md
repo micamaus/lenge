@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **drei Einzel-Icons, jedes Pferd
-  allein** (Runde 27): Weiß/Pink, Schwarz/Lime, Pink/Blau. Gleich groß und zentriert
-  auf Blau; Details erhalten, PNG/SVG und kleine Vorschauen. Dreiergruppe und
-  Hintergrundstudien bleiben erhalten; keine finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **schwarze Augenmitte beim
+  schwarzen Einzelpferd** (Runde 28). Helle Augenfläche, grüne Kontur und Wimpern
+  sowie alle übrigen Details erhalten; PNG/SVG und Augenvergleich. Andere Varianten
+  bleiben unverändert; keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

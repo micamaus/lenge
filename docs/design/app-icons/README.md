@@ -1,11 +1,36 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: drei Einzel-Icons – jedes Pferd allein (Runde 27).** Weiß/Pink,
-Schwarz/Lime und Pink/Blau, gleich groß und zentriert auf unverändertem Blau.
-Die Dreiergruppe und die noch ungewählten Hintergrundvorschläge bleiben erhalten.
-Keine finale Icon-Freigabe oder App-Integration. Runde 20 bleibt im Archiv;
+**Aktuell: schwarze Augenmitte beim schwarzen Einzelpferd (Runde 28).**
+Nur die bisher grüne Pupille wird vollständig schwarz gefüllt; helle Augenfläche,
+grüne Kontur und Wimpern bleiben erhalten. Andere Einzelpferde, Dreiergruppe und
+ungewählte Hintergrundstudien unverändert. Keine finale Freigabe oder App-Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 28 – schwarze Augenmitte beim schwarzen Einzelpferd
+
+**Auftrag:** die bisher grüne Augenmitte des schwarzen Pferdes vollständig schwarz füllen.
+
+- **Nur die Pupillenfüllung geändert:** Lime `#B6F23A` → Ink `#0E0E10`, passend
+  zum Pferdekörper und zur vorhandenen feinen Kontur (`1.25` lokale Einheiten).
+- **Helle Augenfläche, grüne Augenkontur und Wimpern bleiben unverändert.** Ebenso
+  alle übrigen Pfade, Farben, Sterne, Beine, Solo-Größe, Zentrierung und blauer Grund.
+- [Weißes](round-27/png/87-wild-blue-pop-solo-white.png) und
+  [pinkes Einzelpferd](round-27/png/89-wild-blue-pop-solo-pink.png) sowie die
+  Dreiergruppe bleiben unberührt. Genau ein grafisches Attribut geändert.
+
+![Vorher und nachher: Augenmitte am schwarzen Einzelpferd vollständig schwarz gefüllt](round-28/overview.png)
+
+**[PNG 1024 × 1024](round-28/png/90-wild-blue-pop-solo-ink-black-pupil.png) ·
+[Editierbares SVG](round-28/svg/90-wild-blue-pop-solo-ink-black-pupil.svg)**
+
+[Vergleich als PNG](round-28/overview.png) · [SVG](round-28/overview.svg), mit identisch
+vergrößerten Augenausschnitten und 60-/120-Pixel-Vorschauen.
+[Vorherige Fassung](round-27/png/88-wild-blue-pop-solo-ink.png) und alle früheren
+Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 27 – drei Einzelpferde, schwarzes Pferd in Runde 28 am Auge verfeinert</summary>
 
 ## Runde 27 – jedes Pferd allein auf einem Icon
 
@@ -32,6 +57,8 @@ mit gleich großen Hauptansichten und 60-/120-Pixel-Vorschauen.
 
 [Unveränderte Dreiergruppe als Basis](round-25/png/76-wild-blue-pop-herd-plus3.png).
 Alle früheren Exporte bleiben erhalten. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 26 – zehn weiterhin ungewählte Hintergrundvorschläge</summary>
@@ -811,14 +838,14 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **117 vollständige SVG/PNG-Paare**: drei Einzelpferde aus Runde 27, zehn
-  Hintergründe aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20,
-  ein Feinschliff aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17,
-  zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 26 Vergleichsblätter.
+- **118 vollständige SVG/PNG-Paare**: ein Augenfeinschliff aus Runde 28,
+  drei Einzelpferde aus Runde 27, zehn Hintergründe aus Runde 26, je ein Feinschliff
+  aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18,
+  je ein Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus
+  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 27 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–27 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–28 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
