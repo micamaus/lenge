@@ -1,11 +1,40 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Auge eine halbe Breite weiter links und 30° nach rechts geneigt (Runde 32).**
-Gesamte Augengruppe samt Stern und Wimpern mitgeneigt; letzte Größe unverändert.
-Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. Hals weiterhin bewusst unten
-links angeschnitten; frühere Varianten archiviert, keine finale Freigabe oder Integration.
+**Aktuell: Auge 20 % höher und etwas weiter nach rechts geneigt (Runde 33).**
+Gesamte Augengruppe 36 Pixel höher und zusätzliche 10° geneigt, insgesamt 40°;
+letzte Größe, Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. Hals weiterhin
+bewusst unten links angeschnitten; frühere Varianten archiviert, keine finale Freigabe
+oder App-Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 33 – Auge 20 % höher und etwas weiter nach rechts geneigt
+
+**Auftrag:** Auge um 20 % nach oben schieben und etwas weiter nach rechts kippen.
+
+- **20 % der bisherigen Augengruppen-Höhe** im 1024er Export: einschließlich Kontur
+  und Wimpern **180 Pixel** hoch, davon **36 Pixel nach oben** (`−11.953125` lokale
+  Einheiten). Neue Augenmitte `(546.7, 133.046875)`; keine horizontale Verschiebung.
+- **Etwas weiter kippen als zusätzliche 10° im Uhrzeigersinn umgesetzt**:
+  insgesamt **40° statt 30°** gegenüber der Waagerechten. Augenfläche, Kontur,
+  Sternpupille und Wimpern starr gemeinsam bewegt und geneigt.
+- **Größe beibehalten**: Faktor `1.05` weiterhin genau einmal, keine weitere
+  Vergrößerung. Alle Pfade, Farben und Proportionen, Kopfprofil, Ausschnitt und
+  fehlende Mähne unverändert. Nur ein grafisches Transformationsattribut geändert;
+  frühere Exporte nicht verändert.
+
+![Augengruppe 20 Prozent ihrer bisherigen Höhe nach oben versetzt und zusätzliche zehn Grad nach rechts geneigt](round-33/overview.png)
+
+**[PNG 1024 × 1024](round-33/png/95-wild-blue-pop-ink-head-eye-up-tilt40.png) ·
+[Editierbares SVG](round-33/svg/95-wild-blue-pop-ink-head-eye-up-tilt40.svg)**
+
+[Vorher/Nachher als PNG](round-33/overview.png) · [SVG](round-33/overview.svg), mit
+60-/120-Pixel-Vorschauen. Augendetails je Auge zentriert im gleichen Maßstab.
+[Vorherige Fassung](round-32/png/94-wild-blue-pop-ink-head-eye-left-tilt30.png)
+unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 32 – Auge weiter links und 30° geneigt, Basis des Anhebens und Weiterkippens</summary>
 
 ## Runde 32 – Auge 50 % weiter links und 30° nach rechts geneigt
 
@@ -30,6 +59,8 @@ Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
 60-/120-Pixel-Vorschauen. Augendetails je Auge zentriert im gleichen Maßstab.
 [Vorherige Fassung](round-31/png/93-wild-blue-pop-ink-head-horizontal-eye.png)
 unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 31 – waagerechtes Auge unter den Ohren mit +5 %, Basis der neuen Position und Neigung</summary>
@@ -954,15 +985,16 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **122 vollständige SVG/PNG-Paare**: je eine Augenausrichtung aus Runden 30–32,
+- **123 vollständige SVG/PNG-Paare**: je eine Augenausrichtung aus Runden 30–33,
   eine Kopf-Nahaufnahme aus Runde 29, ein Augenfeinschliff aus Runde 28,
   drei Einzelpferde aus Runde 27, zehn Hintergründe aus Runde 26, je ein Feinschliff
-  aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
+  aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18,
+  je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
   zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 31 Vergleichsblätter.
+  Dazu 32 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–32 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–33 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.

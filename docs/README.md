@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge eine halbe Breite weiter
-  links und 30° nach rechts geneigt** (Runde 32). Stern und Wimpern mitgeneigt,
-  letzte Größe, Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. PNG/SVG und
-  Vorher/Nachher; frühere Varianten unverändert, keine finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge 20 % höher und etwas
+  weiter nach rechts geneigt** (Runde 33): 36 Pixel nach oben, zusätzliche 10°.
+  Größe, Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. PNG/SVG und Vorher/Nachher;
+  frühere Varianten unverändert, keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.
