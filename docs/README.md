@@ -33,9 +33,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 - [Design-Favoriten](design/favorites/README.md): **Pferdekopf, Drei-Pferde-Gruppe
   und schwarzes Einzelpferd** gespeichert, jeweils als PNG/SVG mit Vorschau und Quelle.
-- [App-Icon-Entwürfe](design/app-icons/README.md): **zehn am alten Logo orientierte
-  Blitz-Icons mit Apple-inspirierter Reduktion** (Runde 36), mit PNG/SVG und 60-/32-Pixel-Vergleich.
-  Frühere Pferde-Favoriten bleiben erhalten; keine finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Origin als Richtung gewählt;
+  zehn neue Detailvarianten** (Runde 37), mit PNG/SVG und 60-/32-Pixel-Vergleich.
+  Frühere Favoriten bleiben erhalten; keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

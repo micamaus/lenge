@@ -4,10 +4,47 @@
 schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: zehn vom alten Lenge-Logo abgeleitete Blitz-Designs (Runde 36).**
-Apple als gestalterische Referenz: ikonische Silhouette, kontrollierte Rundungen,
-wenige Elemente und viel Ruhe. Keine Kopie des Apple-Zeichens, keine Apple-Assets.
-Frühere Entwürfe und Favoriten bleiben unverändert; keine App-Integration.
+**Aktuell: Origin ist als Richtung gewählt; zehn Detailvarianten in Runde 37.**
+Lime-Kontur auf Schwarz, schlanke asymmetrische Form und ruhige Darstellung bleiben.
+Noch keine finale Icon-Freigabe oder App-Integration. Alle früheren Runden erhalten.
+
+## Runde 37 – Origin, zehn kleine Detailänderungen
+
+Basis: **01 Origin aus Runde 36**, vom Nutzer als Favorit gewählt.
+Jede Variante verändert gezielt ein Detail; keine neue Stil- oder Farbrichtung.
+Konstant: 256er Zeichenfläche, Platzierung, `#B6F23A` auf `#0E0E10`, keine Effekte.
+Die weiße Lichtspur in 06 nutzt das vorhandene Off-White `#FAFAF7`.
+
+![Zehn Detailvarianten von Origin mit Referenz und kleinen Vorschauen](round-37/overview.png)
+
+**[Übersicht PNG](round-37/overview.png) · [Übersicht SVG](round-37/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-37/png/) · [Editierbare SVGs](round-37/svg/)**
+
+| Nr. | Detailvariante | Änderung gegenüber Origin |
+| --- | --- | --- |
+| 01 | Soft Elbow | Rechte äußere Schulter durch eine weichere Kurve ersetzt. |
+| 02 | Bold | Konturstärke 15 statt 13 Zeichenflächeneinheiten, ca. +15 %. |
+| 03 | Precision | Abgeschrägte statt runde Kontur-Ecken. |
+| 04 | Upper Break | Kleine Öffnung in der oberen rechten Flanke, runde Enden. |
+| 05 | Lower Break | Kleine Öffnung in der unteren linken Flanke, runde Enden. |
+| 06 | Light Trace | Eine feine weiße Lichtspur als Bezug zum alten Logo. |
+| 07 | Inner Echo | Ein kurzer Lime-Strich im unteren Innenraum. |
+| 08 | Shoulder Cut | Ein schräger schwarzer Schnitt durch die rechte Schulter. |
+| 09 | Long Shoulder | Rechte Schulter um 6 Einheiten verlängert. |
+| 10 | Short Tail | Untere Spitze um 10 Einheiten nach oben und 2 nach rechts versetzt. |
+
+**Empfehlung:** 02 stärkt die kleine Darstellung ohne zusätzliche Details;
+04 bringt einen eigenständigen, subtilen Bruch; 06 bewahrt die Lichtspur des alten
+Logos. Feine Akzente in 06–08 sind bei 32 px bewusst zurückhaltend – die Grundform
+muss dort allein funktionieren. Keine durch Nutzertests belegte Wiedererkennbarkeit.
+
+**Prüfung:** Übersicht mit 60-/32-Pixel-Vorschauen und
+[einfarbiger Formvergleich](round-37/silhouettes.png); zehn unterschiedliche,
+deckende 1024er PNGs. Im einfarbigen Vergleich werden alle Akzentfarben Schwarz,
+die weiße Lichtspur bleibt dort daher nicht separat erkennbar. Einzeldateien
+quadratisch ohne eingebackene Eckenmaske; Rundungen nur im Board simuliert.
+Generator: `python3 round-37/generate.py` aus diesem Ordner (`cairosvg`, `Pillow`).
+Keine App-Assets oder Anwendungscode geändert; Runde 36 bleibt unverändert.
 
 ## Runde 36 – Heritage-Blitz, Apple-inspirierte Reduktion
 
