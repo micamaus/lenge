@@ -1,11 +1,39 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: schwarze Augenmitte beim schwarzen Einzelpferd (Runde 28).**
-Nur die bisher grüne Pupille wird vollständig schwarz gefüllt; helle Augenfläche,
-grüne Kontur und Wimpern bleiben erhalten. Andere Einzelpferde, Dreiergruppe und
-ungewählte Hintergrundstudien unverändert. Keine finale Freigabe oder App-Integration.
+**Aktuell: schwarzer Pferdekopf mittig, mit Sternpupille und ohne Mähne (Runde 29).**
+Nahaufnahme auf Blau; originales Kopfprofil, helle Augenfläche und grüne Wimpern
+bleiben erhalten. Hals bewusst unten links angeschnitten. Frühere Einzelpferde,
+Dreiergruppe und Hintergrundstudien unverändert; keine finale Freigabe oder Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 29 – Kopf-Nahaufnahme mit Sternpupille, ohne Mähne
+
+**Auftrag:** Kopf des schwarzen Pferdes in den Mittelpunkt des Icons setzen,
+Augenmitte wie den Stern formen und bei der Nahaufnahme die Mähne weglassen.
+
+- **Originales Kopfprofil aus Runde 28 vergrößert und zentriert**: Kopfmittelpunkt
+  auf `(512, 512)`. Ohren, Schnauze und Auge vollständig im Bild; der Hals läuft
+  bewusst unten links aus dem Format. Keine neue Kopfsilhouette gezeichnet.
+- **Schwarze Sternpupille statt Oval**: exakt derselbe geschwungene Vierpunkt-Pfad
+  wie beim Bauchstern, gleichmäßig mit `0.32` verkleinert. Bisheriger Pupillenmittelpunkt
+  erhalten, Stern wie der Bauchstern aufrecht, keine Verzerrung oder ovale Zusatzkontur.
+- **Mähne vollständig entfernt**; auch Beine, Schwanz und Bauchstern nicht übernommen.
+  Helle Augenfläche, Lime-Kontur und Wimpern bleiben unverändert. Gleiche Palette
+  aus Electric Blue, Ink, Off-White und Lime; keine zusätzlichen Hintergrundelemente.
+
+![Schwarzer Pferdekopf mittig ohne Mähne und mit Sternpupille](round-29/overview.png)
+
+**[PNG 1024 × 1024](round-29/png/91-wild-blue-pop-ink-head-star-eye.png) ·
+[Editierbares SVG](round-29/svg/91-wild-blue-pop-ink-head-star-eye.svg)**
+
+[Vergleich als PNG](round-29/overview.png) · [SVG](round-29/overview.svg), mit
+Augenausschnitten im gleichen Detailmaßstab und 60-/120-Pixel-Vorschauen.
+[Vorheriges ganzes Pferd](round-28/png/90-wild-blue-pop-solo-ink-black-pupil.png) und
+alle früheren Exporte unverändert archiviert. Keine finale Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 28 – schwarzes Einzelpferd mit schwarzer Augenmitte, Basis der Nahaufnahme</summary>
 
 ## Runde 28 – schwarze Augenmitte beim schwarzen Einzelpferd
 
@@ -28,6 +56,8 @@ Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
 vergrößerten Augenausschnitten und 60-/120-Pixel-Vorschauen.
 [Vorherige Fassung](round-27/png/88-wild-blue-pop-solo-ink.png) und alle früheren
 Exporte unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 27 – drei Einzelpferde, schwarzes Pferd in Runde 28 am Auge verfeinert</summary>
@@ -838,14 +868,15 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **118 vollständige SVG/PNG-Paare**: ein Augenfeinschliff aus Runde 28,
-  drei Einzelpferde aus Runde 27, zehn Hintergründe aus Runde 26, je ein Feinschliff
-  aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18,
-  je ein Feinschliff aus Runden 10–17, zehn aus Runde 9, zehn aus Runde 8, fünf aus
-  Runde 7 und 60 verworfene aus Runden 1–6. Dazu 27 Vergleichsblätter.
+- **119 vollständige SVG/PNG-Paare**: eine Kopf-Nahaufnahme aus Runde 29,
+  ein Augenfeinschliff aus Runde 28, drei Einzelpferde aus Runde 27, zehn Hintergründe
+  aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff
+  aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
+  zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
+  Dazu 28 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–28 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–29 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
