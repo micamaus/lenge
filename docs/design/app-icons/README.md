@@ -1,11 +1,40 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: zehn blaue Hintergründe mit minimalistischen Lime-Akzenten (Runde 26).**
-Pferdegruppe aus Runde 25 vollständig unverändert, inklusive Größe, Sternen und
-feiner Augenkontur. **Noch keine Hintergrundvariante gewählt**, finale Icon-Freigabe
-oder App-Integration. Runde 20 bleibt im Archiv; Runden 1–6 und der Weiß-Versuch
-aus Runde 15 bleiben verworfene Historie.
+**Aktuell: drei Einzel-Icons – jedes Pferd allein (Runde 27).** Weiß/Pink,
+Schwarz/Lime und Pink/Blau, gleich groß und zentriert auf unverändertem Blau.
+Die Dreiergruppe und die noch ungewählten Hintergrundvorschläge bleiben erhalten.
+Keine finale Icon-Freigabe oder App-Integration. Runde 20 bleibt im Archiv;
+Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 27 – jedes Pferd allein auf einem Icon
+
+**Auftrag:** drei Icons, jeweils mit einem der bestehenden Pferde allein.
+
+- **Originale Pferde aus Runde 25 isoliert** und in derselben Solo-Größe auf
+  `(512, 512)` zentriert; Zielbreite **864 Pixel** im 1024er Icon.
+- **Nur äußere Platzierung und Skalierung angepasst.** Alle Pferde-Pfade,
+  Proportionen, Farben, vier Beine, vergrößerten Sterne und Augenattribute erhalten.
+  Die feine Ink-Kontur der grünen Pupille bleibt ausschließlich bei **B** erhalten.
+- **Electric Blue `#2F5BFF` ohne Zusätze**: Aus Runde 26 wurde noch kein Hintergrund
+  gewählt. Keine neue Farbpalette und keine Ersetzung der bisherigen Dreiergruppe.
+
+![Drei Einzel-Icons: weißes, schwarzes und pinkes Pferd jeweils allein auf Blau](round-27/overview.png)
+
+[Übersicht als PNG](round-27/overview.png) · [Editierbares SVG](round-27/overview.svg),
+mit gleich großen Hauptansichten und 60-/120-Pixel-Vorschauen.
+
+| Variante | Pferd / Details | 1024-PNG | SVG |
+| --- | --- | --- | --- |
+| **A** | Weiß / Pink | [PNG](round-27/png/87-wild-blue-pop-solo-white.png) | [SVG](round-27/svg/87-wild-blue-pop-solo-white.svg) |
+| **B** | Schwarz / Lime | [PNG](round-27/png/88-wild-blue-pop-solo-ink.png) | [SVG](round-27/svg/88-wild-blue-pop-solo-ink.svg) |
+| **C** | Pink / Blau | [PNG](round-27/png/89-wild-blue-pop-solo-pink.png) | [SVG](round-27/svg/89-wild-blue-pop-solo-pink.svg) |
+
+[Unveränderte Dreiergruppe als Basis](round-25/png/76-wild-blue-pop-herd-plus3.png).
+Alle früheren Exporte bleiben erhalten. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 26 – zehn weiterhin ungewählte Hintergrundvorschläge</summary>
 
 ## Runde 26 – zehn minimalistische Hintergrundvorschläge
 
@@ -43,6 +72,8 @@ Sterne auf. **A · Punktduett** ist die noch ruhigere Alternative.
 
 [Unveränderte Basis ohne Zusätze](round-25/png/76-wild-blue-pop-herd-plus3.png).
 Alle früheren Exporte bleiben erhalten. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 25 – unveränderte Pferdegruppe als Basis der Hintergrundvorschläge</summary>
@@ -780,14 +811,14 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **114 vollständige SVG/PNG-Paare**: zehn Hintergründe aus Runde 26, je ein
-  Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19,
-  drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
-  zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 25 Vergleichsblätter.
+- **117 vollständige SVG/PNG-Paare**: drei Einzelpferde aus Runde 27, zehn
+  Hintergründe aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20,
+  ein Feinschliff aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17,
+  zehn aus Runde 9, zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
+  Dazu 26 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–26 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–27 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
