@@ -1,12 +1,15 @@
 # Lenge – App-Icon-Entwürfe
 
-**Drei Favoriten gespeichert:** Pferdekopf (Runde 34), Dreiergruppe (Runde 25) und
-schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
+**Vier Favoriten gespeichert:** Origin · Long Shoulder (R37 · 09), Pferdekopf
+(Runde 34), Dreiergruppe (Runde 25) und schwarzes Einzelpferd (Runde 28),
+je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Origin ist als Richtung gewählt; zehn Detailvarianten in Runde 37.**
-Lime-Kontur auf Schwarz, schlanke asymmetrische Form und ruhige Darstellung bleiben.
-Noch keine finale Icon-Freigabe oder App-Integration. Alle früheren Runden erhalten.
+**Ausgewählt und als App-Icon übernommen: 09 · Long Shoulder aus Runde 37.**
+Lime-Kontur auf Schwarz, verlängerte rechte Schulter; Motiv unverändert.
+Im iOS-Assetkatalog als deckendes RGB-PNG mit 1024 × 1024 Pixeln hinterlegt,
+in Debug und Release als `AppIcon` konfiguriert. Native Build-/Homescreen-Prüfung
+auf Mac/iPhone noch ausstehend. Frühere Runden bleiben unverändert erhalten.
 
 ## Runde 37 – Origin, zehn kleine Detailänderungen
 
