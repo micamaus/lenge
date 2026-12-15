@@ -4,9 +4,48 @@
 schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: zehn neue Blitz-Entwürfe (Runde 35).** Eigenständige Formstudien in der
-bestehenden Palette; keine finale Auswahl oder App-Integration. Pferde-Favoriten
-und frühere Runden bleiben unverändert erhalten.
+**Aktuell: zehn vom alten Lenge-Logo abgeleitete Blitz-Designs (Runde 36).**
+Apple als gestalterische Referenz: ikonische Silhouette, kontrollierte Rundungen,
+wenige Elemente und viel Ruhe. Keine Kopie des Apple-Zeichens, keine Apple-Assets.
+Frühere Entwürfe und Favoriten bleiben unverändert; keine App-Integration.
+
+## Runde 36 – Heritage-Blitz, Apple-inspirierte Reduktion
+
+Referenz: `legacy-lenge-expo/assets/images/logo.svg` und `icon.png` (nur gelesen).
+Übernommen werden die **schlanke asymmetrische Form, die steile obere Spitze,
+die kurze rechte Schulter und die lange untere Flanke**. Neu gezeichnet, nicht
+pixelidentisch übernommen. Drei weiße Binnenstriche des Originals auf höchstens
+eine Lichtspur reduziert; der Schriftzug entfällt für ein bildhaftes App-Icon.
+Aktuelle Lenge-Palette statt des historischen Gelbgrüns.
+
+![Zehn vom alten Lenge-Blitz inspirierte App-Icons](round-36/overview.png)
+
+**[Übersicht PNG](round-36/overview.png) · [Übersicht SVG](round-36/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-36/png/) · [Editierbare SVGs](round-36/svg/)**
+
+| Nr. | Design | Schwerpunkt |
+| --- | --- | --- |
+| 01 | Origin | Reine Lime-Kontur auf Schwarz, eng am alten Zeichen. |
+| 02 | Essential | Schlanker weißer Vollflächen-Blitz auf Blau. |
+| 03 | Contour | Kräftige schwarze Kontur auf Off-White. |
+| 04 | Highlight | Lime-Kontur mit einer weißen Lichtspur. |
+| 05 | Seal | Negativer Blitz in schwarzer Scheibe auf Lime. |
+| 06 | Soft Frame | Violetter Blitz in einer weißen Kapsel. |
+| 07 | Open | Bewusst geöffnete schwarze Kontur auf Orange. |
+| 08 | Fold | Gefüllter Kopf und offene untere Flanke auf Pink. |
+| 09 | Inset | Blauer Negativ-Blitz in weich gerundetem weißen Feld. |
+| 10 | Signature | Besonders kräftige Lime-Kontur mit weißer Lichtspur. |
+
+**Empfehlung:** 01 für maximale Nähe zur alten Marke, 02 für die klarste
+Reduktion, 10 für eine kräftige Weiterentwicklung mit dem alten Lichtspur-Motiv.
+Wiedererkennbarkeit ist eine gestalterische Einschätzung, kein Nutzertest.
+
+**Geprüft:** Vergleich bei 60 und 32 px im Originalboard sowie
+[einfarbiger Formvergleich](round-36/silhouettes.png); zehn vollständig deckende
+1024er PNGs. Rundungen nur im Vergleichsboard simuliert, Einzeldateien quadratisch
+ohne eingebackene Maske. Keine Anwendungscode-/App-Asset-Änderungen.
+Generator: `python3 round-36/generate.py` aus diesem Ordner, benötigt
+`cairosvg` und `Pillow`. Vorherige Runden bleiben unverändert.
 
 ## Runde 35 – Blitz im Fokus
 
