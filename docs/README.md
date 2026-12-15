@@ -31,8 +31,8 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge in der Kopf-Nahaufnahme
-  etwas weiter links und aufrechter** (Runde 30). Sternpupille bleibt aufrecht;
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge unter den Ohren,
+  waagerecht und danach 5 % größer** (Runde 31). Wimpern oben, Sternpupille aufrecht;
   Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. PNG/SVG und Vorher/Nachher;
   frühere Varianten unverändert, keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.

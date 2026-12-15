@@ -1,11 +1,40 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Auge in der Kopf-Nahaufnahme etwas weiter links und aufrechter (Runde 30).**
-Schwarze Sternpupille bleibt aufrecht; Kopf, Ausschnitt, Farben und fehlende Mähne
-unverändert. Hals weiterhin bewusst unten links angeschnitten. Frühere Einzelpferde,
-Dreiergruppe und Hintergrundstudien erhalten; keine finale Freigabe oder Integration.
+**Aktuell: Auge unter den Ohren, waagerecht und danach 5 % größer (Runde 31).**
+Wimpern oben, schwarze Sternpupille aufrecht; nur die gesamte Augengruppe neu gesetzt
+und vergrößert. Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. Hals weiterhin
+bewusst unten links angeschnitten; frühere Varianten archiviert, keine finale Freigabe
+oder App-Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 31 – Auge unter den Ohren, waagerecht, dann 5 % größer
+
+**Auftrag:** Auge eher unter den Ohren zentrieren, horizontal ausrichten und
+anschließend um 5 % vergrößern.
+
+- **Optisch mittig unter dem Ohrenpaar**: neue Augenmitte `(584.5, 145)` in lokalen
+  Kopfkoordinaten. Die Kopfzentrierung im Icon bleibt unverändert.
+- **Lange Mandelachse waagerecht, Wimpern oben**: den ursprünglichen vertikalen
+  Augenpfad mit `−90°` ausgerichtet; keine neue Augenform gezeichnet.
+- **Erst ausrichten, danach genau 5 % größer**: gesamte Augengruppe mit Faktor
+  `1.05` um die neue Augenmitte skaliert, einschließlich Sternpupille, grüner Kontur
+  und Wimpern. Nur einmal angewandt; keine Vergrößerung des Kopfes.
+- **Schwarzer Stern bleibt aufrecht und unverzerrt.** Originale Pfade und Palette,
+  Kopfprofil, Ausschnitt und fehlende Mähne erhalten; frühere Exporte nicht verändert.
+
+![Auge mittig unter dem Ohrenpaar, waagerecht mit Wimpern oben und anschließend 5 Prozent vergrößert](round-31/overview.png)
+
+**[PNG 1024 × 1024](round-31/png/93-wild-blue-pop-ink-head-horizontal-eye.png) ·
+[Editierbares SVG](round-31/svg/93-wild-blue-pop-ink-head-horizontal-eye.svg)**
+
+[Vorher/Nachher als PNG](round-31/overview.png) · [SVG](round-31/overview.svg), mit
+60-/120-Pixel-Vorschauen. Augendetails jeweils auf das Auge zentriert, im gleichen
+Maßstab. [Vorherige Fassung](round-30/png/92-wild-blue-pop-ink-head-eye-aligned.png)
+unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 30 – Auge weiter links und aufrechter, Basis der waagerechten Ausrichtung</summary>
 
 ## Runde 30 – Auge etwas nach links und gerader ausgerichtet
 
@@ -28,6 +57,8 @@ Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
 Augenausschnitten im gleichen Detailmaßstab und 60-/120-Pixel-Vorschauen.
 [Vorherige Kopf-Nahaufnahme](round-29/png/91-wild-blue-pop-ink-head-star-eye.png)
 unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 29 – Kopf-Nahaufnahme mit Sternpupille ohne Mähne, Basis der Augenausrichtung</summary>
@@ -895,16 +926,15 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **120 vollständige SVG/PNG-Paare**: eine Augenausrichtung aus Runde 30,
+- **121 vollständige SVG/PNG-Paare**: je eine Augenausrichtung aus Runden 30–31,
   eine Kopf-Nahaufnahme aus Runde 29, ein Augenfeinschliff aus Runde 28,
-  drei Einzelpferde aus Runde 27, zehn Hintergründe
-  aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff
+  drei Einzelpferde aus Runde 27, zehn Hintergründe aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff
   aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
   zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 29 Vergleichsblätter.
+  Dazu 30 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–30 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–31 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
