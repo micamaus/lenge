@@ -1,0 +1,70 @@
+{
+  "word": "俱乐部",
+  "script": "Simplified Chinese (zh-Hans)",
+  "meaning": "club; group; organization",
+  "dictionary": "https://en.wiktionary.org/wiki/%E4%BF%B1%E4%B9%90%E9%83%A8",
+  "fonts": [
+    {
+      "key": "sans",
+      "family": "Noto Sans CJK SC Black",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+      "release": "Sans2.004",
+      "font_source": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Black.otf",
+      "font_sha256": "2267c4a0312d267dff8c0d1609948f7d949a3da8be3e126f5e2690cb9cc883b4",
+      "license": "SIL Open Font License 1.1",
+      "license_source": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+      "glyphs": [
+        {
+          "character": "俱",
+          "codepoint": "U+4FF1",
+          "glyph": "cid10216",
+          "path_sha256": "c700454eaf4c47ef991e8aa18995a21e51180510e0ac44b9151f86b3403229a5"
+        },
+        {
+          "character": "乐",
+          "codepoint": "U+4E50",
+          "glyph": "cid09589",
+          "path_sha256": "31ce0eb15b0f45d09d80f9c4fad00fff8a1994bab0aa13b5059c131879236f94"
+        },
+        {
+          "character": "部",
+          "codepoint": "U+90E8",
+          "glyph": "cid40744",
+          "path_sha256": "81c20178a6fa262316f5b5b33f0535f7e1e1d437bf67de7fd52a8ffc57639514"
+        }
+      ]
+    },
+    {
+      "key": "serif",
+      "family": "Noto Serif CJK SC Black",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "copyright": "© 2017-2024 Adobe (http://www.adobe.com/).",
+      "release": "Serif2.003",
+      "font_source": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Black.otf",
+      "font_sha256": "2c2af226af6170ac28730be03b16ee7ffa6144fe54471d9ebe8a03de97b58160",
+      "license": "SIL Open Font License 1.1",
+      "license_source": "https://raw.githubusercontent.com/notofonts/noto-cjk/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/LICENSE",
+      "glyphs": [
+        {
+          "character": "俱",
+          "codepoint": "U+4FF1",
+          "glyph": "cid10228",
+          "path_sha256": "abb2b7699f6166dfd2830790dabd8d2597cb07c1b0aa08facfd0ff922f6a8e22"
+        },
+        {
+          "character": "乐",
+          "codepoint": "U+4E50",
+          "glyph": "cid09620",
+          "path_sha256": "0f0dbf2391f3c161b02fd15c1f4df11549ed4b9a4b41456d764e6f3f440c036b"
+        },
+        {
+          "character": "部",
+          "codepoint": "U+90E8",
+          "glyph": "cid40777",
+          "path_sha256": "d3ad3834fedce329b46c81a7f41248bc2cdee59e8c6f3cc8b17cdc1765df0688"
+        }
+      ]
+    }
+  ]
+}

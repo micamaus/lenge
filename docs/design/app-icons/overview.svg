@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1370" viewBox="0 0 1760 1370" role="img" aria-labelledby="overview-title overview-desc">
+<title id="overview-title">Lenge — sieben App-Icon-Richtungen</title>
+<desc id="overview-desc">Vergleich der sieben Entwürfe, jeweils groß und als 60-Pixel-Vorschau. Die Einzeldateien haben quadratische, deckende Hintergründe.</desc>
+<rect width="1760" height="1370" fill="#FAFAF7"/>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="70" y="88" font-size="58" font-weight="900" letter-spacing="-2">lenge</text>
+<text x="71" y="133" font-size="23" fill="#65656B">Sieben Richtungen. Eine Farbwelt.</text>
+<text x="1690" y="66" text-anchor="end" font-size="16" font-weight="700" letter-spacing="3">ICON EXPLORATIONS / 01</text>
+</g>
+
+<rect x="1382" y="100" width="32" height="32" rx="16" fill="#2F5BFF" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1426" y="100" width="32" height="32" rx="16" fill="#FF3D8B" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1470" y="100" width="32" height="32" rx="16" fill="#FF7A1A" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1514" y="100" width="32" height="32" rx="16" fill="#B6F23A" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1558" y="100" width="32" height="32" rx="16" fill="#8B5CFF" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1602" y="100" width="32" height="32" rx="16" fill="#FAFAF7" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1646" y="100" width="32" height="32" rx="16" fill="#0E0E10" stroke="#0E0E10" stroke-opacity="0.12"/>
+<path d="M70 172H1690" stroke="#0E0E10" stroke-opacity="0.13"/>
+<defs><clipPath id="preview-0"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="70" y="222" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-0)">
+<rect width="1024" height="1024" fill="#2F5BFF"/>
+<path d="M280 242H458V594Q458 622 486 622H782L690 790H338Q280 790 280 732Z" fill="#FAFAF7"/>
+<circle cx="680" cy="332" r="88" fill="#B6F23A"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="70" y="591" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">01</text>
+<text x="107" y="592" font-size="26" font-weight="900">Electric L</text>
+<text x="70" y="628" font-size="18" fill="#65656B">Die Marke als Zeichen.</text>
+</g>
+<svg x="70" y="656" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-0)">
+<rect width="1024" height="1024" fill="#2F5BFF"/>
+<path d="M280 242H458V594Q458 622 486 622H782L690 790H338Q280 790 280 732Z" fill="#FAFAF7"/>
+<circle cx="680" cy="332" r="88" fill="#B6F23A"/>
+</g></svg>
+<text x="147" y="691" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-1"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="485" y="222" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-1)">
+<defs>
+  <linearGradient id="streak-fire" x1="0.7" y1="0" x2="0.25" y2="1">
+    <stop offset="0" stop-color="#FF7A1A"/>
+    <stop offset="0.42" stop-color="#FF7A1A"/>
+    <stop offset="1" stop-color="#FF3D8B"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<path fill="url(#streak-fire)" fill-rule="evenodd" d="M580 176C600 314 752 367 773 522C797 699 681 831 512 831C341 831 226 719 242 566C253 464 317 398 388 334C366 424 403 476 448 449C521 405 480 282 580 176Z M522 485C507 579 420 608 420 677C420 734 461 775 516 775C581 775 626 730 622 672C617 601 555 566 522 485Z"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="485" y="591" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">02</text>
+<text x="522" y="592" font-size="26" font-weight="900">Streak</text>
+<text x="485" y="628" font-size="18" fill="#65656B">Dranbleiben, nicht ausbrennen.</text>
+</g>
+<svg x="485" y="656" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-1)">
+<defs>
+  <linearGradient id="small-streak-fire" x1="0.7" y1="0" x2="0.25" y2="1">
+    <stop offset="0" stop-color="#FF7A1A"/>
+    <stop offset="0.42" stop-color="#FF7A1A"/>
+    <stop offset="1" stop-color="#FF3D8B"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<path fill="url(#small-streak-fire)" fill-rule="evenodd" d="M580 176C600 314 752 367 773 522C797 699 681 831 512 831C341 831 226 719 242 566C253 464 317 398 388 334C366 424 403 476 448 449C521 405 480 282 580 176Z M522 485C507 579 420 608 420 677C420 734 461 775 516 775C581 775 626 730 622 672C617 601 555 566 522 485Z"/>
+</g></svg>
+<text x="562" y="691" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-2"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="900" y="222" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-2)">
+<rect width="1024" height="1024" fill="#B6F23A"/>
+<g fill="#0E0E10">
+  <rect x="234" y="234" width="160" height="160" rx="30"/>
+  <rect x="432" y="234" width="160" height="160" rx="30"/>
+  <rect x="630" y="234" width="160" height="160" rx="30" opacity="0.16"/>
+  <rect x="234" y="432" width="160" height="160" rx="30"/>
+  <rect x="432" y="432" width="160" height="160" rx="30"/>
+  <rect x="630" y="432" width="160" height="160" rx="30"/>
+  <rect x="234" y="630" width="160" height="160" rx="30" opacity="0.16"/>
+  <rect x="432" y="630" width="160" height="160" rx="30"/>
+</g>
+<rect x="630" y="630" width="160" height="160" rx="30" fill="#2F5BFF"/>
+<path d="M670 710L699 738L751 682" fill="none" stroke="#FAFAF7" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="900" y="591" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">03</text>
+<text x="937" y="592" font-size="26" font-weight="900">Daily Grid</text>
+<text x="900" y="628" font-size="18" fill="#65656B">Jeder Tag hinterlässt eine Spur.</text>
+</g>
+<svg x="900" y="656" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-2)">
+<rect width="1024" height="1024" fill="#B6F23A"/>
+<g fill="#0E0E10">
+  <rect x="234" y="234" width="160" height="160" rx="30"/>
+  <rect x="432" y="234" width="160" height="160" rx="30"/>
+  <rect x="630" y="234" width="160" height="160" rx="30" opacity="0.16"/>
+  <rect x="234" y="432" width="160" height="160" rx="30"/>
+  <rect x="432" y="432" width="160" height="160" rx="30"/>
+  <rect x="630" y="432" width="160" height="160" rx="30"/>
+  <rect x="234" y="630" width="160" height="160" rx="30" opacity="0.16"/>
+  <rect x="432" y="630" width="160" height="160" rx="30"/>
+</g>
+<rect x="630" y="630" width="160" height="160" rx="30" fill="#2F5BFF"/>
+<path d="M670 710L699 738L751 682" fill="none" stroke="#FAFAF7" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
+<text x="977" y="691" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-3"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1315" y="222" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-3)">
+<defs>
+  <clipPath id="daybreak-horizon"><rect width="1024" height="518"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="#FAFAF7"/>
+<circle cx="512" cy="424" r="226" fill="#FF7A1A" clip-path="url(#daybreak-horizon)"/>
+<rect x="222" y="566" width="580" height="96" rx="48" fill="#2F5BFF"/>
+<rect x="340" y="714" width="344" height="96" rx="48" fill="#2F5BFF"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="1315" y="591" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">04</text>
+<text x="1352" y="592" font-size="26" font-weight="900">Daybreak</text>
+<text x="1315" y="628" font-size="18" fill="#65656B">Jeden Morgen neu anfangen.</text>
+</g>
+<svg x="1315" y="656" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-3)">
+<defs>
+  <clipPath id="small-daybreak-horizon"><rect width="1024" height="518"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="#FAFAF7"/>
+<circle cx="512" cy="424" r="226" fill="#FF7A1A" clip-path="url(#small-daybreak-horizon)"/>
+<rect x="222" y="566" width="580" height="96" rx="48" fill="#2F5BFF"/>
+<rect x="340" y="714" width="344" height="96" rx="48" fill="#2F5BFF"/>
+</g></svg>
+<text x="1392" y="691" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-4"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="277" y="790" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-4)">
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+  <circle cx="382" cy="382" r="180"/>
+  <circle cx="642" cy="382" r="180"/>
+  <circle cx="382" cy="642" r="180"/>
+  <circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 455L569 512L512 569L455 512Z" fill="#FF3D8B"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="277" y="1159" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">05</text>
+<text x="314" y="1160" font-size="26" font-weight="900">Club</text>
+<text x="277" y="1196" font-size="18" fill="#65656B">Gemeinsam wird eine Routine draus.</text>
+</g>
+<svg x="277" y="1224" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-4)">
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+  <circle cx="382" cy="382" r="180"/>
+  <circle cx="642" cy="382" r="180"/>
+  <circle cx="382" cy="642" r="180"/>
+  <circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 455L569 512L512 569L455 512Z" fill="#FF3D8B"/>
+</g></svg>
+<text x="354" y="1259" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-5"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="692" y="790" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-5)">
+<defs>
+  <radialGradient id="loop-bg" cx="0.18" cy="0.08" r="1.1">
+    <stop offset="0" stop-color="#A17AFF"/>
+    <stop offset="0.5" stop-color="#8B5CFF"/>
+    <stop offset="1" stop-color="#6440DE"/>
+  </radialGradient>
+  <linearGradient id="loop-blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FAFAF7"/>
+    <stop offset="0.22" stop-color="#A5BCFF"/>
+    <stop offset="0.48" stop-color="#2F5BFF"/>
+    <stop offset="0.78" stop-color="#2042CC"/>
+    <stop offset="1" stop-color="#172B8A"/>
+  </linearGradient>
+  <linearGradient id="loop-pink" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD4E7"/>
+    <stop offset="0.25" stop-color="#FF80B4"/>
+    <stop offset="0.52" stop-color="#FF3D8B"/>
+    <stop offset="0.82" stop-color="#D82278"/>
+    <stop offset="1" stop-color="#A71C6A"/>
+  </linearGradient>
+  <filter id="loop-shadow" x="-0.5" y="-0.5" width="2" height="2">
+    <feGaussianBlur stdDeviation="15"/>
+  </filter>
+  <clipPath id="loop-front"><rect width="512" height="1024"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#loop-bg)"/>
+<g transform="translate(512 512) rotate(-38) scale(1.1) translate(-512 -472)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(9 22)" opacity="0.21" stroke="#1D1049" stroke-width="112" filter="url(#loop-shadow)">
+    <path d="M512 228C580 228 628 274 628 342V422C628 490 580 536 512 536C444 536 396 490 396 422V342C396 274 444 228 512 228Z"/>
+    <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z"/>
+  </g>
+  <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z" stroke="url(#loop-pink)" stroke-width="108"/>
+  <path d="M512 228C580 228 628 274 628 342V422C628 490 580 536 512 536C444 536 396 490 396 422V342C396 274 444 228 512 228Z" stroke="url(#loop-blue)" stroke-width="108"/>
+  <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z" stroke="url(#loop-pink)" stroke-width="108" clip-path="url(#loop-front)"/>
+  <path d="M480 191C416 202 367 258 365 321" stroke="#FAFAF7" stroke-width="12" opacity="0.65"/>
+  <path d="M481 371C418 382 370 435 366 492" stroke="#FAFAF7" stroke-width="10" opacity="0.55"/>
+</g>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="692" y="1159" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">06</text>
+<text x="729" y="1160" font-size="26" font-weight="900">Loop</text>
+<text x="692" y="1196" font-size="18" fill="#65656B">Verbindung statt Einzelkampf.</text>
+</g>
+<svg x="692" y="1224" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-5)">
+<defs>
+  <radialGradient id="small-loop-bg" cx="0.18" cy="0.08" r="1.1">
+    <stop offset="0" stop-color="#A17AFF"/>
+    <stop offset="0.5" stop-color="#8B5CFF"/>
+    <stop offset="1" stop-color="#6440DE"/>
+  </radialGradient>
+  <linearGradient id="small-loop-blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FAFAF7"/>
+    <stop offset="0.22" stop-color="#A5BCFF"/>
+    <stop offset="0.48" stop-color="#2F5BFF"/>
+    <stop offset="0.78" stop-color="#2042CC"/>
+    <stop offset="1" stop-color="#172B8A"/>
+  </linearGradient>
+  <linearGradient id="small-loop-pink" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD4E7"/>
+    <stop offset="0.25" stop-color="#FF80B4"/>
+    <stop offset="0.52" stop-color="#FF3D8B"/>
+    <stop offset="0.82" stop-color="#D82278"/>
+    <stop offset="1" stop-color="#A71C6A"/>
+  </linearGradient>
+  <filter id="small-loop-shadow" x="-0.5" y="-0.5" width="2" height="2">
+    <feGaussianBlur stdDeviation="15"/>
+  </filter>
+  <clipPath id="small-loop-front"><rect width="512" height="1024"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#small-loop-bg)"/>
+<g transform="translate(512 512) rotate(-38) scale(1.1) translate(-512 -472)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(9 22)" opacity="0.21" stroke="#1D1049" stroke-width="112" filter="url(#small-loop-shadow)">
+    <path d="M512 228C580 228 628 274 628 342V422C628 490 580 536 512 536C444 536 396 490 396 422V342C396 274 444 228 512 228Z"/>
+    <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z"/>
+  </g>
+  <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z" stroke="url(#small-loop-pink)" stroke-width="108"/>
+  <path d="M512 228C580 228 628 274 628 342V422C628 490 580 536 512 536C444 536 396 490 396 422V342C396 274 444 228 512 228Z" stroke="url(#small-loop-blue)" stroke-width="108"/>
+  <path d="M512 408C580 408 628 454 628 522V602C628 670 580 716 512 716C444 716 396 670 396 602V522C396 454 444 408 512 408Z" stroke="url(#small-loop-pink)" stroke-width="108" clip-path="url(#small-loop-front)"/>
+  <path d="M480 191C416 202 367 258 365 321" stroke="#FAFAF7" stroke-width="12" opacity="0.65"/>
+  <path d="M481 371C418 382 370 435 366 492" stroke="#FAFAF7" stroke-width="10" opacity="0.55"/>
+</g>
+</g></svg>
+<text x="769" y="1259" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<defs><clipPath id="preview-6"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1107" y="790" width="320" height="320" viewBox="0 0 1024 1024"><g clip-path="url(#preview-6)">
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<path d="M554 206H748L582 444H770L388 822L458 559H268Z" fill="#0E0E10"/>
+</g></svg>
+<g font-family="Lato, sans-serif" fill="#0E0E10">
+<text x="1107" y="1159" font-size="14" font-weight="700" fill="#74747B" letter-spacing="2">07</text>
+<text x="1144" y="1160" font-size="26" font-weight="900">Momentum</text>
+<text x="1107" y="1196" font-size="18" fill="#65656B">Ein Impuls. Der nächste Schritt.</text>
+</g>
+<svg x="1107" y="1224" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#preview-6)">
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<path d="M554 206H748L582 444H770L388 822L458 559H268Z" fill="#0E0E10"/>
+</g></svg>
+<text x="1184" y="1259" font-family="Lato, sans-serif" font-size="15" fill="#74747B">60 px / Home Screen</text>
+<rect x="1315.5" y="222.5" width="319" height="319" rx="67" fill="none" stroke="#0E0E10" stroke-opacity="0.12"/>
+<rect x="1315.5" y="656.5" width="59" height="59" rx="12.5" fill="none" stroke="#0E0E10" stroke-opacity="0.12"/>
+<path d="M70 1310H1690" stroke="#0E0E10" stroke-opacity="0.13"/>
+<text x="70" y="1344" font-family="Lato, sans-serif" font-size="15" fill="#74747B">Konzepte zur Auswahl · SVG + PNG in 1024 × 1024 · Noch nicht in die App integriert</text>
+<text x="1690" y="1344" text-anchor="end" font-family="Lato, sans-serif" font-size="15" fill="#74747B">LENGE / BRAND DESIGN</text>
+</svg>

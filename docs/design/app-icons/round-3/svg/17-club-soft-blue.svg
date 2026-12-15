@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="17-club-soft-blue-title 17-club-soft-blue-desc">
+<title id="17-club-soft-blue-title">Lenge — Club C: Blue / Soft</title>
+<desc id="17-club-soft-blue-desc">Runde 3, nahe Variante des ursprünglichen Club-Logos 05. Weichere Mitte, Off-White auf Blau. Vier Kreisformen, flach und zweifarbig.</desc>
+<rect width="1024" height="1024" fill="#2F5BFF"/>
+<g fill="#FAFAF7">
+<circle cx="382" cy="382" r="186"/>
+<circle cx="642" cy="382" r="186"/>
+<circle cx="382" cy="642" r="186"/>
+<circle cx="642" cy="642" r="186"/>
+</g>
+<path d="M505 458Q512 451 519 458L566 505Q573 512 566 519L519 566Q512 573 505 566L458 519Q451 512 458 505Z" fill="#2F5BFF"/>
+</svg>

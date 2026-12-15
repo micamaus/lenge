@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="31-soft-ant-together-cream-title 31-soft-ant-together-cream-desc" data-motif="abstract-ant-buddy" data-buddy-count="2">
+<title id="31-soft-ant-together-cream-title">Lenge — weicher Ameisen-Buddy C: Together</title>
+<desc id="31-soft-ant-together-cream-desc">Zwei weiche, freundliche Köpfe in Electric Blue und Hot Pink auf Off-White, die sich aneinanderlehnen. Die Ameise wird nur durch kurze Knubbel-Fühler angedeutet. Zwei Begleiter. Ein gemeinsames Ziel. Bewusst abstrakter Fantasie-Charakter statt realistischer Insektensilhouette. Logo-Entwurf, Runde 6.</desc>
+<rect width="1024" height="1024" fill="#FAFAF7"/>
+<g data-role="buddy" data-name="Blue">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M320 437Q316 400 306 384"/>
+<path data-part="feeler-stem" data-side="right" d="M424 437Q428 400 438 384"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="306" cy="384" r="19" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="438" cy="384" r="19" fill="#2F5BFF"/>
+<ellipse data-part="head" cx="372" cy="584" rx="174" ry="164" fill="#2F5BFF"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="323" cy="567" rx="12" ry="18"/><ellipse data-part="eye" cx="421" cy="567" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M345 623Q372 643 399 623" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+<g data-role="buddy" data-name="Pink">
+<g data-role="soft-feelers" fill="none" stroke="#FF3D8B" stroke-width="25" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M598 389Q594 352 584 336"/>
+<path data-part="feeler-stem" data-side="right" d="M702 389Q706 352 716 336"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="584" cy="336" r="19" fill="#FF3D8B"/>
+<circle data-part="feeler-tip" data-side="right" cx="716" cy="336" r="19" fill="#FF3D8B"/>
+<ellipse data-part="head" cx="650" cy="536" rx="174" ry="164" fill="#FF3D8B"/>
+<g fill="#FAFAF7"><ellipse data-part="eye" cx="601" cy="519" rx="12" ry="18"/><ellipse data-part="eye" cx="699" cy="519" rx="12" ry="18"/></g>
+<path data-part="mouth" d="M623 575Q650 595 677 575" fill="none" stroke="#FAFAF7" stroke-width="14" stroke-linecap="round"/>
+</g>
+
+</svg>

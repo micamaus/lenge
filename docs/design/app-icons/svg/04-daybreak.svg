@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="04-daybreak-title 04-daybreak-desc">
+<title id="04-daybreak-title">Lenge — Daybreak</title>
+<desc id="04-daybreak-desc">Jeden Morgen neu anfangen. Eigenständiger App-Icon-Entwurf in der Lenge-Farbwelt.</desc>
+
+<defs>
+  <clipPath id="daybreak-horizon"><rect width="1024" height="518"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="#FAFAF7"/>
+<circle cx="512" cy="424" r="226" fill="#FF7A1A" clip-path="url(#daybreak-horizon)"/>
+<rect x="222" y="566" width="580" height="96" rx="48" fill="#2F5BFF"/>
+<rect x="340" y="714" width="344" height="96" rx="48" fill="#2F5BFF"/>
+</svg>

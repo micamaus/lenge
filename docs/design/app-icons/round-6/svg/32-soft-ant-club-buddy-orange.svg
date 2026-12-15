@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="32-soft-ant-club-buddy-orange-title 32-soft-ant-club-buddy-orange-desc" data-motif="abstract-ant-buddy" data-buddy-count="1">
+<title id="32-soft-ant-club-buddy-orange-title">Lenge — weicher Ameisen-Buddy D: Club Buddy</title>
+<desc id="32-soft-ant-club-buddy-orange-desc">Die ursprüngliche runde Club-Viererform in Electric Blue auf Sunset Orange, mit zwei kurzen runden Fühlern und einem freundlich lächelnden Gesicht. Die bekannte Club-Form bekommt ein Gesicht. Bewusst abstrakter Fantasie-Charakter statt realistischer Insektensilhouette. Logo-Entwurf, Runde 6.</desc>
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<g data-role="buddy" data-name="Club Buddy">
+<g data-role="soft-feelers" fill="none" stroke="#2F5BFF" stroke-width="30" stroke-linecap="round">
+<path data-part="feeler-stem" data-side="left" d="M382 255Q374 208 358 188"/>
+<path data-part="feeler-stem" data-side="right" d="M642 255Q650 208 666 188"/>
+</g>
+<circle data-part="feeler-tip" data-side="left" cx="358" cy="188" r="22" fill="#2F5BFF"/>
+<circle data-part="feeler-tip" data-side="right" cx="666" cy="188" r="22" fill="#2F5BFF"/>
+<g data-part="head" data-shape="original-club" fill="#2F5BFF"><circle cx="382" cy="382" r="180"/><circle cx="642" cy="382" r="180"/><circle cx="382" cy="642" r="180"/><circle cx="642" cy="642" r="180"/><circle cx="512" cy="512" r="35"/></g>
+<g fill="none" stroke="#FAFAF7" stroke-width="20" stroke-linecap="round">
+<path data-part="eye" d="M399 475Q426 443 453 475"/>
+<path data-part="eye" d="M571 475Q598 443 625 475"/>
+<path data-part="mouth" d="M458 570Q512 608 566 570"/>
+</g>
+</g>
+</svg>

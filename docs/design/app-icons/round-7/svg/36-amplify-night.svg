@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="36-amplify-night-title 36-amplify-night-desc" data-motif="neon-pop">
+<title id="36-amplify-night-title">Lenge — D: Amplify</title>
+<desc id="36-amplify-night-desc">An original asymmetric Off-White spark with Electric Blue and Hot Pink chromatic echoes on Tiefschwarz. High-energy social-app aesthetic, not the TikTok note or logo. Big contrast. Bright echoes. Zero quiet mode. Clean-slate icon concept, round 7. No final selection or app integration.</desc>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<g data-role="chromatic-spark" transform="rotate(-8 512 512)">
+<path data-part="blue-echo" d="M554 174L608 393L824 446L623 559L568 803L445 602L205 551L417 433Z" transform="translate(-34 28)" fill="#2F5BFF"/>
+<path data-part="pink-echo" d="M554 174L608 393L824 446L623 559L568 803L445 602L205 551L417 433Z" transform="translate(34 -28)" fill="#FF3D8B"/>
+<path data-part="spark-core" d="M554 174L608 393L824 446L623 559L568 803L445 602L205 551L417 433Z" fill="#FAFAF7"/>
+</g>
+</svg>

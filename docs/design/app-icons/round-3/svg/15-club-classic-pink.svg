@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="15-club-classic-pink-title 15-club-classic-pink-desc">
+<title id="15-club-classic-pink-title">Lenge — Club A: Pink / Classic</title>
+<desc id="15-club-classic-pink-desc">Runde 3, nahe Variante des ursprünglichen Club-Logos 05. Fast das Original, etwas voller. Vier Kreisformen, flach und zweifarbig.</desc>
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+<circle cx="384" cy="384" r="182"/>
+<circle cx="640" cy="384" r="182"/>
+<circle cx="384" cy="640" r="182"/>
+<circle cx="640" cy="640" r="182"/>
+</g>
+<path d="M512 458L566 512L512 566L458 512Z" fill="#FF3D8B"/>
+</svg>

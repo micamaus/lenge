@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="28-ant-carry-orange-title 28-ant-carry-orange-desc" data-motif="ant">
+<title id="28-ant-carry-orange-title">Lenge — Ameise D: Carry</title>
+<desc id="28-ant-carry-orange-desc">Eine Ameise in Seitenansicht trägt einen großen Off-White-Kreis. Tiefschwarz auf Sunset Orange, reduziert und ohne Comic-Gesicht. Dranbleiben, auch wenn es schwer wird. Bewusst stilisiert, mit drei Hauptkörperteilen, sechs Beinen und zwei geknickten Fühlern. Logo-Entwurf, Runde 5.</desc>
+<rect width="1024" height="1024" fill="#FF7A1A"/>
+<g data-anatomy="ant" data-view="profile">
+<path data-part="leg" data-side="far" data-pair="fore" d="M483 528L529 359L606 312" fill="none" stroke="#0E0E10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-part="leg" data-side="far" data-pair="middle" d="M461 546L515 658L605 658" fill="none" stroke="#0E0E10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-part="leg" data-side="far" data-pair="hind" d="M421 557L330 714L200 714" fill="none" stroke="#0E0E10" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-part="leg" data-side="near" data-pair="fore" d="M510 548L571 390L655 356" fill="none" stroke="#0E0E10" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-part="leg" data-side="near" data-pair="middle" d="M483 570L575 718L686 718" fill="none" stroke="#0E0E10" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-part="leg" data-side="near" data-pair="hind" d="M432 579L357 770L229 770" fill="none" stroke="#0E0E10" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#0E0E10" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+<path data-part="antenna" data-side="far" d="M650 415L685 376L725 380"/>
+<path data-part="antenna" data-side="near" d="M709 449L789 416L814 444"/>
+</g>
+<path data-part="neck" d="M518 540L584 506" stroke="#0E0E10" stroke-width="32"/>
+<path data-part="petiole-stem" d="M359 597L439 566" stroke="#0E0E10" stroke-width="28"/>
+<circle data-part="petiole-node" cx="392" cy="584" r="18" fill="#0E0E10"/>
+<ellipse data-part="abdomen" cx="264" cy="616" rx="116" ry="86" transform="rotate(-18 264 616)" fill="#0E0E10"/>
+<ellipse data-part="thorax" cx="472" cy="560" rx="68" ry="49" transform="rotate(-14 472 560)" fill="#0E0E10"/>
+<ellipse data-part="head" cx="652" cy="485" rx="82" ry="74" transform="rotate(-20 652 485)" fill="#0E0E10"/>
+</g>
+<circle data-role="shared-goal-load" cx="624" cy="244" r="118" fill="#FAFAF7"/>
+
+</svg>

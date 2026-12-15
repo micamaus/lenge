@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="11-molten-lime-title 11-molten-lime-desc">
+<title id="11-molten-lime-title">Lenge — Molten / Lime</title>
+<desc id="11-molten-lime-desc">Runde 2: club / flüssig &amp; metallisch. Lime-Colorway als eigenständiger Club-/Chain-Entwurf.</desc>
+
+<defs>
+  <linearGradient id="11-molten-lime-metal" x1="0.13" y1="0.06" x2="0.83" y2="0.95">
+    <stop offset="0" stop-color="#FAFAF7"/>
+    <stop offset="0.15" stop-color="#E7F8C2"/>
+    <stop offset="0.30" stop-color="#B6F23A"/>
+    <stop offset="0.45" stop-color="#42551D"/>
+    <stop offset="0.49" stop-color="#F3F9E4"/>
+    <stop offset="0.54" stop-color="#B6F23A"/>
+    <stop offset="0.77" stop-color="#556E22"/>
+    <stop offset="0.90" stop-color="#E9F8C8"/>
+    <stop offset="1" stop-color="#B6F23A"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="#0E0E10"/>
+<g transform="rotate(-14 512 512)">
+  <path d="M506 258C594 157 741 199 751 326C875 357 886 519 773 574C810 699 694 817 583 748C512 857 352 824 326 700C188 702 155 532 266 460C194 352 320 211 434 276C448 250 481 245 506 258Z M492 410C510 468 565 451 599 492C546 506 555 558 517 593C499 539 448 550 415 510C469 492 453 442 492 410Z" fill="#44571D" fill-rule="evenodd" transform="translate(5 20)"/>
+  <path d="M506 258C594 157 741 199 751 326C875 357 886 519 773 574C810 699 694 817 583 748C512 857 352 824 326 700C188 702 155 532 266 460C194 352 320 211 434 276C448 250 481 245 506 258Z M492 410C510 468 565 451 599 492C546 506 555 558 517 593C499 539 448 550 415 510C469 492 453 442 492 410Z" fill="url(#11-molten-lime-metal)" fill-rule="evenodd"/>
+  <path d="M278 412C242 356 308 264 376 280M571 242C628 215 688 257 692 307" fill="none" stroke="#FAFAF7" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
+</g>
+</svg>

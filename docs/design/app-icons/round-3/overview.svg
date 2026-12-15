@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1480" viewBox="0 0 1560 1480" role="img" aria-labelledby="sheet-title sheet-desc">
+<title id="sheet-title">Lenge — sechs nahe Varianten des ursprünglichen Club-Logos</title>
+<desc id="sheet-desc">Runde 3: A bis F behalten die vier Kreisformen und den zentralen Freiraum des ursprünglichen Club-Logos 05 bei. Variiert werden nur Proportionen, Innenraum und Colorway. Das unveränderte Original steht oben rechts als Referenz; jede neue Variante ist groß und zusätzlich bei 60 Pixeln abgebildet.</desc>
+<rect width="1560" height="1480" fill="#FAFAF7"/>
+
+<text x="70" y="58" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="700" letter-spacing="2.5">LENGE / ICON STUDIES / 03</text>
+<text x="66" y="126" font-family="Lato, sans-serif" font-size="58" fill="#0E0E10" font-weight="900" letter-spacing="-1.5">Zurück zum Club.</text>
+<text x="70" y="169" font-family="Lato, sans-serif" font-size="23" fill="#6A6A70" font-weight="400" >Sechs nahe Varianten. Vier Kreise. Keine neuen Effekte.</text>
+<defs><clipPath id="mask-original"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1162" y="46" width="128" height="128" viewBox="0 0 1024 1024"><g clip-path="url(#mask-original)"><ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" width="1024" height="1024" fill="#FF3D8B" />
+
+<ns0:g xmlns:ns0="http://www.w3.org/2000/svg" fill="#0E0E10">
+  <ns0:circle cx="382" cy="382" r="180" />
+  <ns0:circle cx="642" cy="382" r="180" />
+  <ns0:circle cx="382" cy="642" r="180" />
+  <ns0:circle cx="642" cy="642" r="180" />
+</ns0:g>
+
+<ns0:path xmlns:ns0="http://www.w3.org/2000/svg" d="M512 455L569 512L512 569L455 512Z" fill="#FF3D8B" />
+</g></svg>
+<rect x="1162.5" y="46.5" width="127" height="127" rx="26.88" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="1310" y="82" font-family="Lato, sans-serif" font-size="13" fill="#6A6A70" font-weight="700" letter-spacing="1.5">REFERENZ</text>
+<text x="1310" y="112" font-family="Lato, sans-serif" font-size="20" fill="#0E0E10" font-weight="900" >05 / Original</text>
+<text x="1310" y="141" font-family="Lato, sans-serif" font-size="16" fill="#6A6A70" font-weight="400" >aus Runde 1</text>
+<path d="M70 205H1490" stroke="#0E0E10" stroke-opacity="0.14"/>
+<defs><clipPath id="mask-A"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="100" y="250" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-A)"><rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+<circle cx="384" cy="384" r="182"/>
+<circle cx="640" cy="384" r="182"/>
+<circle cx="384" cy="640" r="182"/>
+<circle cx="640" cy="640" r="182"/>
+</g>
+<path d="M512 458L566 512L512 566L458 512Z" fill="#FF3D8B"/></g></svg>
+<rect x="100.5" y="250.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="100" y="660" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >A</text>
+<text x="135" y="660" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Pink / Classic</text>
+<text x="100" y="698" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Fast das Original, etwas voller.</text>
+<defs><clipPath id="mask-mini-A"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="100" y="725" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-A)"><rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+<circle cx="384" cy="384" r="182"/>
+<circle cx="640" cy="384" r="182"/>
+<circle cx="384" cy="640" r="182"/>
+<circle cx="640" cy="640" r="182"/>
+</g>
+<path d="M512 458L566 512L512 566L458 512Z" fill="#FF3D8B"/></g></svg>
+<rect x="100.5" y="725.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="178" y="760" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-B"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="600" y="250" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-B)"><rect width="1024" height="1024" fill="#B6F23A"/>
+<g fill="#0E0E10">
+<circle cx="374" cy="374" r="176"/>
+<circle cx="650" cy="374" r="176"/>
+<circle cx="374" cy="650" r="176"/>
+<circle cx="650" cy="650" r="176"/>
+</g>
+<path d="M512 446L578 512L512 578L446 512Z" fill="#B6F23A"/></g></svg>
+<rect x="600.5" y="250.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="600" y="660" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >B</text>
+<text x="635" y="660" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Lime / Open</text>
+<text x="600" y="698" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Etwas weiter auseinander, offener.</text>
+<defs><clipPath id="mask-mini-B"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="600" y="725" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-B)"><rect width="1024" height="1024" fill="#B6F23A"/>
+<g fill="#0E0E10">
+<circle cx="374" cy="374" r="176"/>
+<circle cx="650" cy="374" r="176"/>
+<circle cx="374" cy="650" r="176"/>
+<circle cx="650" cy="650" r="176"/>
+</g>
+<path d="M512 446L578 512L512 578L446 512Z" fill="#B6F23A"/></g></svg>
+<rect x="600.5" y="725.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="678" y="760" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-C"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1100" y="250" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-C)"><rect width="1024" height="1024" fill="#2F5BFF"/>
+<g fill="#FAFAF7">
+<circle cx="382" cy="382" r="186"/>
+<circle cx="642" cy="382" r="186"/>
+<circle cx="382" cy="642" r="186"/>
+<circle cx="642" cy="642" r="186"/>
+</g>
+<path d="M505 458Q512 451 519 458L566 505Q573 512 566 519L519 566Q512 573 505 566L458 519Q451 512 458 505Z" fill="#2F5BFF"/></g></svg>
+<rect x="1100.5" y="250.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="1100" y="660" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >C</text>
+<text x="1135" y="660" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Blue / Soft</text>
+<text x="1100" y="698" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Weichere Mitte, Off-White auf Blau.</text>
+<defs><clipPath id="mask-mini-C"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1100" y="725" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-C)"><rect width="1024" height="1024" fill="#2F5BFF"/>
+<g fill="#FAFAF7">
+<circle cx="382" cy="382" r="186"/>
+<circle cx="642" cy="382" r="186"/>
+<circle cx="382" cy="642" r="186"/>
+<circle cx="642" cy="642" r="186"/>
+</g>
+<path d="M505 458Q512 451 519 458L566 505Q573 512 566 519L519 566Q512 573 505 566L458 519Q451 512 458 505Z" fill="#2F5BFF"/></g></svg>
+<rect x="1100.5" y="725.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="1178" y="760" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-D"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="100" y="850" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-D)"><rect width="1024" height="1024" fill="#FF7A1A"/>
+<g fill="#0E0E10">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 432L592 512L512 592L432 512Z" fill="#FF7A1A"/></g></svg>
+<rect x="100.5" y="850.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="100" y="1260" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >D</text>
+<text x="135" y="1260" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Orange / Air</text>
+<text x="100" y="1298" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Original-Silhouette, größere Raute.</text>
+<defs><clipPath id="mask-mini-D"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="100" y="1325" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-D)"><rect width="1024" height="1024" fill="#FF7A1A"/>
+<g fill="#0E0E10">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 432L592 512L512 592L432 512Z" fill="#FF7A1A"/></g></svg>
+<rect x="100.5" y="1325.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="178" y="1360" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-E"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="600" y="850" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-E)"><rect width="1024" height="1024" fill="#8B5CFF"/>
+<g fill="#B6F23A">
+<circle cx="386" cy="386" r="188"/>
+<circle cx="638" cy="386" r="188"/>
+<circle cx="386" cy="638" r="188"/>
+<circle cx="638" cy="638" r="188"/>
+</g>
+<path d="M512 464L560 512L512 560L464 512Z" fill="#8B5CFF"/></g></svg>
+<rect x="600.5" y="850.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="600" y="1260" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >E</text>
+<text x="635" y="1260" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Violet / Compact</text>
+<text x="600" y="1298" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Dichter verbunden, kleinere Mitte.</text>
+<defs><clipPath id="mask-mini-E"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="600" y="1325" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-E)"><rect width="1024" height="1024" fill="#8B5CFF"/>
+<g fill="#B6F23A">
+<circle cx="386" cy="386" r="188"/>
+<circle cx="638" cy="386" r="188"/>
+<circle cx="386" cy="638" r="188"/>
+<circle cx="638" cy="638" r="188"/>
+</g>
+<path d="M512 464L560 512L512 560L464 512Z" fill="#8B5CFF"/></g></svg>
+<rect x="600.5" y="1325.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="678" y="1360" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<defs><clipPath id="mask-F"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1100" y="850" width="360" height="360" viewBox="0 0 1024 1024"><g clip-path="url(#mask-F)"><rect width="1024" height="1024" fill="#0E0E10"/>
+<g fill="#FF3D8B">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 444L564 512L512 580L460 512Z" fill="#0E0E10"/></g></svg>
+<rect x="1100.5" y="850.5" width="359" height="359" rx="75.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="1100" y="1260" font-family="Lato, sans-serif" font-size="19" fill="#6A6A70" font-weight="700" >F</text>
+<text x="1135" y="1260" font-family="Lato, sans-serif" font-size="27" fill="#0E0E10" font-weight="900" >Pink / Night</text>
+<text x="1100" y="1298" font-family="Lato, sans-serif" font-size="18" fill="#6A6A70" font-weight="400" >Pink auf Schwarz, leicht längere Raute.</text>
+<defs><clipPath id="mask-mini-F"><rect width="1024" height="1024" rx="215"/></clipPath></defs>
+<svg x="1100" y="1325" width="60" height="60" viewBox="0 0 1024 1024"><g clip-path="url(#mask-mini-F)"><rect width="1024" height="1024" fill="#0E0E10"/>
+<g fill="#FF3D8B">
+<circle cx="382" cy="382" r="180"/>
+<circle cx="642" cy="382" r="180"/>
+<circle cx="382" cy="642" r="180"/>
+<circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 444L564 512L512 580L460 512Z" fill="#0E0E10"/></g></svg>
+<rect x="1100.5" y="1325.5" width="59" height="59" rx="12.6" fill="none" stroke="#0E0E10" stroke-opacity="0.10"/>
+<text x="1178" y="1360" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >60 px / Home Screen</text>
+<path d="M70 1416H1490" stroke="#0E0E10" stroke-opacity="0.14"/>
+<text x="70" y="1450" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" >Sechs Vorschläge · SVG + PNG in 1024 × 1024 · Noch keine Auswahl oder App-Integration</text>
+<text x="1490" y="1450" font-family="Lato, sans-serif" font-size="15" fill="#6A6A70" font-weight="400" text-anchor="end">LENGE / CLUB / 03</text>
+</svg>

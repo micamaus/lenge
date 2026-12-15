@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="05-club-title 05-club-desc">
+<title id="05-club-title">Lenge — Club</title>
+<desc id="05-club-desc">Gemeinsam wird eine Routine draus. Eigenständiger App-Icon-Entwurf in der Lenge-Farbwelt.</desc>
+
+<rect width="1024" height="1024" fill="#FF3D8B"/>
+<g fill="#0E0E10">
+  <circle cx="382" cy="382" r="180"/>
+  <circle cx="642" cy="382" r="180"/>
+  <circle cx="382" cy="642" r="180"/>
+  <circle cx="642" cy="642" r="180"/>
+</g>
+<path d="M512 455L569 512L512 569L455 512Z" fill="#FF3D8B"/>
+</svg>
