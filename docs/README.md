@@ -31,10 +31,10 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **schwarzer Pferdekopf mittig,
-  mit Sternpupille und ohne Mähne** (Runde 29). Nahaufnahme auf Blau, originales
-  Kopfprofil und übrige Augendetails erhalten; PNG/SVG, Vergleich und kleine Vorschauen.
-  Frühere Varianten unverändert; keine finale Freigabe oder Integration.
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge in der Kopf-Nahaufnahme
+  etwas weiter links und aufrechter** (Runde 30). Sternpupille bleibt aufrecht;
+  Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. PNG/SVG und Vorher/Nachher;
+  frühere Varianten unverändert, keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.
 - [INVARIANTS.md](INVARIANTS.md): Regeln, die das Produkt verlässlich machen.

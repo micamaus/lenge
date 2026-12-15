@@ -1,11 +1,36 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: schwarzer Pferdekopf mittig, mit Sternpupille und ohne Mähne (Runde 29).**
-Nahaufnahme auf Blau; originales Kopfprofil, helle Augenfläche und grüne Wimpern
-bleiben erhalten. Hals bewusst unten links angeschnitten. Frühere Einzelpferde,
-Dreiergruppe und Hintergrundstudien unverändert; keine finale Freigabe oder Integration.
+**Aktuell: Auge in der Kopf-Nahaufnahme etwas weiter links und aufrechter (Runde 30).**
+Schwarze Sternpupille bleibt aufrecht; Kopf, Ausschnitt, Farben und fehlende Mähne
+unverändert. Hals weiterhin bewusst unten links angeschnitten. Frühere Einzelpferde,
+Dreiergruppe und Hintergrundstudien erhalten; keine finale Freigabe oder Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 30 – Auge etwas nach links und gerader ausgerichtet
+
+**Auftrag:** das Auge in der Kopf-Nahaufnahme etwas weiter nach links und gerader setzen.
+
+- **Augenmittelpunkt ca. 30 Pixel nach links** im 1024er Icon (`−10` lokale Einheiten).
+  Helle Fläche, grüne Kontur und Wimpern gemeinsam von **−16° auf −6°** aufgerichtet.
+- **Sternpupille folgt der Augenposition und bleibt aufrecht**: ursprünglicher
+  Vierpunkt-Pfad, Größe und schwarze Füllung unverändert; keine Verzerrung.
+- **Nur drei grafische Transformationsattribute geändert.** Kopfprofil, Zentrierung,
+  Nahaufnahme, alle Pfade, Strichstärken und Farben bleiben identisch zu Runde 29.
+  Weiterhin ohne Mähne; frühere Varianten nicht verändert.
+
+![Auge etwas nach links verschoben und aufrechter ausgerichtet, Kopf und Ausschnitt unverändert](round-30/overview.png)
+
+**[PNG 1024 × 1024](round-30/png/92-wild-blue-pop-ink-head-eye-aligned.png) ·
+[Editierbares SVG](round-30/svg/92-wild-blue-pop-ink-head-eye-aligned.svg)**
+
+[Vorher/Nachher als PNG](round-30/overview.png) · [SVG](round-30/overview.svg), mit
+Augenausschnitten im gleichen Detailmaßstab und 60-/120-Pixel-Vorschauen.
+[Vorherige Kopf-Nahaufnahme](round-29/png/91-wild-blue-pop-ink-head-star-eye.png)
+unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 29 – Kopf-Nahaufnahme mit Sternpupille ohne Mähne, Basis der Augenausrichtung</summary>
 
 ## Runde 29 – Kopf-Nahaufnahme mit Sternpupille, ohne Mähne
 
@@ -31,6 +56,8 @@ Augenmitte wie den Stern formen und bei der Nahaufnahme die Mähne weglassen.
 Augenausschnitten im gleichen Detailmaßstab und 60-/120-Pixel-Vorschauen.
 [Vorheriges ganzes Pferd](round-28/png/90-wild-blue-pop-solo-ink-black-pupil.png) und
 alle früheren Exporte unverändert archiviert. Keine finale Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 28 – schwarzes Einzelpferd mit schwarzer Augenmitte, Basis der Nahaufnahme</summary>
@@ -868,15 +895,16 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **119 vollständige SVG/PNG-Paare**: eine Kopf-Nahaufnahme aus Runde 29,
-  ein Augenfeinschliff aus Runde 28, drei Einzelpferde aus Runde 27, zehn Hintergründe
+- **120 vollständige SVG/PNG-Paare**: eine Augenausrichtung aus Runde 30,
+  eine Kopf-Nahaufnahme aus Runde 29, ein Augenfeinschliff aus Runde 28,
+  drei Einzelpferde aus Runde 27, zehn Hintergründe
   aus Runde 26, je ein Feinschliff aus Runden 21–25, zwei aus Runde 20, ein Feinschliff
   aus Runde 19, drei aus Runde 18, je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
   zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 28 Vergleichsblätter.
+  Dazu 29 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–29 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–30 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
