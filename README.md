@@ -37,6 +37,15 @@ xcrun simctl launch "$UDID" com.micamaus.lenge
 
 Use a booted iPhone Simulator's UDID if the warm-device file is absent.
 
+## App icon
+
+The selected **Origin · Long Shoulder (round 37 · 09)** is saved in
+[design favorites](docs/design/favorites/README.md) and wired into the iOS target
+as `Assets.xcassets/AppIcon.appiconset` for Debug and Release. Its 1024px RGB PNG
+has no alpha channel or baked-in corner mask; iOS handles scaling and masking.
+After installing on Simulator/iPhone, check the Home Screen icon in standard,
+dark and tinted appearances. Native visual verification is still pending.
+
 ## Verify
 
 `swift test` runs the same Foundation/Observation core used by the app (Swift

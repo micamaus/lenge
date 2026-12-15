@@ -1,15 +1,126 @@
 # Lenge – App-Icon-Entwürfe
 
-**Drei Favoriten gespeichert:** Pferdekopf (Runde 34), Dreiergruppe (Runde 25) und
-schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
+**Vier Favoriten gespeichert:** Origin · Long Shoulder (R37 · 09), Pferdekopf
+(Runde 34), Dreiergruppe (Runde 25) und schwarzes Einzelpferd (Runde 28),
+je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Auge 15 % größer, danach gesamter Kopf 20 % größer (Runde 34).**
-Augengruppe zuerst lokal vergrößert, anschließend komplettes Kopfmotiv um die Icon-Mitte.
-Relative Augenposition, 40° Neigung, Formen, Farben und fehlende Mähne erhalten.
-Ohren und Schnauze vollständig sichtbar, Hals weiterhin bewusst unten links angeschnitten.
-Frühere Varianten archiviert; keine finale Freigabe oder App-Integration.
-Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+**Ausgewählt und als App-Icon übernommen: 09 · Long Shoulder aus Runde 37.**
+Lime-Kontur auf Schwarz, verlängerte rechte Schulter; Motiv unverändert.
+Im iOS-Assetkatalog als deckendes RGB-PNG mit 1024 × 1024 Pixeln hinterlegt,
+in Debug und Release als `AppIcon` konfiguriert. Native Build-/Homescreen-Prüfung
+auf Mac/iPhone noch ausstehend. Frühere Runden bleiben unverändert erhalten.
+
+## Runde 37 – Origin, zehn kleine Detailänderungen
+
+Basis: **01 Origin aus Runde 36**, vom Nutzer als Favorit gewählt.
+Jede Variante verändert gezielt ein Detail; keine neue Stil- oder Farbrichtung.
+Konstant: 256er Zeichenfläche, Platzierung, `#B6F23A` auf `#0E0E10`, keine Effekte.
+Die weiße Lichtspur in 06 nutzt das vorhandene Off-White `#FAFAF7`.
+
+![Zehn Detailvarianten von Origin mit Referenz und kleinen Vorschauen](round-37/overview.png)
+
+**[Übersicht PNG](round-37/overview.png) · [Übersicht SVG](round-37/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-37/png/) · [Editierbare SVGs](round-37/svg/)**
+
+| Nr. | Detailvariante | Änderung gegenüber Origin |
+| --- | --- | --- |
+| 01 | Soft Elbow | Rechte äußere Schulter durch eine weichere Kurve ersetzt. |
+| 02 | Bold | Konturstärke 15 statt 13 Zeichenflächeneinheiten, ca. +15 %. |
+| 03 | Precision | Abgeschrägte statt runde Kontur-Ecken. |
+| 04 | Upper Break | Kleine Öffnung in der oberen rechten Flanke, runde Enden. |
+| 05 | Lower Break | Kleine Öffnung in der unteren linken Flanke, runde Enden. |
+| 06 | Light Trace | Eine feine weiße Lichtspur als Bezug zum alten Logo. |
+| 07 | Inner Echo | Ein kurzer Lime-Strich im unteren Innenraum. |
+| 08 | Shoulder Cut | Ein schräger schwarzer Schnitt durch die rechte Schulter. |
+| 09 | Long Shoulder | Rechte Schulter um 6 Einheiten verlängert. |
+| 10 | Short Tail | Untere Spitze um 10 Einheiten nach oben und 2 nach rechts versetzt. |
+
+**Empfehlung:** 02 stärkt die kleine Darstellung ohne zusätzliche Details;
+04 bringt einen eigenständigen, subtilen Bruch; 06 bewahrt die Lichtspur des alten
+Logos. Feine Akzente in 06–08 sind bei 32 px bewusst zurückhaltend – die Grundform
+muss dort allein funktionieren. Keine durch Nutzertests belegte Wiedererkennbarkeit.
+
+**Prüfung:** Übersicht mit 60-/32-Pixel-Vorschauen und
+[einfarbiger Formvergleich](round-37/silhouettes.png); zehn unterschiedliche,
+deckende 1024er PNGs. Im einfarbigen Vergleich werden alle Akzentfarben Schwarz,
+die weiße Lichtspur bleibt dort daher nicht separat erkennbar. Einzeldateien
+quadratisch ohne eingebackene Eckenmaske; Rundungen nur im Board simuliert.
+Generator: `python3 round-37/generate.py` aus diesem Ordner (`cairosvg`, `Pillow`).
+Keine App-Assets oder Anwendungscode geändert; Runde 36 bleibt unverändert.
+
+## Runde 36 – Heritage-Blitz, Apple-inspirierte Reduktion
+
+Referenz: `legacy-lenge-expo/assets/images/logo.svg` und `icon.png` (nur gelesen).
+Übernommen werden die **schlanke asymmetrische Form, die steile obere Spitze,
+die kurze rechte Schulter und die lange untere Flanke**. Neu gezeichnet, nicht
+pixelidentisch übernommen. Drei weiße Binnenstriche des Originals auf höchstens
+eine Lichtspur reduziert; der Schriftzug entfällt für ein bildhaftes App-Icon.
+Aktuelle Lenge-Palette statt des historischen Gelbgrüns.
+
+![Zehn vom alten Lenge-Blitz inspirierte App-Icons](round-36/overview.png)
+
+**[Übersicht PNG](round-36/overview.png) · [Übersicht SVG](round-36/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-36/png/) · [Editierbare SVGs](round-36/svg/)**
+
+| Nr. | Design | Schwerpunkt |
+| --- | --- | --- |
+| 01 | Origin | Reine Lime-Kontur auf Schwarz, eng am alten Zeichen. |
+| 02 | Essential | Schlanker weißer Vollflächen-Blitz auf Blau. |
+| 03 | Contour | Kräftige schwarze Kontur auf Off-White. |
+| 04 | Highlight | Lime-Kontur mit einer weißen Lichtspur. |
+| 05 | Seal | Negativer Blitz in schwarzer Scheibe auf Lime. |
+| 06 | Soft Frame | Violetter Blitz in einer weißen Kapsel. |
+| 07 | Open | Bewusst geöffnete schwarze Kontur auf Orange. |
+| 08 | Fold | Gefüllter Kopf und offene untere Flanke auf Pink. |
+| 09 | Inset | Blauer Negativ-Blitz in weich gerundetem weißen Feld. |
+| 10 | Signature | Besonders kräftige Lime-Kontur mit weißer Lichtspur. |
+
+**Empfehlung:** 01 für maximale Nähe zur alten Marke, 02 für die klarste
+Reduktion, 10 für eine kräftige Weiterentwicklung mit dem alten Lichtspur-Motiv.
+Wiedererkennbarkeit ist eine gestalterische Einschätzung, kein Nutzertest.
+
+**Geprüft:** Vergleich bei 60 und 32 px im Originalboard sowie
+[einfarbiger Formvergleich](round-36/silhouettes.png); zehn vollständig deckende
+1024er PNGs. Rundungen nur im Vergleichsboard simuliert, Einzeldateien quadratisch
+ohne eingebackene Maske. Keine Anwendungscode-/App-Asset-Änderungen.
+Generator: `python3 round-36/generate.py` aus diesem Ordner, benötigt
+`cairosvg` und `Pillow`. Vorherige Runden bleiben unverändert.
+
+## Runde 35 – Blitz im Fokus
+
+Bold, flächig, minimalistisch: je ein dominantes Zeichen, keine Schrift,
+Verläufe oder Schatten. App-Icon-Prinzipien statt Kopien bestehender Marken.
+
+![Zehn Blitz-Icons in der Lenge-Palette](round-35/overview.png)
+
+**[Übersicht PNG](round-35/overview.png) · [Übersicht SVG](round-35/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-35/png/) · [Editierbare SVGs](round-35/svg/)**
+
+| Nr. | Entwurf | Idee |
+| --- | --- | --- |
+| 01 | Strike | Breiter weißer Blitz auf Electric Blue; maximal direkt. |
+| 02 | Soft Power | Schwarzer Blitz mit weichen Ecken auf Hot Pink. |
+| 03 | Blackout | Negativ-Blitz in schwarzer Scheibe auf Lime. |
+| 04 | L / Volt | L und Blitz als gemeinsame kantige Silhouette auf Violett. |
+| 05 | Split | Zweifarbiger Impuls in Electric Blue und Lime auf Schwarz. |
+| 06 | Orbit | Weißer Blitz mit kräftigem Lime-Ring auf Blau. |
+| 07 | Flash | Breiter, vorwärts gerichteter schwarzer Blitz auf Orange. |
+| 08 | Fault | Negativ-Blitz als Bruch durch einen weißen Block auf Violett. |
+| 09 | Pulse | Schwarzer Blitz mit zwei kurzen Impulslinien auf Pink. |
+| 10 | Monolith | Kompakte Lime-Silhouette mit flachen Enden auf Schwarz. |
+
+**Empfehlung:** 04 für den Lenge-Bezug, 10 für eine besonders reduzierte Form,
+01 als klarste klassische Richtung. Wiedererkennbarkeit ist eine Designhypothese,
+noch kein Nutzertest; ein Blitz allein ist ein verbreitetes Motiv.
+
+Sichtprüfung mit identischen Motiven bei 60 und 32 px (Übersicht in Originalgröße)
+und [einfarbiger Silhouettenprüfung](round-35/silhouettes.png).
+PNG-Exporte sind vollständig deckend, quadratisch und ohne eingebackene Rundungen;
+die Rundungen im Board simulieren eine App-Icon-Maske. Alle Farben aus der
+vereinbarten Palette. Keine Änderung an App-Assets oder Anwendungscode.
+Reproduzierbar mit `python3 round-35/generate.py` aus diesem Ordner
+(Python-Pakete `cairosvg` und `Pillow` erforderlich).
 
 ## Runde 34 – zuerst Auge +15 %, danach ganzer Kopf +20 %
 
