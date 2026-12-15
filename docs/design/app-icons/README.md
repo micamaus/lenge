@@ -1,6 +1,7 @@
 # Lenge – App-Icon-Entwürfe
 
-Deine ausgewählten Entwürfe kannst du im [Design-Favoritenordner](../favorites/README.md) sammeln.
+**Drei Favoriten gespeichert:** Pferdekopf (Runde 34), Dreiergruppe (Runde 25) und
+schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
 **Aktuell: Auge 15 % größer, danach gesamter Kopf 20 % größer (Runde 34).**
