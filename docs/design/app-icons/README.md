@@ -4,12 +4,44 @@
 schwarzes Einzelpferd (Runde 28), je PNG/SVG im [Design-Favoritenordner](../favorites/README.md).
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Auge 15 % größer, danach gesamter Kopf 20 % größer (Runde 34).**
-Augengruppe zuerst lokal vergrößert, anschließend komplettes Kopfmotiv um die Icon-Mitte.
-Relative Augenposition, 40° Neigung, Formen, Farben und fehlende Mähne erhalten.
-Ohren und Schnauze vollständig sichtbar, Hals weiterhin bewusst unten links angeschnitten.
-Frühere Varianten archiviert; keine finale Freigabe oder App-Integration.
-Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+**Aktuell: zehn neue Blitz-Entwürfe (Runde 35).** Eigenständige Formstudien in der
+bestehenden Palette; keine finale Auswahl oder App-Integration. Pferde-Favoriten
+und frühere Runden bleiben unverändert erhalten.
+
+## Runde 35 – Blitz im Fokus
+
+Bold, flächig, minimalistisch: je ein dominantes Zeichen, keine Schrift,
+Verläufe oder Schatten. App-Icon-Prinzipien statt Kopien bestehender Marken.
+
+![Zehn Blitz-Icons in der Lenge-Palette](round-35/overview.png)
+
+**[Übersicht PNG](round-35/overview.png) · [Übersicht SVG](round-35/overview.svg) ·
+[Einzel-PNGs 1024 × 1024](round-35/png/) · [Editierbare SVGs](round-35/svg/)**
+
+| Nr. | Entwurf | Idee |
+| --- | --- | --- |
+| 01 | Strike | Breiter weißer Blitz auf Electric Blue; maximal direkt. |
+| 02 | Soft Power | Schwarzer Blitz mit weichen Ecken auf Hot Pink. |
+| 03 | Blackout | Negativ-Blitz in schwarzer Scheibe auf Lime. |
+| 04 | L / Volt | L und Blitz als gemeinsame kantige Silhouette auf Violett. |
+| 05 | Split | Zweifarbiger Impuls in Electric Blue und Lime auf Schwarz. |
+| 06 | Orbit | Weißer Blitz mit kräftigem Lime-Ring auf Blau. |
+| 07 | Flash | Breiter, vorwärts gerichteter schwarzer Blitz auf Orange. |
+| 08 | Fault | Negativ-Blitz als Bruch durch einen weißen Block auf Violett. |
+| 09 | Pulse | Schwarzer Blitz mit zwei kurzen Impulslinien auf Pink. |
+| 10 | Monolith | Kompakte Lime-Silhouette mit flachen Enden auf Schwarz. |
+
+**Empfehlung:** 04 für den Lenge-Bezug, 10 für eine besonders reduzierte Form,
+01 als klarste klassische Richtung. Wiedererkennbarkeit ist eine Designhypothese,
+noch kein Nutzertest; ein Blitz allein ist ein verbreitetes Motiv.
+
+Sichtprüfung mit identischen Motiven bei 60 und 32 px (Übersicht in Originalgröße)
+und [einfarbiger Silhouettenprüfung](round-35/silhouettes.png).
+PNG-Exporte sind vollständig deckend, quadratisch und ohne eingebackene Rundungen;
+die Rundungen im Board simulieren eine App-Icon-Maske. Alle Farben aus der
+vereinbarten Palette. Keine Änderung an App-Assets oder Anwendungscode.
+Reproduzierbar mit `python3 round-35/generate.py` aus diesem Ordner
+(Python-Pakete `cairosvg` und `Pillow` erforderlich).
 
 ## Runde 34 – zuerst Auge +15 %, danach ganzer Kopf +20 %
 
