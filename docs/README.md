@@ -31,9 +31,9 @@ als offen markierten Details sind dadurch noch nicht entschieden.
 
 ## Grundlagen
 
-- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge 20 % höher und etwas
-  weiter nach rechts geneigt** (Runde 33): 36 Pixel nach oben, zusätzliche 10°.
-  Größe, Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. PNG/SVG und Vorher/Nachher;
+- [App-Icon-Entwürfe](design/app-icons/README.md): **Auge 15 % größer, danach
+  gesamter Kopf 20 % größer** (Runde 34). Zentrierung, relative Augenposition,
+  40° Neigung, Formen, Farben und fehlende Mähne erhalten. PNG/SVG und Vorher/Nachher;
   frühere Varianten unverändert, keine finale Freigabe oder Integration.
 - [GOALS.md](GOALS.md): Nutzen, Ziele und Erfolg der ersten Version.
 - [ICP.md](ICP.md): die Menschen, für die wir zuerst bauen.

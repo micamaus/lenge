@@ -1,12 +1,42 @@
 # Lenge – App-Icon-Entwürfe
 
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
-**Aktuell: Auge 20 % höher und etwas weiter nach rechts geneigt (Runde 33).**
-Gesamte Augengruppe 36 Pixel höher und zusätzliche 10° geneigt, insgesamt 40°;
-letzte Größe, Kopf, Ausschnitt, Farben und fehlende Mähne erhalten. Hals weiterhin
-bewusst unten links angeschnitten; frühere Varianten archiviert, keine finale Freigabe
-oder App-Integration.
+**Aktuell: Auge 15 % größer, danach gesamter Kopf 20 % größer (Runde 34).**
+Augengruppe zuerst lokal vergrößert, anschließend komplettes Kopfmotiv um die Icon-Mitte.
+Relative Augenposition, 40° Neigung, Formen, Farben und fehlende Mähne erhalten.
+Ohren und Schnauze vollständig sichtbar, Hals weiterhin bewusst unten links angeschnitten.
+Frühere Varianten archiviert; keine finale Freigabe oder App-Integration.
 Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
+
+## Runde 34 – zuerst Auge +15 %, danach ganzer Kopf +20 %
+
+**Auftrag:** Auge 15 % größer machen und danach den gesamten Kopf um 20 % skalieren.
+
+- **Zuerst die gesamte Augengruppe um 15 % vergrößert** (`1.15`), einschließlich
+  Sternpupille, grüner Kontur und Wimpern. Pivot bleibt die bisherige lokale
+  Augenmitte `(546.7, 133.046875)`; Augenposition relativ zum Kopf und **40° Neigung** erhalten.
+- **Danach komplettes Kopfmotiv um 20 % vergrößert** (`1.20`, auf 120 % der
+  bisherigen Größe) – inklusive des bereits vergrößerten Auges. Pivot ist die
+  Icon-Mitte `(512, 512)`, der Kopf bleibt zentriert.
+- **Im fertigen Icon Auge insgesamt +38 %** gegenüber Runde 33 (`1.15 × 1.20 = 1.38`),
+  relativ zum Kopf +15 %. Lokaler Augenfaktor kumuliert `1.05 × 1.15 = 1.2075`.
+  Keine zweite Anwendung der bestehenden Vergrößerung oder zusätzliche Drehung.
+- **Nur zwei grafische Transformationsattribute geändert.** Alle Pfade, Formen
+  und Farben sowie fehlende Mähne erhalten. Ohren, Schnauze und Auge vollständig
+  im Bild; Hals weiterhin bewusst unten links angeschnitten. Frühere Exporte unverändert.
+
+![Erst Augengruppe 15 Prozent größer und danach den gesamten Kopf um 20 Prozent vergrößert](round-34/overview.png)
+
+**[PNG 1024 × 1024](round-34/png/96-wild-blue-pop-ink-head-eye15-head20.png) ·
+[Editierbares SVG](round-34/svg/96-wild-blue-pop-ink-head-eye15-head20.svg)**
+
+[Vorher/Nachher als PNG](round-34/overview.png) · [SVG](round-34/overview.svg), mit
+60-/120-Pixel-Vorschauen. Augendetails je Auge zentriert im gleichen Icon-Pixelmaßstab,
+inklusive beider Vergrößerungen. [Vorherige Fassung](round-33/png/95-wild-blue-pop-ink-head-eye-up-tilt40.png)
+unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+<details>
+<summary>Runde 33 – Auge höher und 40° geneigt, Basis der beiden Vergrößerungen</summary>
 
 ## Runde 33 – Auge 20 % höher und etwas weiter nach rechts geneigt
 
@@ -32,6 +62,8 @@ Runden 1–6 und der Weiß-Versuch aus Runde 15 bleiben verworfene Historie.
 60-/120-Pixel-Vorschauen. Augendetails je Auge zentriert im gleichen Maßstab.
 [Vorherige Fassung](round-32/png/94-wild-blue-pop-ink-head-eye-left-tilt30.png)
 unverändert archiviert. Keine finale Icon-Freigabe oder App-Integration.
+
+</details>
 
 <details>
 <summary>Runde 32 – Auge weiter links und 30° geneigt, Basis des Anhebens und Weiterkippens</summary>
@@ -985,16 +1017,17 @@ Silhouetten und Anmutungen. Ausgangspunkt für Runde 2 sind **05 Club** und **06
 
 ## Dateien und Prüfung
 
-- **123 vollständige SVG/PNG-Paare**: je eine Augenausrichtung aus Runden 30–33,
+- **124 vollständige SVG/PNG-Paare**: eine Größenanpassung aus Runde 34,
+  je eine Augenausrichtung aus Runden 30–33,
   eine Kopf-Nahaufnahme aus Runde 29, ein Augenfeinschliff aus Runde 28,
   drei Einzelpferde aus Runde 27, zehn Hintergründe aus Runde 26, je ein Feinschliff
   aus Runden 21–25, zwei aus Runde 20, ein Feinschliff aus Runde 19, drei aus Runde 18,
   je ein Feinschliff aus Runden 10–17, zehn aus Runde 9,
   zehn aus Runde 8, fünf aus Runde 7 und 60 verworfene aus Runden 1–6.
-  Dazu 32 Vergleichsblätter.
+  Dazu 33 Vergleichsblätter.
   Alte Exporte bleiben unverändert.
   Je Icon ein **1024 × 1024 PNG**, vollständig deckend/RGB, und ein skalierbares
-  SVG mit Titel und Beschreibung. Runden 1–3 und 5–33 sind selbst konstruierte Vektorformen,
+  SVG mit Titel und Beschreibung. Runden 1–3 und 5–34 sind selbst konstruierte Vektorformen,
   Runde 4 verwendet die oben belegten Noto-Schriftkonturen. Alle Icon-SVGs sind
   selbstenthaltend, ohne externe Bilder, Schriftdateien oder Skripte.
 - Vollflächige quadratische Hintergründe, **keine eingebrannten runden Ecken**.
