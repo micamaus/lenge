@@ -1,5 +1,7 @@
 # Lenge – App-Icon-Entwürfe
 
+Deine ausgewählten Entwürfe kannst du im [Design-Favoritenordner](../favorites/README.md) sammeln.
+
 Basis ist die [vereinbarte Farbwelt](../../README.md#gefühl-und-design--entschieden).
 **Aktuell: Auge 15 % größer, danach gesamter Kopf 20 % größer (Runde 34).**
 Augengruppe zuerst lokal vergrößert, anschließend komplettes Kopfmotiv um die Icon-Mitte.
